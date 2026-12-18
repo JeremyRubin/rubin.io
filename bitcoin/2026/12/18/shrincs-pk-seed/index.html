@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en-us">
+    <head>
+  <title> SHRINCS: How to 'Splain your RandGen &middot; Jeremy Rubin </title>
+  <link href="https://gmpg.org/xfn/11" rel="profile">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+
+  <!-- Enable responsiveness on mobile devices-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#c08a3a">
+  <meta name="color-scheme" content="dark">
+
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/public/css/syntax.css">
+  <link rel="stylesheet" href="/public/font-awesome-4.5.0/css/font-awesome.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/public/css/jr-2026.css">
+  
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  
+
+  <!-- Icons -->
+  <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/public/apple-touch-icon-144-precomposed.png">
+  <link rel="icon" type="image/svg+xml" href="/public/favicon.svg">
+  <link rel="shortcut icon" href="/public/favicon.ico">
+
+  <!-- RSS -->
+  <link rel="alternate" type="application/rss+xml" title="RSS" href="/atom.xml">
+
+  
+
+
+
+
+
+
+
+
+
+
+
+<meta name="description" content="Suppose I hand my hardware wallet a PSBT with one of my SHRINCS public keys, but the key origin information is missing. How did I generate that key?">
+<meta name="author" content="Jeremy Rubin">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://rubin.io/bitcoin/2026/12/18/shrincs-pk-seed/">
+<meta property="og:title" content="SHRINCS: How to 'Splain your RandGen - Jeremy Rubin">
+<meta property="og:description" content="Suppose I hand my hardware wallet a PSBT with one of my SHRINCS public keys, but the key origin information is missing. How did I generate that key?">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://rubin.io/bitcoin/2026/12/18/shrincs-pk-seed/">
+<meta property="og:site_name" content="Jeremy Rubin">
+<meta property="og:locale" content="en_US">
+
+<meta property="og:image" content="https://rubin.io/public/img/jeremy.jpg">
+
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="twitter:image" content="https://rubin.io/public/img/jeremy.jpg">
+
+
+<meta name="twitter:site" content="@JeremyRubin">
+<meta name="twitter:creator" content="@JeremyRubin">
+
+
+<meta property="article:published_time" content="2026-12-18T00:00:00+00:00">
+
+<link rel="sitemap" type="application/xml" href="https://rubin.io/sitemap.xml">
+<link type="application/atom+xml" rel="alternate" href="https://rubin.io/feed.xml" title="Jeremy Rubin" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Jeremy Rubin",
+  "url": "https://rubin.io/",
+  "description": "Bitcoin research, smart contracts, and applied cryptography."
+}
+</script>
+
+
+  
+<!-- GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LF6VBT5B2T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LF6VBT5B2T');
+</script>
+
+
+  
+
+  <link rel="me" href="https://twitter.com/JeremyRubin">
+
+
+
+</head>
+
+    <body>
+        <a class="skip-link" href="#main">Skip to content</a>
+        <header class="site-header">
+    <div class="header-inner">
+        <div class="brand">
+            <a class="brand-mark" href="/">JR</a>
+            <div class="brand-text">
+                <a class="brand-name" href="/">Jeremy Rubin</a>
+                
+                <span class="brand-tagline">Bitcoin research, smart contracts, and applied cryptography.</span>
+                
+            </div>
+        </div>
+        <nav class="site-nav">
+            <a class="nav-link" href="/">Home</a>
+            <a class="nav-link" href="/blog/">Blog</a>
+            <a class="nav-link" href="/talks/">Talks</a>
+            <a class="nav-link" href="/projects/">Projects</a>
+            <a class="nav-link" href="/archive/">Site Index</a>
+        </nav>
+        <div class="site-actions">
+            
+            <a class="icon-button" href="/public/pdfs/resume.pdf" aria-label="Resume">
+                <i class="fa fa-file-text-o" aria-hidden="true"></i>
+            </a>
+            
+            
+            
+            <a class="icon-button" href="https://twitter.com/JeremyRubin" aria-label="Twitter">
+                <i class="fa fa-twitter" aria-hidden="true"></i>
+            </a>
+            
+        </div>
+    </div>
+</header>
+
+        <main id="main" class="content container">
+            <article class="post">
+    <header class="post-header">
+        <h1 class="post-title">SHRINCS: How to 'Splain your RandGen</h1>
+        
+        <p class="post-abstract">A hardware wallet can recover a derivation path from a SHRINCS public key without adding witness bytes.</p>
+        <span class="post-date">18 Dec 2026</span>
+    </header>
+    <div class="post-body">
+        <p>Suppose I hand my hardware wallet a PSBT with one of my SHRINCS public keys, but the key origin information is missing. How did I generate that key?</p>
+
+<p>I’d like my wallet to be able to tell me “account 7, change, child 42, unbalanced tree of depth 31” with one AES decryption. It should then take one SHRINCS key generation to check the answer.</p>
+
+<p>Following <a href="https://delvingbitcoin.org/t/deriving-shrincs-keys-from-a-bip39-seed-phrase/3583">the discussion of deriving SHRINCS keys from a BIP39 seed</a>, I think we can get that reverse lookup for zero additional witness bytes. The trick is to make part of the randomness we feed into key generation explain where it came from.</p>
+
+<h2 id="encrypt-the-path">Encrypt the path</h2>
+
+<p>In the <a href="https://github.com/SHRINCS/shrincs-bip/blob/main/SHRINCS.md#shrincs-keys">SHRINCS draft, v0.2.0</a>, the caller supplies three 16-byte seeds. One of them, <code class="language-plaintext highlighter-rouge">pk_seed</code>, gets copied verbatim into the public key.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>seed = sk_seed || sk_prf  || pk_seed
+pk   = pk_seed || sl_root || sf_root
+</code></pre></div></div>
+
+<p><code class="language-plaintext highlighter-rouge">pk_seed</code> is exactly one AES block. Use AES as a keyed permutation and put the ciphertext directly in <code class="language-plaintext highlighter-rouge">pk_seed</code>. There’s no IV or additional field to serialize. I’ll use AES-256, which has the same block size as AES-128.</p>
+
+<p>Derive two 256-bit keys, <code class="language-plaintext highlighter-rouge">K_loc</code> and <code class="language-plaintext highlighter-rouge">K_sign</code>, from the wallet master secret with separate KDF labels. Scope both to the network, wallet policy and encoding version. For concreteness, pack a path and the two FXMSS structure bytes into an eight-byte string <code class="language-plaintext highlighter-rouge">d</code>, most significant bit first.</p>
+
+<div class="table-scroll">
+
+  <table>
+    <thead>
+      <tr>
+        <th>Field</th>
+        <th style="text-align: right">Bits</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Account</td>
+        <td style="text-align: right">16</td>
+      </tr>
+      <tr>
+        <td>Receive (0) or change (1)</td>
+        <td style="text-align: right">1</td>
+      </tr>
+      <tr>
+        <td>Child index</td>
+        <td style="text-align: right">31</td>
+      </tr>
+      <tr>
+        <td>FXMSS shape</td>
+        <td style="text-align: right">8</td>
+      </tr>
+      <tr>
+        <td>FXMSS depth</td>
+        <td style="text-align: right">8</td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>pk_seed           = AES256_EncryptBlock(K_loc, d || zeros(8))
+sk_seed || sk_prf = HMAC_SHA256(K_sign, d)
+sk, pk            = shrincs_keygen(sk_seed || sk_prf || pk_seed, d[6:8])
+</code></pre></div></div>
+
+<p>Here <code class="language-plaintext highlighter-rouge">zeros(8)</code> means eight zero bytes. I include the tree structure in both derivations because changing the tree changes which key I’m asking for. The reverse lookup takes the first 16 bytes of the public key.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>d || check = AES256_DecryptBlock(K_loc, pk[0:16])
+if check != zeros(8): skip this key
+</code></pre></div></div>
+
+<p><strong>Determinism is the point.</strong> Given the same wallet secrets and path, I can always regenerate the same key. Under one <code class="language-plaintext highlighter-rouge">K_loc</code>, two distinct paths cannot produce the same <code class="language-plaintext highlighter-rouge">pk_seed</code>. A truncated HMAC would give me determinism too, but I’d have to try candidate paths or maintain an index. AES gives me the inverse.</p>
+
+<p><a href="https://zips.z.cash/zip-0032">Zcash ZIP 32</a> uses a similar trick to permute 88-bit diversifier indices. They need format-preserving encryption to fit 88 bits. We happen to have 128.</p>
+
+<h2 id="what-can-i-recover">What can I recover?</h2>
+
+<div class="table-scroll">
+
+  <table>
+    <thead>
+      <tr>
+        <th>What I give my wallet</th>
+        <th>What it can do</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>The path <code class="language-plaintext highlighter-rouge">d</code></td>
+        <td>Regenerate the key pair using the wallet secrets.</td>
+      </tr>
+      <tr>
+        <td>The public key</td>
+        <td>Decrypt the first 16 bytes, recover a candidate path, regenerate and check the full key.</td>
+      </tr>
+      <tr>
+        <td>Only <code class="language-plaintext highlighter-rouge">H(d)</code></td>
+        <td>Try plausible paths and compare hashes. The digest can’t be substituted for <code class="language-plaintext highlighter-rouge">d</code>.</td>
+      </tr>
+      <tr>
+        <td>Only a P2MR output</td>
+        <td>Derive candidate scripts and compare Merkle roots, or consult a wallet index.</td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
+
+<p>This last part is familiar from <a href="https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki">BIP32</a> wallets. A <a href="https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki#p2wpkh">P2WPKH output</a> contains a public-key hash. A <a href="https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki">Taproot output</a> contains a tweaked output key. Neither tells you the BIP32 path. Likewise, <a href="https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki#script-validation">P2MR</a> commits to the script tree. Its Merkle root isn’t the encrypted path.</p>
+
+<p>So this helps when I have a script in a PSBT, a saved public key, or a revealed leaf. It doesn’t eliminate gap limits or give me an xpub.</p>
+
+<p>One further distinction is critical for SHRINCS. <strong>Recovering a path tells me nothing about how many times I’ve signed.</strong> A missing counter must never mean “start at zero.” If I lose the state, the <a href="https://github.com/SHRINCS/shrincs-bip/blob/main/SHRINCS.md#on-managing-state">draft’s state management rules</a> require me to use the stateless path.</p>
+
+<h2 id="why-waste-64-bits-on-zeroes">Why waste 64 bits on zeroes?</h2>
+
+<p>When I decrypt an unrelated public seed I want to reject it before doing a keygen. The <a href="https://github.com/SHRINCS/shrincs-bip/blob/main/SHRINCS.md#key-generation">draft’s cost table</a> puts UXMSS depth 31 at 309,054 SHA-256 compressions and BXMSS depth 12 at 2,430,462. Even if I can afford one, I’d rather skip a million.</p>
+
+<p>I wondered whether I’d do better by using a checksum. Let <code class="language-plaintext highlighter-rouge">m</code> be a payload of <code class="language-plaintext highlighter-rouge">128 − c</code> bits. Compare these two AES plaintexts.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>m || c zero bits
+m || first_c_bits(SHA256(m))
+</code></pre></div></div>
+
+<p><strong>They’re exactly tied.</strong> For every possible <code class="language-plaintext highlighter-rouge">m</code>, each rule accepts exactly one suffix. Each therefore accepts <code class="language-plaintext highlighter-rouge">2^(128 − c)</code> out of <code class="language-plaintext highlighter-rouge">2^128</code> blocks. AES decryption permutes those blocks, so a uniformly random unrelated seed passes either test with probability <strong>2⁻ᶜ</strong>. The hash needn’t even be collision resistant for this argument. The first rule is just a constant checksum.</p>
+
+<p>The wallet can pick the tradeoff when defining its encoding.</p>
+
+<div class="table-scroll">
+
+  <table>
+    <thead>
+      <tr>
+        <th style="text-align: right">Check bits</th>
+        <th style="text-align: right">Available payload bits</th>
+        <th style="text-align: right">Expected false positives per million unrelated seeds</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="text-align: right">8</td>
+        <td style="text-align: right">120</td>
+        <td style="text-align: right">3,906</td>
+      </tr>
+      <tr>
+        <td style="text-align: right">16</td>
+        <td style="text-align: right">112</td>
+        <td style="text-align: right">15.26</td>
+      </tr>
+      <tr>
+        <td style="text-align: right">24</td>
+        <td style="text-align: right">104</td>
+        <td style="text-align: right">0.060</td>
+      </tr>
+      <tr>
+        <td style="text-align: right">32</td>
+        <td style="text-align: right">96</td>
+        <td style="text-align: right">0.000233</td>
+      </tr>
+      <tr>
+        <td style="text-align: right">64</td>
+        <td style="text-align: right">64</td>
+        <td style="text-align: right">5.42 × 10⁻¹⁴</td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
+
+<p>Those are extra candidates before any path or policy checks. If I keep my 64-bit path, use a 16-bit checksum and also require the remaining 48 bits to be zero, I still have 64 check bits. I get the 16-bit rate if I let those other 48 bits vary freely. For example, I could use them to encode additional derivation levels.</p>
+
+<p>I’d use zeroes. They’re cheaper to check. Either way, anyone can copy a valid <code class="language-plaintext highlighter-rouge">pk_seed</code> onto two unrelated roots. Validate the account and tree parameters against local limits <strong>before</strong> keygen, compare all 48 public-key bytes, then check the spending policy before treating an output as change.</p>
+
+<h2 id="can-we-reduce-this-to-aes-security">Can we reduce this to AES security?</h2>
+
+<p>The <a href="https://github.com/SHRINCS/shrincs-bip/blob/main/SHRINCS.md#shrincs_keygen">specified keygen</a> asks for 48 bytes from a cryptographically secure RNG. This wallet convention changes how those bytes are generated. Verification stays exactly the same. What if someone could forge more often because I generated 16 of those bytes by encrypting a path?</p>
+
+<p>Give me a black box <code class="language-plaintext highlighter-rouge">O</code> that implements either AES-256 under a secret random key or a uniformly random permutation of 128-bit blocks. I’ll run the alleged forger against a wallet that uses</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>pk_seed = O(d || zeros(8))
+</code></pre></div></div>
+
+<p>I can generate the other 32 bytes myself, build both trees, answer signing requests and check for a valid signature on a fresh message under one of the generated keys. I never need the AES key. If the forger succeeds more often in the AES world, I guess AES on a successful forgery and a random permutation otherwise. <strong>The difference in success probabilities is my distinguishing advantage.</strong> I don’t have to decrypt an arbitrary ciphertext or recover the AES key.</p>
+
+<p>Here’s the reduction sketch for one wallet. Assume independent uniform secret keys to start with, classical derivation and signing queries, and at most <code class="language-plaintext highlighter-rouge">q</code> distinct valid paths. Compare against ordinary multi-key SHRINCS using the same tree choices and signing limits. In every experiment, requesting a path twice returns the same key with the same ongoing signing state.</p>
+
+<ol>
+  <li>Replace HMAC-SHA256 with a random function. Any change in success distinguishes HMAC from a random function (the PRF experiment). Now each new path gets 32 independent random secret bytes.</li>
+  <li>Replace AES with a random permutation using the argument above. Each new path now gets a uniform 16-byte public seed <strong>without replacement</strong>. The forger can even choose valid paths adaptively, since the pseudorandom permutation (PRP) experiment lets me choose the inputs to <code class="language-plaintext highlighter-rouge">O</code>.</li>
+  <li>Ordinary random keygen draws public seeds <strong>with replacement</strong>. By the <a href="https://web.cs.ucdavis.edu/~rogaway/classes/227/spring05/book/main.pdf#page=79">PRP/PRF switching lemma</a>, the difference in success is at most <code class="language-plaintext highlighter-rouge">q(q−1)/2^129</code>.</li>
+</ol>
+
+<p>For forgery there’s a slightly nicer bound. Imagine sampling a list of <code class="language-plaintext highlighter-rouge">q</code> independent public seeds up front and using the next one for each new path. Call the event that the list has no repeats <code class="language-plaintext highlighter-rouge">D</code>. Conditioning on <code class="language-plaintext highlighter-rouge">D</code> gives exactly the without-replacement experiment, even if the forger stops early. For the event <code class="language-plaintext highlighter-rouge">F</code> that a forgery succeeds,</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Pr[F | D] ≤ Pr[F] / Pr[D]
+Pr[D]     ≥ 1 − q(q−1)/2^129
+</code></pre></div></div>
+
+<p>So, writing <code class="language-plaintext highlighter-rouge">p_random</code> for the ordinary multi-key forgery probability, we get</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>p_wallet ≤ Adv_PRF(HMAC) + Adv_PRP(AES) + p_random / Pr[D]
+</code></pre></div></div>
+
+<p>At a million paths the correction to <code class="language-plaintext highlighter-rouge">p_random</code> is a factor of about 1 + 1.47 × 10⁻²⁷. Only the two computational distinguishing advantages are additive in this version.</p>
+
+<p>This is an argument about the extra forgery risk of the derivation. It assumes the KDF gives us effectively independent keys, which costs its own distinguishing term if we start from a single master seed. It also assumes the forger sees public keys and signatures. I can’t use this forward-only simulation if the device reports the results of decrypting arbitrary seeds or if I hand out <code class="language-plaintext highlighter-rouge">K_loc</code>. A holder of <code class="language-plaintext highlighter-rouge">K_loc</code> can read paths, link keys and manufacture seeds that pass the filter. I’d keep it private.</p>
+
+<h2 id="test-vector">Test vector</h2>
+
+<p>For account 7, change index 42, UXMSS depth 31, I get the following using the draft’s keygen. All values are hex.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>K_loc     = 000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+K_sign    = 202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f
+AES input = 00078000002a001f0000000000000000
+
+pk_seed   = 1ab250a243d74fba9aef96153159fa4f
+sl_root   = 9cd3b4dd32210d7f3fec3faef516ed1e
+sf_root   = cb81c303c08dbf52909a626d648a64d5
+</code></pre></div></div>
+
+<h2 id="two-tempting-variations">Two tempting variations</h2>
+
+<p>I originally considered encrypting an arbitrary 16-byte message for Bob in <code class="language-plaintext highlighter-rouge">pk_seed</code>. If Bob knows the key and can specify the message, he can pick the public seed outright. Even without the key, repeated messages force repeats. For disclosure I’d generate my key independently and derive a document encryption key from a separate shared secret and the public key, e.g. <code class="language-plaintext highlighter-rouge">HMAC_SHA256(K_AB, "SHRINCS/document/v1" || pk)</code>. Bob can decrypt as soon as he sees the public key, possibly in a PSBT before broadcast.</p>
+
+<p>The draft also <a href="https://github.com/SHRINCS/shrincs-bip/blob/main/SHRINCS.md#disabling-a-signing-component">allows replacing a disabled component’s root</a>. I’d be more cautious about putting ciphertext there. The verifier still accepts a signature that reconstructs that root. For an independently fixed target this is a preimage-like problem. An arbitrary collision doesn’t suffice. If someone else gets to select the resulting root, how do I know they don’t already have a signing key for it? The reduction above keeps both roots honestly generated.</p>
+
+<p>I’d be curious which fields other wallet authors would spend the 128 bits on. How often do you find yourself with the public key but missing its origin, and how many extra key generations could your signer tolerate when scanning?</p>
+
+    </div>
+
+    
+    
+    
+
+    <div class="post-footer">
+        <h3>Share this post</h3>
+        <div class="post-share">
+            
+
+
+
+
+<div class="share-bar" role="list">
+  <a class="share-button" role="listitem"
+    href="https://twitter.com/intent/tweet?text=SHRINCS%3A+How+to+%27Splain+your+RandGen&url=https%3A%2F%2Frubin.io%2Fbitcoin%2F2026%2F12%2F18%2Fshrincs-pk-seed%2F"
+    target="_blank" rel="noopener">Twitter</a>
+  <a class="share-button" role="listitem"
+    href="https://news.ycombinator.com/submitlink?u=https%3A%2F%2Frubin.io%2Fbitcoin%2F2026%2F12%2F18%2Fshrincs-pk-seed%2F&t=SHRINCS%3A%20How%20to%20%27Splain%20your%20RandGen" target="_blank"
+    rel="noopener">HN</a>
+  <a class="share-button" role="listitem"
+    href="https://www.reddit.com/submit?url=https%3A%2F%2Frubin.io%2Fbitcoin%2F2026%2F12%2F18%2Fshrincs-pk-seed%2F&title=SHRINCS%3A+How+to+%27Splain+your+RandGen"
+    target="_blank" rel="noopener">Reddit</a>
+  <a class="share-button" role="listitem"
+    href="mailto:?subject=SHRINCS%3A+How+to+%27Splain+your+RandGen&body=https%3A%2F%2Frubin.io%2Fbitcoin%2F2026%2F12%2F18%2Fshrincs-pk-seed%2F">Email</a>
+  <a class="share-button" role="listitem"
+    href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Frubin.io%2Fbitcoin%2F2026%2F12%2F18%2Fshrincs-pk-seed%2F" target="_blank"
+    rel="noopener">LinkedIn</a>
+</div>
+
+        </div>
+    </div>
+</article>
+
+<aside class="related">
+  <h3>You might also enjoy...</h3>
+  <ul class="related-posts">
+    
+      <li>
+        <a href="/talks/2026/12/18/2020-01-30-chaincode-3/">
+          
+          <small><time datetime="2026-12-18T20:38:06+00:00">18 Dec 2026</time></small>
+        </a>
+      </li>
+    
+      <li>
+        <a href="/bitcoin/2026/12/18/shrincs-wallet-behavior/">
+          SHRINCS, wallet behavior and block capacity
+          <small><time datetime="2026-12-18T00:00:00+00:00">18 Dec 2026</time></small>
+        </a>
+      </li>
+    
+      <li>
+        <a href="/bitcoin/2025/05/04/delbrag-talk/">
+          Grokking DelBrag: Out-of-Band On-Chain Fraud Proofs through Circuit Garbling @ Bitcoin++ Austin
+          <small><time datetime="2025-05-04T00:00:00+00:00">04 May 2025</time></small>
+        </a>
+      </li>
+    
+  </ul>
+</aside>
+
+
+        </main>
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <p>&copy; 2011-2026 Jeremy Rubin. All rights reserved.</p>
+                <a href="/atom.xml">RSS</a>
+            </div>
+        </footer>
+    </body>
+</html>
