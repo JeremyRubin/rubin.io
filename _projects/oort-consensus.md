@@ -7,7 +7,8 @@ featured: True
 pic: /public/img/oort.jpg
 date: 2015-05-20
 ---
-<img src="/public/img/oort.jpg" alt="951 Gaspra. NASA." class="center-image" />
+
+<p><img src="/public/img/oort.jpg" alt="951 Gaspra. NASA." class="center-image" /></p>
 
 >For our 6.824 MIT Distributed Systems class final project, we wrote our own
 >implementation of the Stellar Consensus Protocol, working from the whitepaper

@@ -11,53 +11,46 @@ tags:
 Today we visited the <a href="http://www.primeasialeather.com">PrimeAsia Leather</a> Factory.
 
 
-<img src="https://www.dropbox.com/s/p6m1pr5llmmihbb/IMG_0298.JPG?raw=1" alt="Welcome to PrimeAsia" class="center-image" />
-A warm welcome.
-{: .caption}
+<p class="caption"><img src="https://www.dropbox.com/s/p6m1pr5llmmihbb/IMG_0298.JPG?raw=1" alt="Welcome to PrimeAsia" class="center-image" />
+A warm welcome.</p>
 
-<img src="https://www.dropbox.com/s/3hz414mnjf3inrt/IMG_0300.JPG?raw=1" alt="" class="center-image" />
-A 'real' welcome.
-{: .caption}
+<p class="caption"><img src="https://www.dropbox.com/s/3hz414mnjf3inrt/IMG_0300.JPG?raw=1" alt="" class="center-image" />
+A ‘real’ welcome.</p>
 
 
 The leather comes in to the factory pre-treated. The tannery is (typically) these days co-located with the slaughterhouse.
 At the tannery they chrome treat the raw leather and then put it in a shipping container to wherever it is going.
 
-<img src="https://www.dropbox.com/s/5gy8408la8tarxb/IMG_0305.JPG?raw=1" alt="" class="center-image" />
-Pile of raw leather "wet blues", waiting to be processed
-{: .caption}
+<p class="caption"><img src="https://www.dropbox.com/s/5gy8408la8tarxb/IMG_0305.JPG?raw=1" alt="" class="center-image" />
+Pile of raw leather “wet blues”, waiting to be processed</p>
 
-<img src="https://www.dropbox.com/s/3exymrt58a479wr/IMG_0303.JPG?raw=1" alt="" class="center-image" />
-Quality Inspection
-{: .caption}
+<p class="caption"><img src="https://www.dropbox.com/s/3exymrt58a479wr/IMG_0303.JPG?raw=1" alt="" class="center-image" />
+Quality Inspection</p>
 
 The leather is then cut through the middle (ie, reducing the thickness) to a top-grain piece and a suede piece.
 
-<img src="https://www.dropbox.com/s/otbddrkajga1cvg/splice.gif?raw=1" alt="" class="center-image" />
+<p><img src="https://www.dropbox.com/s/otbddrkajga1cvg/splice.gif?raw=1" alt="" class="center-image" /></p>
 
 The suede leather is then buffed down to standardize thickness. (the top-grain needs no buffing as it is cut to the right size).
 
 The leather dust is then captured and put into random products, like asphalt.
 
-<img src="https://www.dropbox.com/s/eag7mdd45ckwwtf/IMG_0317.JPG?raw=1" alt="" class="center-image" />
-Leather dust
-{: .caption}
+<p class="caption"><img src="https://www.dropbox.com/s/eag7mdd45ckwwtf/IMG_0317.JPG?raw=1" alt="" class="center-image" />
+Leather dust</p>
 
 The leathers are then dyed in these big tumblers. They can do any color -- they mix chemicals on site.
 
-<img src="https://www.dropbox.com/s/i2f1j96qrmicvzt/dye.gif?raw=1" alt="" class="center-image" />
+<p><img src="https://www.dropbox.com/s/i2f1j96qrmicvzt/dye.gif?raw=1" alt="" class="center-image" /></p>
 
 Oh that tumbler was just a baby, for color testing and sample runs. No. This is a tumbler:
 
-<img src="https://www.dropbox.com/s/pdq54x61p517n0v/big_dye.gif?raw=1" alt="" class="center-image" />
-Look at the people to get a sense of scale
-{: .caption}
+<p class="caption"><img src="https://www.dropbox.com/s/pdq54x61p517n0v/big_dye.gif?raw=1" alt="" class="center-image" />
+Look at the people to get a sense of scale</p>
 
 
 
-<img src="https://www.dropbox.com/s/xhxmcjob73ktvm7/IMG_0346.JPG?raw=1" alt="" class="center-image" />
-The dyed leather comes off the line
-{: .caption}
+<p class="caption"><img src="https://www.dropbox.com/s/xhxmcjob73ktvm7/IMG_0346.JPG?raw=1" alt="" class="center-image" />
+The dyed leather comes off the line</p>
 
 ## Post Processing
 
@@ -65,32 +58,30 @@ There's a myriad of leather post processing steps depending on the finished prod
 
 You can turn a cow into a crocodile:
 
-<img src="https://www.dropbox.com/s/kxvpjvd839l795m/IMG_0368.JPG?raw=1" alt="" class="center-image" />
-{: .caption}
+<p class="caption"><img src="https://www.dropbox.com/s/kxvpjvd839l795m/IMG_0368.JPG?raw=1" alt="" class="center-image" /></p>
 
 This is done by melting a plastic sheet into the leather.
 
 
 You can embed thermal-color change wax:
 
-<img src="https://www.dropbox.com/s/qiw5brassdcsuvv/thermal_wax.gif?raw=1" alt="" class="center-image" />
-{: .caption}
+<p class="caption"><img src="https://www.dropbox.com/s/qiw5brassdcsuvv/thermal_wax.gif?raw=1" alt="" class="center-image" /></p>
 
 
 Bright pink dyed and super soft suede: 
 
-<img src="https://www.dropbox.com/s/ps2nuscf4uy7sia/IMG_0361.JPG?raw=1" alt="" class="center-image" />
+<p><img src="https://www.dropbox.com/s/ps2nuscf4uy7sia/IMG_0361.JPG?raw=1" alt="" class="center-image" /></p>
 
 
 Waterproofed:
 
-<img src="https://www.dropbox.com/s/lhd1pwenz7ymnoh/IMG_0366.JPG?raw=1" alt="" class="center-image" />
+<p><img src="https://www.dropbox.com/s/lhd1pwenz7ymnoh/IMG_0366.JPG?raw=1" alt="" class="center-image" /></p>
 
 ## Testing
 
 A really cool section was the testing facilities. This ensures the quality of the finished product.
 
-<img src="https://www.dropbox.com/s/m0gp4niqisne6eo/testing.gif?raw=1" alt="" class="center-image" />
+<p><img src="https://www.dropbox.com/s/m0gp4niqisne6eo/testing.gif?raw=1" alt="" class="center-image" /></p>
 
 There are machines that can test the rigidity, flexibility, waterproofness, etc.
 
@@ -98,26 +89,21 @@ There are machines that can test the rigidity, flexibility, waterproofness, etc.
 
 Leather is notorious for pollution. At PrimeAsia, they have a big and fancy water purification plant on-site.
 
-<img src="https://www.dropbox.com/s/zxla0m2xis6xnhg/IMG_0382.JPG?raw=1" alt="" class="center-image" />
-We start our tour from the control panel
-{: .caption}
+<p class="caption"><img src="https://www.dropbox.com/s/zxla0m2xis6xnhg/IMG_0382.JPG?raw=1" alt="" class="center-image" />
+We start our tour from the control panel</p>
 
 
-<img src="https://www.dropbox.com/s/u6bfabjt9m9dqk4/IMG_0384.JPG?raw=1" alt="" class="center-image" />
-Water starts out a bit frothy (I believe it's a bacterial processing phase)
-{: .caption}
+<p class="caption"><img src="https://www.dropbox.com/s/u6bfabjt9m9dqk4/IMG_0384.JPG?raw=1" alt="" class="center-image" />
+Water starts out a bit frothy (I believe it’s a bacterial processing phase)</p>
 
 
-<img src="https://www.dropbox.com/s/cj1sf134gs634nh/IMG_0387.JPG?raw=1" alt="" class="center-image" />
-Water is cleaner!
-{: .caption}
+<p class="caption"><img src="https://www.dropbox.com/s/cj1sf134gs634nh/IMG_0387.JPG?raw=1" alt="" class="center-image" />
+Water is cleaner!</p>
 
-<img src="" alt="" class="center-image" />
-{: .caption}
+<p class="caption"><img src="" alt="" class="center-image" /></p>
 
-<img src="https://www.dropbox.com/s/6be038hipisdfzf/IMG_0389.JPG?raw=1" alt="" class="center-image" />
-Clean water comes out here.
-{: .caption}
+<p class="caption"><img src="https://www.dropbox.com/s/6be038hipisdfzf/IMG_0389.JPG?raw=1" alt="" class="center-image" />
+Clean water comes out here.</p>
 
 
 ## Trivia

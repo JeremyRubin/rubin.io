@@ -53,8 +53,7 @@ willing to give him the benefit of the doubt on the post removal. I shot him an
 email on August 29th and again on the 31st but he is yet to respond.
 
 
- ![No Response](/public/img/fucknazis.us/reddit-mod.png)
- {: .center-image }
+<p class="center-image"><img src="/public/img/fucknazis.us/reddit-mod.png" alt="No Response" /></p>
 
  His lack of response to me signals, but does not confirm, that it was him who
  censored Fuck Nazis and he is unwilling to justify his actions to me directly.

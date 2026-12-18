@@ -11,7 +11,7 @@ Watering trucks! Saw this during a night out. They go around and spray
 down all the fancy greenery.
 
 
-<img src="https://www.dropbox.com/s/qmza1bv8utlid9z/IMG_0244.JPG?raw=1" alt="" class="center-image" />
+<p><img src="https://www.dropbox.com/s/qmza1bv8utlid9z/IMG_0244.JPG?raw=1" alt="" class="center-image" /></p>
 
 
-<img src="https://www.dropbox.com/s/ecvqb87fe50re94/IMG_0243.JPG?raw=1" alt="" class="center-image" />
+<p><img src="https://www.dropbox.com/s/ecvqb87fe50re94/IMG_0243.JPG?raw=1" alt="" class="center-image" /></p>

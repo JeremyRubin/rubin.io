@@ -25,29 +25,28 @@ prices and couldn't find them for a good deal.  Just when I was about to give
 up, I found them at a price I could afford -- if I recall it was a few dollars
 a piece, but I needed a lot.
 
-<img src="https://www.dropbox.com/s/gtpkrgtlxk4hjtg/IMG_0294.JPG?raw=1" alt="" class="center-image" />
+<p><img src="https://www.dropbox.com/s/gtpkrgtlxk4hjtg/IMG_0294.JPG?raw=1" alt="" class="center-image" /></p>
 
 
 I laser cut a case for each humidifier out of acrylic and opened up each humidifier and attached a wire
 to trigger the toggle switch.
 
-<img src="https://www.dropbox.com/s/3y5zyd1433yddp2/IMG_0296.JPG?raw=1" alt="" class="center-image" />
+<p><img src="https://www.dropbox.com/s/3y5zyd1433yddp2/IMG_0296.JPG?raw=1" alt="" class="center-image" /></p>
 
 In order for it to look nice, I needed some good looking bottles, so I hit the grocery store, where I found:
 
-<img src="https://www.dropbox.com/s/xm58idnqu2o6de1/IMG_0915.JPG?raw=1" alt="" class="center-image" />
-A bicycle built from toothpaste.
-{: .caption}
+<p class="caption"><img src="https://www.dropbox.com/s/xm58idnqu2o6de1/IMG_0915.JPG?raw=1" alt="" class="center-image" />
+A bicycle built from toothpaste.</p>
 
 I didn't find any nice bottles, so I ended up using some ugly ones.
 
 
 The design uses 4x4 grid of individually controllable humidifiers connected to an arduino mega. Each of the bottle is filled with different fragrances.
 
-<img src="https://www.dropbox.com/s/dbhpdkn5x00uyrc/IMG_0916.JPG?raw=1" alt="" class="center-image" />
+<p><img src="https://www.dropbox.com/s/dbhpdkn5x00uyrc/IMG_0916.JPG?raw=1" alt="" class="center-image" /></p>
 
 I ended up running into trouble with the plastic case, so I cut a new one from wood.
 
 And the finished product:
 
-<img src="https://www.dropbox.com/s/x2p6e8yox5xcmzm/smell-demo-large2.gif?raw=1" alt="" class="center-image" />
+<p><img src="https://www.dropbox.com/s/x2p6e8yox5xcmzm/smell-demo-large2.gif?raw=1" alt="" class="center-image" /></p>

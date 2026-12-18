@@ -11,12 +11,12 @@ tags:
 
 This was fun! At the injection molder they had a massive pile of not being run molds
 
-<img src="https://www.dropbox.com/s/hj1nb7x8d7s7ugo/IMG_0015.JPG?raw=1" alt="" class="center-image" />
+<p><img src="https://www.dropbox.com/s/hj1nb7x8d7s7ugo/IMG_0015.JPG?raw=1" alt="" class="center-image" /></p>
 
 and about 20 machines which were cranking out parts. We got to see our mold for the class pried apart which was cool.
 
 
-<img src="https://www.dropbox.com/s/llkyy6q9898izvm/IMG_0017.JPG?raw=1" alt="" class="center-image" />
+<p><img src="https://www.dropbox.com/s/llkyy6q9898izvm/IMG_0017.JPG?raw=1" alt="" class="center-image" /></p>
 
 Molds are super complicated; I didn't have an appreciation for how hard they are to make before.
 

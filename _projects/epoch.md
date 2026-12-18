@@ -5,8 +5,7 @@ subtitle: Hansel and Gretel, left bread crumb trails as they went, but birds ate
 pic: /public/img/epoch.png
 date: 2019-10-26
 ---
-[![Tx Graph](/public/img/epoch.png)](https://github.com/bitcoin/bitcoin/pull/17268)
-{: .center-image .rounded }
+<p class="center-image rounded"><a href="https://github.com/bitcoin/bitcoin/pull/17268"><img src="/public/img/epoch.png" alt="Tx Graph" /></a></p>
 
 The Epoch Mempool is a project to improve the asymptotic complexity of many of
 the mempool's algorithms as well as makes them more performant in practice.

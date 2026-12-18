@@ -6,7 +6,8 @@ featured: True
 pic: /public/img/coq.png
 date: 2015-05-20
 ---
-<img src="/public/img/coq.png" alt="Some Inductive type" class="center-image" />
+
+<p><img src="/public/img/coq.png" alt="Some Inductive type" class="center-image" /></p>
 
 
 Digital Signal Processors and microcontrollers are used widely in a wide range

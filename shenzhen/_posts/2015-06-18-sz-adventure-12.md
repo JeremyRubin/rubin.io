@@ -9,9 +9,8 @@ tags:
 ---
 
 
-<img src="https://www.dropbox.com/s/90unrey3pm2fmft/engquer.JPG?raw=1" alt="" class="center-image" />
-Inside the King Kredie Engineering Query room
-{: .caption}
+<p class="caption"><img src="https://www.dropbox.com/s/90unrey3pm2fmft/engquer.JPG?raw=1" alt="" class="center-image" />
+Inside the King Kredie Engineering Query room</p>
 
 On Day 9 I mentioned that we had submitted our boards for Engineering Queries,
 but I didn't quite explain what those are.

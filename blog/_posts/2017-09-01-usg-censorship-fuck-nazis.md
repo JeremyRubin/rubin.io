@@ -34,17 +34,14 @@ explaining the transfer.
 
 
 
-![The Takedown](/public/img/fucknazis.us/unauth-transfer.png)
-{: .center-image }
+<p class="center-image"><img src="/public/img/fucknazis.us/unauth-transfer.png" alt="The Takedown" /></p>
 
-![The Takedown](/public/img/fucknazis.us/explanation.png)
-{: .center-image }
+<p class="center-image"><img src="/public/img/fucknazis.us/explanation.png" alt="The Takedown" /></p>
 
 
 I've sent Neustar an email requesting that they reinstate my registration, but I've not yet heard back from them.
 
-![Request to Reinstate](/public/img/fucknazis.us/reinstate-me.png)
-{: .center-image}
+<p class="center-image"><img src="/public/img/fucknazis.us/reinstate-me.png" alt="Request to Reinstate" /></p>
 
 
 

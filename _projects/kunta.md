@@ -6,6 +6,6 @@ pic: /public/img/fft.gif
 date: 2016-05-11
 ---
 
-<img src="/public/img/fft.gif" alt="FFT Sampler" class="center-image" />
-Kunta was a project done for 
-[Available on Github (soon)]()
+<p><img src="/public/img/fft.gif" alt="FFT Sampler" class="center-image" />
+Kunta was a project done for
+<a href="">Available on Github (soon)</a></p>

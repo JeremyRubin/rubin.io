@@ -6,7 +6,8 @@ pic: /public/img/force-desk.jpg
 featured: True
 date: 2015-12-20
 ---
-<img src="/public/img/force-desk.jpg" alt="Force Desk" class="center-image" />
+
+<p><img src="/public/img/force-desk.jpg" alt="Force Desk" class="center-image" /></p>
 
 Amid a growing number of thoroughly un-engaging electronic music
 performances, this works presents a novel electronic music device, Force Desk,

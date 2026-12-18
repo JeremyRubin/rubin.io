@@ -6,7 +6,8 @@ pic: /public/img/loupe.png
 featured: True
 date: 2014-10-05
 ---
-<img src="/public/img/loupe.png" alt="Picture of Loupe Device" class="center-image" />
+
+<p><img src="/public/img/loupe.png" alt="Picture of Loupe Device" class="center-image" /></p>
 
 I worked on Loupe when I interned at Nokia in the Summer of 2013. We published
 a paper on it in UIST 2014.

@@ -7,7 +7,7 @@ date: 2015-07-06
 ---
 
 
-<img src="https://www.dropbox.com/s/x2p6e8yox5xcmzm/smell-demo-large2.gif?raw=1" alt="" class="center-image" />
+<p><img src="https://www.dropbox.com/s/x2p6e8yox5xcmzm/smell-demo-large2.gif?raw=1" alt="" class="center-image" /></p>
 
 
 The smell clock is a device I built for the Shenzhen manufacturing bootcamp.

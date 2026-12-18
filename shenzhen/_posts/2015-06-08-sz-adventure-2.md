@@ -63,20 +63,18 @@ each floor is filled with vendors hawking components. The scale is enormous,
 and the prices are dirt cheap.
 
 
-<img src="https://www.dropbox.com/s/y0jymdoq4mrgyfa/IMG_0010.JPG?raw=1" alt="" class="center-image" />
-One floor...
-{: .caption}
+<p class="caption"><img src="https://www.dropbox.com/s/y0jymdoq4mrgyfa/IMG_0010.JPG?raw=1" alt="" class="center-image" />
+One floor…</p>
 
-<img src="https://www.dropbox.com/s/6zeg8yehru2yxaz/IMG_0011.JPG?raw=1" alt="" class="center-image" />
-Two floor, red floor, blue floor...
-{: .caption}
+<p class="caption"><img src="https://www.dropbox.com/s/6zeg8yehru2yxaz/IMG_0011.JPG?raw=1" alt="" class="center-image" />
+Two floor, red floor, blue floor…</p>
 
 Reels of 10,000 components can be had for less than it would cost to buy 5 of
 them at Radio Shack. There are also these incredible "recycling" markets which
 take old devices and tear them down and sell the parts. Walking around you can
 see people sorting parts from devices. When you go to the next floor, they will
 sell a slightly more put back together version and so on and so forth until you
-can get 'new' devices. It's hard to explain the bizzareness of these markets.
+can get ‘new’ devices. It's hard to explain the bizzareness of these markets.
 You can find phones, for example, in the shape of soccer balls, cars, miniature
 iphones, phones with a reading light, phones with massive batteries to charge
 other phones, and everything else under the sun. I just don't get who makes the
@@ -86,9 +84,8 @@ several of the other students) the miniature iPhone which runs full android,
 has 3g, and works quite well except for the fact that it is tiny as hell but
 locals were just as amused as we all were at them.
 
-<img src="https://www.dropbox.com/s/ke4j5zen5dafzdb/IMG_0014.JPG?raw=1" alt="" class="center-image" />
-Tiny phone, but runs full android and has 3g!
-{: .caption}
+<p class="caption"><img src="https://www.dropbox.com/s/ke4j5zen5dafzdb/IMG_0014.JPG?raw=1" alt="" class="center-image" />
+Tiny phone, but runs full android and has 3g!</p>
 
 Following the tour of the markets, we went back to the hackerspace, did our
 errand (getting access cards), and then headed over to dinner with everyone

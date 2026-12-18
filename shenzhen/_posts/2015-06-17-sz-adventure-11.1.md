@@ -55,13 +55,10 @@ Printing presses -- or at least this very awesome one -- can accommodate a lot o
 Here are a few examples of special processes 
 
 
-<img src="" alt="" class="center-image" />
-Adding a bookmark
-{: .caption}
+<p class="caption"><img src="" alt="" class="center-image" />
+Adding a bookmark</p>
 
-<img src="" alt="" class="center-image" />
-Plastic window
-{: .caption}
+<p class="caption"><img src="" alt="" class="center-image" />
+Plastic window</p>
 
-<img src="" alt="" class="center-image" />
-{: .caption}
+<p class="caption"><img src="" alt="" class="center-image" /></p>
