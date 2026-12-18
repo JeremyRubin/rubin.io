@@ -67,6 +67,3 @@ target = "static/CNAME"
 [[module.mounts]]
 source = "LICENSE.md"
 target = "static/LICENSE.md"
-[[module.mounts]]
-source = "README.md"
-target = "static/README.md"
