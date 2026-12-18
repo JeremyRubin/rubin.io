@@ -939,6 +939,16 @@ pre code {
   color: #f3e7d6;
 }
 
+.post-body .table-scroll {
+  overflow-x: auto;
+  margin-bottom: 1rem;
+}
+
+.post-body summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
 table {
   width: 100%;
   border-collapse: collapse;
