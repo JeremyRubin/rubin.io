@@ -7,7 +7,7 @@ pic: /public/img/meit.png
 date: 2013-01-30
 ---
 
-![MeIT in action]({{site.baseurl}}{{page.pic}})
+![MeIT in action](/public/img/meit.png)
 This was my entry to MIT's 6.470 IAP competition. I've taken it offline, so it
 is no longer available for use -- sorry!
 

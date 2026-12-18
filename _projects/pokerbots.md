@@ -7,7 +7,7 @@ pic: /public/img/poker.png
 date: 2013-01-13
 ---
 
-![Pokerbots Mascot]({{site.baseurl}}{{page.pic}})
+![Pokerbots Mascot](/public/img/poker.png)
 
 I competed in Pokerbots IAP contest with a brother from my fraternity, and we
 won second place in the new team bracket! Check out [the

@@ -24,17 +24,17 @@ facility!
 
 Check out some of the really cool pieces designed here:
 
-![](https://www.dropbox.com/s/2pazk2z8pmg4pyb/copper.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/2pazk2z8pmg4pyb/copper.JPG?raw=1" alt="" class="center-image" />
 {: .caption}
 
-![](https://www.dropbox.com/s/5wng153zi8425g4/zebra.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/5wng153zi8425g4/zebra.JPG?raw=1" alt="" class="center-image" />
 {: .caption}
 
 
-![](https://www.dropbox.com/s/rjs58cwipnu0338/punk.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/rjs58cwipnu0338/punk.JPG?raw=1" alt="" class="center-image" />
 {: .caption}
 
-![](https://www.dropbox.com/s/p3cvvngoizpg86p/trio.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/p3cvvngoizpg86p/trio.JPG?raw=1" alt="" class="center-image" />
 {: .caption}
 
 
@@ -49,58 +49,58 @@ A mannequin starts with a sculptor making a small mockup to play with style and
 form:
 
 
-![](https://www.dropbox.com/s/vgc343jv7xnagk9/miniman.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/vgc343jv7xnagk9/miniman.JPG?raw=1" alt="" class="center-image" />
 {: .caption}
 
 Then the sculptor produces a master mannequin:
 
 
-![](https://www.dropbox.com/s/qnnv9ky97uqlp4m/wireframe.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/qnnv9ky97uqlp4m/wireframe.JPG?raw=1" alt="" class="center-image" />
 Wireframe model.
 {: .caption}
 
 
-![](https://www.dropbox.com/s/k9w1muvcdwi95gg/form.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/k9w1muvcdwi95gg/form.JPG?raw=1" alt="" class="center-image" />
 Shaping the form.
 {: .caption}
 
 From that mannequin, molds are made:
 
 
-![](https://www.dropbox.com/s/36t4joza2kkmfls/mold.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/36t4joza2kkmfls/mold.JPG?raw=1" alt="" class="center-image" />
 {: .caption}
 
 
 From the molds, mannequins are cast:
 
-![](https://www.dropbox.com/s/n43vt195oz4q4ng/glass.gif?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/n43vt195oz4q4ng/glass.gif?raw=1" alt="" class="center-image" />
 Casts are done using fiberglass
 {: .caption}
 
-![](https://www.dropbox.com/s/t6vj8b42fylz415/sadmold.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/t6vj8b42fylz415/sadmold.JPG?raw=1" alt="" class="center-image" />
 A particularly sad looking mold curing.
 {: .caption}
 
 The factory operates at a pretty large scale!
 
-![](https://www.dropbox.com/s/bwb58fzt7d7lzwa/scale.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/bwb58fzt7d7lzwa/scale.JPG?raw=1" alt="" class="center-image" />
 A lot of casts being made!
 {: .caption}
 
 I like this show because you can see casts being freshly opened and queued for
 the next phase.
 
-![](https://www.dropbox.com/s/ppnuf53hatcjucx/opening.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/ppnuf53hatcjucx/opening.JPG?raw=1" alt="" class="center-image" />
 {: .caption}
 
 After casting, the mannequins are powdercoated/painted/glossed.
 
-![](https://www.dropbox.com/s/gqmncv9mad2fkcl/painting.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/gqmncv9mad2fkcl/painting.JPG?raw=1" alt="" class="center-image" />
 {: .caption}
 
 After painting, blemishes are marked and repaired:
 
-![](https://www.dropbox.com/s/2x84xoewd6mvlcn/blem.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/2x84xoewd6mvlcn/blem.JPG?raw=1" alt="" class="center-image" />
 Red tape is used to mark the faults.
 {: .caption}
 
@@ -108,7 +108,7 @@ Red tape is used to mark the faults.
 
 Optionally, cosmetics (or other finishing touches) are applied:
 
-![](https://www.dropbox.com/s/y14zu3padyyb6cl/cosmetics1.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/y14zu3padyyb6cl/cosmetics1.JPG?raw=1" alt="" class="center-image" />
 {: .caption}
 
 The Archives:
@@ -116,11 +116,11 @@ The Archives:
 They keep copies of various parts of mannequins that they have produced in the
 past, in case they want to reference old work.
 
-![](https://www.dropbox.com/s/ov303y4jd3xx0py/archive.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/ov303y4jd3xx0py/archive.JPG?raw=1" alt="" class="center-image" />
 {: .caption}
 
 
-![](https://www.dropbox.com/s/qp3g7kgxhgyabbk/headarchive.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/qp3g7kgxhgyabbk/headarchive.JPG?raw=1" alt="" class="center-image" />
 Headroom?
 {: .caption}
 
@@ -132,7 +132,7 @@ It was not quite as involved as the one at the leather treatment facility, but
 this factory does do a lot of sanding and painting so they treat their waste
 water on-site.
 
-![](https://www.dropbox.com/s/h1aal3z0pfqipgl/water.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/h1aal3z0pfqipgl/water.JPG?raw=1" alt="" class="center-image" />
 {: .caption}
 
 ## Oddities
@@ -140,17 +140,17 @@ water on-site.
 There are definitely odd things to see in a mannequin factory, or if not odd,
 visually striking sights. Here are a few images, left without comment:
 
-![](https://www.dropbox.com/s/egatm1nrt2uuo1i/oddity1.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/egatm1nrt2uuo1i/oddity1.JPG?raw=1" alt="" class="center-image" />
 {: .caption}
 
-![](https://www.dropbox.com/s/ivp0qffooeud4e4/oddity2.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/ivp0qffooeud4e4/oddity2.JPG?raw=1" alt="" class="center-image" />
 {: .caption}
 
 
-![](https://www.dropbox.com/s/94bornea5wnkxbl/oddity3.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/94bornea5wnkxbl/oddity3.JPG?raw=1" alt="" class="center-image" />
 {: .caption}
 
-![](https://www.dropbox.com/s/abkgj1jp4g4ecnb/oddity4.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/abkgj1jp4g4ecnb/oddity4.JPG?raw=1" alt="" class="center-image" />
 {: .caption}
 
 
@@ -158,7 +158,7 @@ visually striking sights. Here are a few images, left without comment:
 
 I got a really fantastic parting gift at this factory... an arm!
 
-![](https://www.dropbox.com/s/gxx9rs7oajwwx4k/gift.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/gxx9rs7oajwwx4k/gift.JPG?raw=1" alt="" class="center-image" />
 {: .caption}
 
 This will be fun to take through customs...

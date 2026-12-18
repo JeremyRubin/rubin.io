@@ -4,7 +4,7 @@ disqusId: b18821f70b51a90e85f125e2971654a85e94d554
 layout: post
 title: United States Government Censorship of Fuck Nazis Virtual Lapel Pin
 subtitle: My Right to Say "Fuck Nazis"
-date: 2017-09-1 00:10
+date: 2017-09-01T00:10:00Z
 ---
 
 When I woke up in the morning of September 1st, 2017 I immediately began my

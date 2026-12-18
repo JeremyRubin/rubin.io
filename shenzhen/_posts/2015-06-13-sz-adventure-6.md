@@ -22,6 +22,6 @@ Orchard is really cool, you can read more about it <a href="http://www.kosagi.co
 
 My customization is adding a sensor chip called an APDS 9960. It's a hell of a sensor: it can do ambient light, proximity, and gesture sensing baked into a tiny tiny package and communicates over I2C.
 
-![](https://shenzhenadventure.files.wordpress.com/2015/06/apds9960.png){: .center-image}
+<img src="https://shenzhenadventure.files.wordpress.com/2015/06/apds9960.png" alt="" class="center-image" />
 
 Originally I was going to try to do a radio astronomy antenna on the board, so that you could chuck out a bunch of orchard boards in a field and make a radio telescope, but getting the RF engineering correct was going to be too difficult for the scope of the course and my background in said materials.

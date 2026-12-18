@@ -25,4 +25,4 @@ date: 2014-12-11
 
 For our final project, we implemented a cache-coherent multicore processor with a dedicated message passing bus to bypass cache coherence overhead.
 
-[See more about our design]({{site.baseurl}}/public/pdfs/175presentation.pdf)
+[See more about our design](/public/pdfs/175presentation.pdf)

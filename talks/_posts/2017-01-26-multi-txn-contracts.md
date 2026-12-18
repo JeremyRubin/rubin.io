@@ -15,4 +15,4 @@ Analysis and Security Engineering 2017 conference on some of my forthcoming
 research. While it's still a bit green, I was excited to share some of the work I'd
 been doing on multi-transaction contracts.
 
-[Slides Here]({{site.baseurl}}/public/pdfs/multi-txn-contracts.pdf)
+[Slides Here](/public/pdfs/multi-txn-contracts.pdf)

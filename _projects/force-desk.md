@@ -8,7 +8,7 @@ pic: /public/img/force-desk.jpg
 featured: True
 date: 2015-12-20
 ---
-![Force Desk]({{site.baseurl}}{{page.pic}}){: .center-image}
+<img src="/public/img/force-desk.jpg" alt="Force Desk" class="center-image" />
 
 Amid a growing number of thoroughly un-engaging electronic music
 performances, this works presents a novel electronic music device, Force Desk,
@@ -18,4 +18,4 @@ the haptic response level is easily customized. As such the Force Desk is
 potentially suited to the development of a new style of virtuosic laptop based
 performances.
 
-[Read the full report]({{site.baseurl}}/public/pdfs/force-desk.pdf)
+[Read the full report](/public/pdfs/force-desk.pdf)

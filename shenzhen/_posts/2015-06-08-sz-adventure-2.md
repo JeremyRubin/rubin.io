@@ -65,11 +65,11 @@ each floor is filled with vendors hawking components. The scale is enormous,
 and the prices are dirt cheap.
 
 
-![](https://www.dropbox.com/s/y0jymdoq4mrgyfa/IMG_0010.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/y0jymdoq4mrgyfa/IMG_0010.JPG?raw=1" alt="" class="center-image" />
 One floor...
 {: .caption}
 
-![](https://www.dropbox.com/s/6zeg8yehru2yxaz/IMG_0011.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/6zeg8yehru2yxaz/IMG_0011.JPG?raw=1" alt="" class="center-image" />
 Two floor, red floor, blue floor...
 {: .caption}
 
@@ -88,7 +88,7 @@ several of the other students) the miniature iPhone which runs full android,
 has 3g, and works quite well except for the fact that it is tiny as hell but
 locals were just as amused as we all were at them.
 
-![](https://www.dropbox.com/s/ke4j5zen5dafzdb/IMG_0014.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/ke4j5zen5dafzdb/IMG_0014.JPG?raw=1" alt="" class="center-image" />
 Tiny phone, but runs full android and has 3g!
 {: .caption}
 

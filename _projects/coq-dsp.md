@@ -8,7 +8,7 @@ featured: True
 pic: /public/img/coq.png
 date: 2015-05-20
 ---
-![Some Inductive type]({{site.baseurl}}{{page.pic}}){: .center-image }
+<img src="/public/img/coq.png" alt="Some Inductive type" class="center-image" />
 
 
 Digital Signal Processors and microcontrollers are used widely in a wide range
@@ -30,4 +30,4 @@ includes an 8051 simulator, a prototyping framework for mocking out
 specifications, and some higher level constructs to help programmers formalize
 the behavior and run time of control loops.
 
-[Read the full report here]({{site.baseurl}}/public/pdfs/888report.pdf)
+[Read the full report here](/public/pdfs/888report.pdf)

@@ -6,7 +6,7 @@ title: Grafitti Codes
 pic: /public/img/graffiti.png
 date: 2013-04-02
 ---
-![graffiti codes logo]({{site.baseurl}}{{page.pic}})
+![graffiti codes logo](/public/img/graffiti.png)
 Grafitti codes allow users to encode a 
 small piece of information into a physical space. It uses 
 accelerometer based paths to unlock data. These paths can be 

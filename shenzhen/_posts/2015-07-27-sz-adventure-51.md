@@ -13,7 +13,7 @@ Well, my travels in Asia are over. What better way to wrap things up
 than to make tea ceremony with mom and take photos on a shenzhen-selfie stick.
 
 
-![](https://www.dropbox.com/s/nhju1iddy6wmr9c/IMG_1300.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/nhju1iddy6wmr9c/IMG_1300.JPG?raw=1" alt="" class="center-image" />
 
 
-![](https://www.dropbox.com/s/dikp5tyzoqdcpbp/IMG_1310.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/dikp5tyzoqdcpbp/IMG_1310.JPG?raw=1" alt="" class="center-image" />

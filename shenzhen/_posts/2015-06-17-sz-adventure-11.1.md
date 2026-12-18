@@ -57,13 +57,13 @@ Printing presses -- or at least this very awesome one -- can accommodate a lot o
 Here are a few examples of special processes 
 
 
-![](){: .center-image}
+<img src="" alt="" class="center-image" />
 Adding a bookmark
 {: .caption}
 
-![](){: .center-image}
+<img src="" alt="" class="center-image" />
 Plastic window
 {: .caption}
 
-![](){: .center-image}
+<img src="" alt="" class="center-image" />
 {: .caption}

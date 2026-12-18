@@ -8,6 +8,6 @@ pic: /public/img/fft.gif
 date: 2016-05-11
 ---
 
-![FFT Sampler]({{site.baseurl}}{{page.pic}}){: .center-image }
+<img src="/public/img/fft.gif" alt="FFT Sampler" class="center-image" />
 Kunta was a project done for 
 [Available on Github (soon)]()

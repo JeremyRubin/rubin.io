@@ -35,4 +35,4 @@ Abstract:
 > spectrum allocation, stock issuance, and currency.
 
 
-[See the full report here]({{site.baseurl}}/public/pdfs/jeremyrubinthesis.pdf)
+[See the full report here](/public/pdfs/jeremyrubinthesis.pdf)

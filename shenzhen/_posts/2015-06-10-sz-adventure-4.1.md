@@ -14,12 +14,12 @@ Today (Day 4) was awesome, we toured various manufacturers to see the "end to
 end" development of a device. I've broken out the blogposts on each factory separately.
 
 <ul>
-<li><a href="{{site.baseurl}}/2015/06/10/sz-adventure-4.2/">Injection Molding</a></li>
-<li><a href="{{site.baseurl}}/2015/06/10/sz-adventure-4.3/">Injection Mold Factory</a></li>
-<li><a href="{{site.baseurl}}/2015/06/10/sz-adventure-4.4/">PCB Factory</a></li>
-<li><a href="{{site.baseurl}}/2015/06/10/sz-adventure-4.5/">Automated SMT/Board Population</a></li>
-<li><a href="{{site.baseurl}}/2015/06/10/sz-adventure-4.6/">Assembly Line</a></li>
-<li><a href="{{site.baseurl}}/2015/06/10/sz-adventure-4.7/">Toy Prototyping Shop</a></li>
+<li><a href="/2015/06/10/sz-adventure-4.2/">Injection Molding</a></li>
+<li><a href="/2015/06/10/sz-adventure-4.3/">Injection Mold Factory</a></li>
+<li><a href="/2015/06/10/sz-adventure-4.4/">PCB Factory</a></li>
+<li><a href="/2015/06/10/sz-adventure-4.5/">Automated SMT/Board Population</a></li>
+<li><a href="/2015/06/10/sz-adventure-4.6/">Assembly Line</a></li>
+<li><a href="/2015/06/10/sz-adventure-4.7/">Toy Prototyping Shop</a></li>
 </ul>
 
 <strong>Lunch:</strong>

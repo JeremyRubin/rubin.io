@@ -37,4 +37,4 @@ For my final project, I worked on the following:
 >practices makes reasoning about application security much easier. For my
 >final project, I augmented JOS with an inter environment capabilities system.
 
-[See the full report here]({{site.baseurl}}/public/pdfs/828report.pdf)
+[See the full report here](/public/pdfs/828report.pdf)

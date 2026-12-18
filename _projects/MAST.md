@@ -17,4 +17,4 @@ date: 2014-12-11
 >project, we formalize and implement a data structure called the Merkelized
 >Abstract Syntax Tree (MAST) to address both data integrity and compression.
 
-[See the full report here]({{site.baseurl}}/public/pdfs/858report.pdf)
+[See the full report here](/public/pdfs/858report.pdf)

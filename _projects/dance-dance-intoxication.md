@@ -9,7 +9,7 @@ featured: True
 date: 2013-08-01
 ---
 
-![Robot Bartender]({{site.baseurl}}{{page.pic}})
+![Robot Bartender](/public/img/500sw.jpg)
 The 500SW was a project I built 
 with the other Nokia interns. It  
 was a 6 ingredient Barbot which 

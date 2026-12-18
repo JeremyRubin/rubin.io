@@ -8,7 +8,7 @@ pic: /public/img/scbtc_logo.png
 featured: True
 date: 2015-09-12
 ---
-![Scaling Bitcoin Logo]({{site.baseurl}}{{page.pic}})
+![Scaling Bitcoin Logo](/public/img/scbtc_logo.png)
 
 I was very proud to have served as Program Chair for the 2015 Scaling Bitcoin conference in Montreal.
 

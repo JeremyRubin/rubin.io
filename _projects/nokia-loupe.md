@@ -8,7 +8,7 @@ pic: /public/img/loupe.png
 featured: True
 date: 2014-10-05
 ---
-![Picture of Loupe Device]({{site.baseurl}}{{page.pic}}){: .center-image}
+<img src="/public/img/loupe.png" alt="Picture of Loupe Device" class="center-image" />
 
 I worked on Loupe when I interned at Nokia in the Summer of 2013. We published
 a paper on it in UIST 2014.
@@ -23,4 +23,4 @@ a paper on it in UIST 2014.
 > information feeds.
 
 
-[See the full paper here]({{site.baseurl}}/public/pdfs/loupe.pdf)
+[See the full paper here](/public/pdfs/loupe.pdf)

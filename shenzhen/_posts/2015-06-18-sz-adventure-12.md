@@ -11,7 +11,7 @@ tags:
 ---
 
 
-![](https://www.dropbox.com/s/90unrey3pm2fmft/engquer.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/90unrey3pm2fmft/engquer.JPG?raw=1" alt="" class="center-image" />
 Inside the King Kredie Engineering Query room
 {: .caption}
 

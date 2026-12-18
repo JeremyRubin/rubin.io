@@ -12,4 +12,4 @@ abstract: "Practical guide to getting started contributing to Bitcoin Core, incl
 
 I gave a talk at the Digital Garage New Context Conference San Francisco on how to begin contributing to Bitcoin.
 
-[Slides Here]({{site.baseurl}}/public/pdfs/ContributeToBitcoin.pdf)
+[Slides Here](/public/pdfs/ContributeToBitcoin.pdf)

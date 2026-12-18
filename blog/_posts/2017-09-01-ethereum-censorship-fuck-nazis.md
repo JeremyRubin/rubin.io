@@ -3,7 +3,7 @@ comments: True
 disqusId: 7afe9cfb698f6f8bb4936411b47c7bb552721f73
 layout: post
 title: Censorship by Ethereum Maintainers
-date: 2017-09-1 00:00
+date: 2017-09-01T00:00:00Z
 ---
 
 The Ethereum Maintainers and Moderators inexplicably took actions to censor the
@@ -25,7 +25,7 @@ interpret a like on Twitter as at least a weak endorsement (the twitter-meme
 "RT not endorsement" can be taken to imply that while retweeting is not
 endorsement, maybe liking is).
 
-[ ![Vitalik likes a libelous tweet](/public/img/fucknazis.us/vitalik-scam.png){: .center-image } ](https://twitter.com/avsa/status/902163764258144257)
+[ <img src="/public/img/fucknazis.us/vitalik-scam.png" alt="Vitalik likes a libelous tweet" class="center-image" /> ](https://twitter.com/avsa/status/902163764258144257)
 
 From my perspective, Vitalik's implicit endorsement of a libelous
 message claiming that I am perpetrating fraud with Fuck Nazis is the only
@@ -47,7 +47,7 @@ had been on the front page, leading me to believe it was removed for no logical
 reason other than distaste for the issue involved.
 
 
-[ ![Removed from /r/ethereum](/public/img/fucknazis.us/eth-censored.png){: .center-image} ](https://www.reddit.com/r/ethereum/search?q=Fuck+Nazis&restrict_sr=on&sort=relevance&t=all)
+[ <img src="/public/img/fucknazis.us/eth-censored.png" alt="Removed from /r/ethereum" class="center-image" /> ](https://www.reddit.com/r/ethereum/search?q=Fuck+Nazis&restrict_sr=on&sort=relevance&t=all)
 
 
 I met Vitalik back in 2014, in the very early days of Ethereum, so I was

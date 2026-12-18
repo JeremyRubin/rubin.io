@@ -7,7 +7,7 @@ subtitle: finally...
 date: 2016-06-03
 pic: /public/img/nerdy.png
 ---
-![I'm the biggest nerd]({{site.baseurl}}{{page.pic}}){: .center-image }
+<img src="/public/img/nerdy.png" alt="I&#x27;m the biggest nerd" class="center-image" />
 
 Well, I did it: I graduated MIT with my S.B. and M.Eng in 4 years! And
 apparently I was the <a

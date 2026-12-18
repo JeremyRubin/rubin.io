@@ -8,7 +8,7 @@ pic: /public/img/raop.png
 date: 2014-01-01
 ---
 
-![raop homepage]({{site.baseurl}}{{page.pic}})
+![raop homepage](/public/img/raop.png)
 This past semester, I have been working on a project (viewable here) for my
 Comparative Media Studies (CMS) independent study with Chris Peterson (CMS.603
         class). Chris is a fantastic mentor, and I will be TA'ing a class on Reddit for

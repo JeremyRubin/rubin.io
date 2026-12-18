@@ -29,4 +29,4 @@ How does one respond to an attack?
 
 With weapons.
 
-[Read the full report]({{site.baseurl}}/public/pdfs/cms360report.pdf)
+[Read the full report](/public/pdfs/cms360report.pdf)

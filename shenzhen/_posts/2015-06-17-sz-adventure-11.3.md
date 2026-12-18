@@ -10,7 +10,7 @@ tags:
   - lifestyle
 ---
 
-![](https://www.dropbox.com/s/uku47k5rpa0yndd/tea.JPG?raw=1){: .center-image}
+<img src="https://www.dropbox.com/s/uku47k5rpa0yndd/tea.JPG?raw=1" alt="" class="center-image" />
 
 The printing press guys were really the best -- so good, they get three posts
 for one day!

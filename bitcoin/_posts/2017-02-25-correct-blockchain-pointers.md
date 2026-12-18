@@ -7,7 +7,7 @@ date: 2017-02-25
 permalink: /blog/2017/02/25/correct-blockchain-pointers/
 ---
 
-![This is correct]({{site.baseurl}}/public/img/bitcoin/blockchainpointers.png)
+![This is correct](/public/img/bitcoin/blockchainpointers.png)
 
 One of my major pet peeves in presentations about the blockchain is that most
 people seem to draw the arrows/pointers in the incorrect direction.

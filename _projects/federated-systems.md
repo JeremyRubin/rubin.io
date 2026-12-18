@@ -22,4 +22,4 @@ systems. In reflection, I will also provide several suggestions on how
 system developers might harden their use of this paradigm.
 
 
-[Read the full report here]({{site.baseurl}}/public/pdfs/federation.pdf)
+[Read the full report here](/public/pdfs/federation.pdf)
