@@ -54,4 +54,3 @@ Inspecting the boards quality visually, they cut out a chunk of board, encase it
 They also digitally check every single board for continuity/impedance.  This machine essentially has two needles it touches between each point to test,
 
 <p><img src="https://www.dropbox.com/s/jgfp1zp2uqg68we/tester2.gif?raw=1" alt="" class="center-image" /></p>
-

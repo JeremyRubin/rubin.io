@@ -34,4 +34,3 @@ We got to go to AQS to see one of their board population/smt lines. This was fuc
 - Solder machine ( a pool of solder grazes the board)
 
 <p><img src="https://www.dropbox.com/s/9nrt7zu5jbqkvdh/IMG_0049.JPG?raw=1" alt="" class="center-image" /></p>
-

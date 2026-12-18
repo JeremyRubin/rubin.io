@@ -8,7 +8,7 @@ tags:
 
 The Zipper factory tour was courtesy of [Daniel Liang](http://danielliang.com/randomness/).
 This was one of the more detailed tours; there's a whole lot that goes into a zipper! Daniel's factory
-is also super large as it is essentially end-to-end, raw materials go in such as bulk plastic and metal, and 
+is also super large as it is essentially end-to-end, raw materials go in such as bulk plastic and metal, and
 finished spools of zipper material and zips come out.
 
 
@@ -64,7 +64,7 @@ These machines knit in the filaments into a plastic zipper. This is either onto 
 
 <p><img src="https://www.dropbox.com/s/sde4tpradlqmrmz/standalone.JPG?raw=1" alt="" class="center-image" /></p>
 
-## Slider Making 
+## Slider Making
 
 A Zipper Slider starts out
 looking like this:

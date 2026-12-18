@@ -32,4 +32,3 @@ What struck me most is that we were like an hour out of the city by subway but i
 
 
 The amount of construction in the region is insane.
-

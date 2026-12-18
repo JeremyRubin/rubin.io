@@ -66,7 +66,7 @@ You can embed thermal-color change wax:
 <p class="caption"><img src="https://www.dropbox.com/s/qiw5brassdcsuvv/thermal_wax.gif?raw=1" alt="" class="center-image" /></p>
 
 
-Bright pink dyed and super soft suede: 
+Bright pink dyed and super soft suede:
 
 <p><img src="https://www.dropbox.com/s/ps2nuscf4uy7sia/IMG_0361.JPG?raw=1" alt="" class="center-image" /></p>
 
@@ -109,5 +109,3 @@ Clean water comes out here.</p>
 Leather is cheaper than I thought. It was maybe $100 for a whole pelt.
 
 There's no natural leather color. After chrome tanning, all leather is blue-gray.
-
-

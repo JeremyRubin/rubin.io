@@ -61,5 +61,3 @@ Rice-o-meter
 Measures transparency, whiteness, and the milling degree to judge quality.</p>
 
 There were several other tests as well, including an amylose test.
-
-

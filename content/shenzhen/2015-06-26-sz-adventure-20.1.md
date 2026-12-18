@@ -140,9 +140,3 @@ This will be fun to take through customs...
 
 I'd love to do a project with it like turn it into a handy desk lamp. It's made
 of a very nice quality wood.
-
-
-
-
-
-

@@ -48,7 +48,7 @@ Did I mention that it's a large factory?
 <p><img src="https://www.dropbox.com/s/pyxn805qqhw0w3d/IMG_0722.JPG?raw=1" alt="" class="center-image" /></p>
 
 
-## Shipping 
+## Shipping
 
 <p><img src="https://www.dropbox.com/s/sqjri5wqvqm6jk2/IMG_0720.JPG?raw=1" alt="" class="center-image" /></p>
 
