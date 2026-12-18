@@ -1,5 +1,6 @@
 ---
-layout: project
+weight: 2
+card_order: 1
 title: 8 Problems for the Bitcoin Community to Solve Before Block Size
 shorttitle: Bitcoin Blocksize
 pic: /public/img/blocksize.png

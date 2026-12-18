@@ -1,9 +1,7 @@
 ---
-layout: project
 title: Scaling Bitcoin Montreal
 shorttitle: Scaling Bitcoin
 pic: /public/img/scbtc_logo.png
-featured: True
 date: 2015-09-12
 ---
 ![Scaling Bitcoin Logo](/public/img/scbtc_logo.png)

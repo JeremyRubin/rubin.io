@@ -1,0 +1,7 @@
+{{- $code := .Inner -}}
+{{- if and .Type (transform.CanHighlight .Type) -}}
+  {{- $code = (transform.HighlightCodeBlock .).Inner -}}
+{{- end -}}
+{{- /* Goldmark strips trailing blank lines from fenced examples. */ -}}
+{{- $ending := strings.Repeat (int (.Attributes.newlines | default 1)) "\n" -}}
+<div class="language-{{ .Type | default "plaintext" }}"><div class="highlight"><pre class="highlight" tabindex="0"><code>{{ $code }}{{ $ending }}</code></pre></div></div>

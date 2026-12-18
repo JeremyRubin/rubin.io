@@ -1,7 +1,5 @@
 ---
-layout: post
 title: BIP-118 What Gets Hashed Chart
-date: 2021-07-09
 hashtags: [ANYPREVOUT, BIP118, Bitcoin]
 ---
 As a part of my ongoing review of BIP-118 I put together a

@@ -1,8 +1,8 @@
 ---
-layout: post
+weight: 1
+slug: sz-adventure-23.1
 subtitle: Shenzhen Adventure Day 23
 title: Furniture Factory Tour
-date: 2015-06-29
 tags:
   - shenzhen
   - factory tour

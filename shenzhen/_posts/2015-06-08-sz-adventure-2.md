@@ -1,8 +1,6 @@
 ---
-layout: post
 subtitle: Shenzhen Adventure Day 2
 title: Shenzhen Electronics Market Tour
-date: 2015-06-08
 tags:
   - shenzhen
   - market tour

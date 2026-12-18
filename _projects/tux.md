@@ -1,5 +1,4 @@
 ---
-layout: project
 title: Transaction UX
 subtitle: A tool for viewing Bitcoin Smart Contracts
 pic: /public/img/tux.gif

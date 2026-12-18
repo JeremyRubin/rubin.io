@@ -1,8 +1,8 @@
 ---
-layout: post
+weight: 5
+slug: sz-adventure-4.7
 subtitle: Shenzhen Adventure Day 4
 title: Toy Prototyping Factory Tour
-date: 2015-06-10
 tags:
   - shenzhen
   - factory tour

@@ -1,0 +1,97 @@
+{{ define "main" }}
+<div class="page page-full">
+  <div class="page-body">
+    <section class="hero">
+        <div class="hero-text">
+            <p class="hero-eyebrow">Bitcoin Protocol / Smart Contracts / Applied Cryptography</p>
+            <h1>Jeremy Rubin</h1>
+            <p class="lead">
+                Building Char Network, a decentralized shared sequencer for Bitcoin Layer 2s.
+            </p>
+            <p>
+                Available for talks, workshops, special projects, and strategic advisory.
+                I also angel invest in startups (crypto and non-crypto).
+                To get in touch, <a href="mailto:jr@mit.edu">email me</a>.
+            </p>
+            <div class="hero-actions">
+                <a class="button primary" href="mailto:jr@mit.edu">Email me</a>
+                <a class="button secondary" href="/projects/">View projects</a>
+            </div>
+        </div>
+        <div class="hero-media">
+            <img src="/public/img/jeremy.jpg" alt="Jeremy Rubin">
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-head">
+            <h2 class="section-title">Highlights</h2>
+        </div>
+        <ul class="highlight-list">
+            <li>
+                <a href="/projects/tidbit">Tidbit:</a>
+                NJ's AG tried to jail me for saving the free web.
+            </li>
+            <li>
+                <a href="/projects/mit-bitcoin-project">MIT Bitcoin Project:</a>
+                Gave every MIT undergrad $100 of bitcoin.
+            </li>
+            <li>
+                Co-Founded the <a href="https://github.com/mit-dci">MIT Digital Currency Initiative</a>.
+            </li>
+            <li>
+                Co-Founded <a href="https://scalingbitcoin.org">Scaling Bitcoin</a>.
+            </li>
+            <li>
+                MIT '16 MEng EECS + SB CSE.
+            </li>
+            <li>
+                Thesis supervised by <a href="http://people.csail.mit.edu/rivest/">Professor Ronald L. Rivest</a>.
+            </li>
+            <li>
+                Censored by the US Government for saying <a href="https://fucknazis.us">Fuck Nazis</a>.
+            </li>
+        </ul>
+    </section>
+
+    <section class="section">
+        <div class="section-head">
+            <h2 class="section-title">Recent Projects</h2>
+            <a class="section-link" href="/projects/">See more projects</a>
+        </div>
+        {{ partial "cards.html" (first 3 (site.GetPage "/projects").RegularPages.ByDate.Reverse) }}
+    </section>
+
+    {{ $posts := partialCached "posts.html" . }}
+    <section class="section">
+        <div class="section-head">
+            <h2 class="section-title">Recent Posts</h2>
+            <a class="section-link" href="/blog/">See all posts</a>
+        </div>
+        <ul class="simple-list">
+            {{ range first 3 $posts }}
+            <li>
+                <div class="meta">{{ .Date.Format "January 02, 2006" }}</div>
+                <strong><a href="{{ .RelPermalink }}">{{ .Title }}</a></strong>
+            </li>
+            {{ end }}
+        </ul>
+    </section>
+
+    <section class="section">
+        <div class="section-head">
+            <h2 class="section-title">Recent Talks</h2>
+            <a class="section-link" href="/talks/">See all talks</a>
+        </div>
+        <ul class="simple-list">
+            {{ range first 3 (where $posts "Section" "talks") }}
+            <li>
+                <strong><a href="{{ .RelPermalink }}">{{ .Title }}</a></strong>
+                {{ with .Params.subtitle }}<div class="meta">@ {{ . }}</div>{{ end }}
+            </li>
+            {{ end }}
+        </ul>
+    </section>
+  </div>
+</div>
+{{ end }}

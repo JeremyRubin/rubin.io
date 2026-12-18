@@ -1,8 +1,7 @@
 ---
-layout: post
+weight: 2
 subtitle: Shenzhen Adventure Day 12
 title: Engineering Query at King Kredie
-date: 2015-06-18
 tags:
   - shenzhen
   - project

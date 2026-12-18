@@ -1,8 +1,8 @@
 ---
-layout: post
+weight: 1
+slug: sz-adventure-11.3
 subtitle: Shenzhen Adventure Day 11
 title: Tea Ceremony
-date: 2015-06-17
 tags:
   - shenzhen
   - lifestyle

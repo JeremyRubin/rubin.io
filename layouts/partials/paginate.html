@@ -1,0 +1,7 @@
+{{- $pages := partialCached "posts.html" . -}}
+{{- if eq .Section "blog" -}}
+  {{- $pages = where $pages "Section" "in" (slice "blog" "bitcoin" "shenzhen") -}}
+{{- else -}}
+  {{- $pages = where $pages "Section" .Section -}}
+{{- end -}}
+{{- return (.Paginate $pages) -}}

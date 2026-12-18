@@ -1,5 +1,4 @@
 ---
-layout: project
 subtitle: Master of Engineering Thesis
 title: Decentralized Utilization Incentives in Electronic Cash
 shorttitle: Hourglass Cash

@@ -1,5 +1,4 @@
 ---
-layout: project
 title: Machine Learning on Reddit
 shorttitle: ML on Reddit
 pic: /public/img/raop.png

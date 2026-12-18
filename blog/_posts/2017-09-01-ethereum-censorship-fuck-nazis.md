@@ -1,7 +1,5 @@
 ---
-layout: post
 title: Censorship by Ethereum Maintainers
-date: 2017-09-01T00:00:00Z
 ---
 
 The Ethereum Maintainers and Moderators inexplicably took actions to censor the

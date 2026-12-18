@@ -1,5 +1,6 @@
 ---
-layout: project
+card_order: 3
+weight: 1
 subtitle: Final Project for 6.828 Operating Systems Engineering
 title: Capabilities in JOS
 pic: /public/img/cap.png

@@ -1,5 +1,6 @@
 ---
-layout: project
+weight: 1
+card_order: 2
 title: Regulator Miner Attack
 pic: /public/img/regulator.png
 date: 2015-01-22

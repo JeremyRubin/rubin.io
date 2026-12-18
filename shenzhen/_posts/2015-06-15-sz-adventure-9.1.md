@@ -1,8 +1,8 @@
 ---
-layout: post
+weight: 1
+slug: sz-adventure-9.1
 subtitle: Shenzhen Adventure Day 9
 title: Security via Glitter
-date: 2015-06-15
 tags:
   - shenzhen
   - lifestyle

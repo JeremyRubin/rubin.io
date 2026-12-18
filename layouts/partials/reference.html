@@ -1,0 +1,31 @@
+{{ $external := .Params.external_url }}
+{{ $pdf := .Params.pdf_url }}
+{{ $title := "External reference" }}
+{{ $copy := "Publisher- or author-hosted version." }}
+{{ $label := "View on publisher" }}
+{{ if not $external }}
+  {{ $title = "Full-text PDF" }}
+  {{ $copy = "Download the PDF for offline reading." }}
+{{ else if findRE `youtube\.com|youtu\.be|vimeo\.com` $external }}
+  {{ $title = "Recorded talk" }}
+  {{ $copy = "Video recording hosted off-site." }}
+  {{ $label = "Watch recording" }}
+{{ else if findRE `spotify\.com|anchor\.fm` $external }}
+  {{ $title = "Audio recording" }}
+  {{ $copy = "Audio recording hosted off-site." }}
+  {{ $label = "Listen to recording" }}
+{{ else if strings.Contains $external ".pdf" }}
+  {{ $label = "View PDF" }}
+{{ end }}
+{{ if and $external $pdf }}
+  {{ $title = "Citation" }}
+  {{ $copy = "Official source plus a PDF copy for offline reading." }}
+{{ end }}
+<aside class="cta-card">
+  <h2 class="cta-title">{{ $title }}</h2>
+  <p class="cta-copy">{{ $copy }}</p>
+  <div class="cta-actions">
+    {{ with $external }}<a class="button primary" href="{{ . }}" target="_blank" rel="noopener">{{ $label }}</a>{{ end }}
+    {{ with $pdf }}<a class="button secondary" href="{{ . }}" target="_blank" rel="noopener"{{ if hasPrefix . "/" }} download{{ end }}>Download PDF</a>{{ end }}
+  </div>
+</aside>

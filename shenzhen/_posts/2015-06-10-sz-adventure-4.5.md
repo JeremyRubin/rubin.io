@@ -1,8 +1,8 @@
 ---
-layout: post
+weight: 7
+slug: sz-adventure-4.5
 subtitle: Shenzhen Adventure Day 4
 title: Automated Board Population/SMT Factory Tour
-date: 2015-06-10
 tags:
   - shenzhen
   - factory tour

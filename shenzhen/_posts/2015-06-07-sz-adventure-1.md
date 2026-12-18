@@ -1,8 +1,6 @@
 ---
-layout: post
 title: Arriving in Shenzhen
 subtitle: Shenzhen Adventure Day 1
-date: 2015-06-07
 tags:
   - shenzhen
 ---

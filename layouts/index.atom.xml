@@ -1,0 +1,18 @@
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>{{ site.Title }}</title>
+  <link href="/atom.xml" rel="self"/>
+  <link href="/"/>
+  <updated>{{ site.Lastmod.Format "2006-01-02T15:04:05-07:00" }}</updated>
+  <id></id>
+  <author><name>{{ site.Title }}</name><email></email></author>
+  {{ range partialCached "posts.html" . }}
+  <entry>
+    <title>{{ .Title }}</title>
+    <link href="{{ .RelPermalink }}"/>
+    <updated>{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}</updated>
+    <id>{{ strings.TrimSuffix "/" .RelPermalink }}</id>
+    <content type="html">{{ .Content | htmlEscape | safeHTML }}</content>
+  </entry>
+  {{ end }}
+</feed>

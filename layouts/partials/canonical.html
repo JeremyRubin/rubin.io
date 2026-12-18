@@ -1,0 +1,5 @@
+{{- $url := .Params.canonical | default .RelPermalink -}}
+{{- if and .IsSection .Params.paginate -}}
+  {{- $url = (partial "paginate.html" .).URL -}}
+{{- end -}}
+{{- return ($url | absURL) -}}

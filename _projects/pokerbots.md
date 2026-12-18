@@ -1,5 +1,4 @@
 ---
-layout: project
 title: Pokerbots
 pic: /public/img/poker.png
 date: 2013-01-13
@@ -18,5 +17,5 @@ of Monte-Carlo, the percent error is relatively small and this certainly was
 not our performance bottleneck. We did not use huge look-up tables to determine
 our moves; we opted to use our opponent's strategy and the equity of our hand
 to determine our aggressiveness. A lookup table may have been useful to store
-some really good hands, but we preferred to develop a 'thinking' bot rather
+some really good hands, but we preferred to develop a ‘thinking’ bot rather
 than a 'reading' one.  

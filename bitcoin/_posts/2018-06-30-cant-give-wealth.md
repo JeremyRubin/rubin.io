@@ -1,10 +1,10 @@
 ---
 title: "Giving Money Away?"
-date: 2018-06-30T12:18:08-07:00
+slug: cant-give-wealth
+date: 2018-06-30T19:18:08Z
 draft: false
 author: Jeremy Rubin
 tweet: "It's hard to give money -- here's why:"
-layout: post
 ---
 _a version of this originally appeared on [tokendaily.co](https://www.tokendaily.co/blog/giving-money-away), I still need to verify all edits match._
 
@@ -17,7 +17,7 @@ fast and you can get some too!
 Whatever they call it: an airdrop, a share, a gift, a giveaway, etc, the idea is
 the same, noble intentions of correcting long-standing social iniquities by
 "giving money away" (in the form of cryptocurrency) to disenfranchised
-groups[^0]. The disenfranchised group varies project-to-project; sometimes it is F/LOSS developers,
+groups<sup id="fnref:0" role="doc-noteref">[1](#fn:0)</sup>. The disenfranchised group varies project-to-project; sometimes it is F/LOSS developers,
 sometimes all internet users, low-income individuals, etc.
 
 There's a catch that subverts this good intention -- even ignoring difficult
@@ -53,7 +53,7 @@ lottery winners.
 Giving money to a person lacking financial responsibility is unlikely to
 increase their wealth; like trying to use a cloud of smoke to start a fire.
 Lottery winners exemplify the challenge of converting 'unearned' money into
-wealth, about a third or more quickly go bankrupt despite their winnings[^3].
+wealth, about a third or more quickly go bankrupt despite their winnings<sup id="fnref:3" role="doc-noteref">[2](#fn:3)</sup>.
 Intuitively, if you wouldn't invest in a slot jockey with your money before they
 hit the jackpot, what makes you think they'd do any better with their winnings?
 
@@ -64,28 +64,28 @@ wealth possible? And just how effective can giving away money truly be?
 -----------
 Let's set those questions aside for a moment, we'll revisit them later.
 
-For now, we'll construct a toy model[^inspiredby] for discussing giveaways. As with any
+For now, we'll construct a toy model<sup id="fnref:inspiredby" role="doc-noteref">[3](#fn:inspiredby)</sup> for discussing giveaways. As with any
 model, this toy model is overly simplified for many reasons -- I'll do my best
 to clarify which things are simplified. The main purpose in presenting a toy
 model is to establish a common framework for how to think about giveaways.
 
-Suppose we can represent everyone in the world's assets as a vector \\(v_a\\)
-and their wealth as a vector \\(v_w\\). Assets are tangible things usable for
+Suppose we can represent everyone in the world's assets as a vector \(v_a\)
+and their wealth as a vector \(v_w\). Assets are tangible things usable for
 transactions or ownership, and wealth is a measure of an individuals quality.
 For instance, a debit card uses assets and a credit card uses wealth.
 
 
 We can model assets as a proxy for wealth, and model the efficiency of the proxy
 with a cost function such as Euclidean distance between the normalized vectors.
-We normalize the vectors to account for unit bias[^unit], if everyone had $100 or $1M,
+We normalize the vectors to account for unit bias<sup id="fnref:unit" role="doc-noteref">[4](#fn:unit)</sup>, if everyone had $100 or $1M,
 it wouldn't matter.
 
-$$ C_P(v_a, v_w) = \sqrt{(\hat{v}_m - \hat{v}_w)^2} $$
+\[C_P(v_a, v_w) = \sqrt{(\hat{v}_m - \hat{v}_w)^2}\]
 
 In reality, Euclidean distance may be a really poor choice of cost function --
 perhaps a better choice is cosine similarity, perhaps there is a regularization
 parameter that says cost should be higher if the distribution doesn't fall
-along a power law, perhaps Gini coefficient[^1]  should be included, etc. But we
+along a power law, perhaps Gini coefficient<sup id="fnref:1" role="doc-noteref">[5](#fn:1)</sup>  should be included, etc. But we
 will get a lot of mileage out of using a simple cost function for discussing the
 general shape of the problem.
 
@@ -94,11 +94,11 @@ works to minimize the cost function subject to a regularization parameter (other
 giveaway might be *too* radical, which could destabilize the economy). For
 example, the following formula is one possible giveaway cost function:
 
-$$C_G(v_a, v_w, \Delta v_a) = C_P(v_a + \Delta v_a, v_w
-) - C_P(v_a, v_w) + \eta \cdot || \Delta v_a||$$
+\[C_G(v_a, v_w, \Delta v_a) = C_P(v_a + \Delta v_a, v_w
+) - C_P(v_a, v_w) + \eta \cdot || \Delta v_a||\]
 
 In plain English, you want the smallest giveaway for the largest correction in
-wealth/assets disparity. If \\(C_G(v_a, v_w, \Delta v_a) > 0\\), then you
+wealth/assets disparity. If \(C_G(v_a, v_w, \Delta v_a) > 0\), then you
 destabilize the monetary supply.
 
 Again, this cost function is only offered as an example. We may also care
@@ -126,39 +126,39 @@ def cg(m,w,dm, eta=0.01):
 To work a quick, concrete example of correcting inequalities:
 
 Suppose Alice has $10 and Bob has $20, but
-Alice is "worth" $10 and Bob is "worth" $12. I.e., \\(v_a = [10, 20], v_w = [10,
-12]\\). To correct for the inequality, we either want Alice to have more money
+Alice is "worth" $10 and Bob is "worth" $12. I.e., \(v_a = [10, 20], v_w = [10,
+12]\). To correct for the inequality, we either want Alice to have more money
 or Bob to have less. How bad is the current inequality? The cost function tells
-us \\(C_P([10, 20], [10, 12]) \approx 0.23\\).
+us \(C_P([10, 20], [10, 12]) \approx 0.23\).
 
-Suppose \\(\eta = 0.01\\).
+Suppose \(\eta = 0.01\).
 
 Let's examine four plausible giveaways
 
 
 **What if we give everyone a small amount?**
-$$\Delta v_a = [1, 1] \to C_G \approx -0.0046$$
+\(\Delta v_a = [1, 1] \to C_G \approx -0.0046\)
 
 Negative cost! It works! By increasing Alice's and Bob's assets, we made the
 overall efficiency of the monetary supply better.
 
 **What if we give everyone a lot!**
 
-$$\Delta v_a = [10, 10] \to C_G \approx 0.018 $$
+\[\Delta v_a = [10, 10] \to C_G \approx 0.018\]
 
 Too much! Our money is less efficient.
 
 **What if we tax Bob a little and give to Alice?**
 
-$$\Delta v_a = [1, -1] \to C_G \approx -0.047$$
+\[\Delta v_a = [1, -1] \to C_G \approx -0.047\]
 
 **What if we tax Bob a lot and give the tax to Alice?**
 
-$$\Delta v_a = [6, -6] \to C_G \approx 0.011$$
+\[\Delta v_a = [6, -6] \to C_G \approx 0.011\]
 
 **What if we just destroy some of Bob's assets?**
 
-$$\Delta v_a = [0, -11] \to C_G \approx 0.023$$
+\[\Delta v_a = [0, -11] \to C_G \approx 0.023\]
 
 Let's look at these examples as graphs. In the below graphs of giveaways, the blue
 areas are efficient, the red is inefficient, and the white areas are neutral.
@@ -167,14 +167,14 @@ On the X axis is the amount Alice is to receive, on the Y axis Bob. Mind the sca
 ![Small Eta](/public/img/bitcoin/giveaway/cost-eta-0.01.png)
 
 Nice -- there is a large blue region where we can improve the inequality! This
-region is roughly a line segment from \\((-10, -20)\\) to \\((18, 12)\\).
+region is roughly a line segment from \((-10, -20)\) to \((18, 12)\).
 
 
-In reality, in this model we might want to pick \\(\eta\\) such that the
+In reality, in this model we might want to pick \(\eta\) such that the
 regularization amount is 1 if the size of the giveaway is the same as the
 monetary supply:
 
-$$ \eta = \frac{1}{||v_a||} = \frac{1}{\sqrt{10^2 + 20^2}} \approx 0.045 $$
+\[\eta = \frac{1}{||v_a||} = \frac{1}{\sqrt{10^2 + 20^2}} \approx 0.045\]
 
 
 ![Big Eta](/public/img/bitcoin/giveaway/cost-eta-0.045.png)
@@ -183,8 +183,8 @@ Now, the blue region is much smaller, and the maximum magnitude of the benefit
 is several orders of magnitude smaller. The giveaway doesn't work that well! 
 
 Finding cost-reducing giveaways may be impossible in many circumstances (e.g.,
-with a slightly greater \\(\eta\\)). This is always the case if the
-cost-function \\(C_G\\) is positive semi-definite with respect to the initial
+with a slightly greater \(\eta\)). This is always the case if the
+cost-function \(C_G\) is positive semi-definite with respect to the initial
 condition.
 
 
@@ -194,7 +194,7 @@ regularization is much likely much larger.
 Major wealth transfers often involve war,
 death, and destruction. Intuitively, if I stand to lose $M dollars, I am willing
 to spend $M dollars to prevent that loss (even if the total loss may be larger
--- see war of attrition[^war])
+-- see war of attrition<sup id="fnref:war" role="doc-noteref">[6](#fn:war)</sup>)
 
 We also can't simply find the blue-zones easily -- ultimately, we don't know how
 wealthy everyone is exactly and there are billions of people, not just two.
@@ -210,15 +210,15 @@ giveaway. Here's a run down on 4 cases:
 Example 1: Finland gave away 560 euros/month to 2,000 randomly selected
 unemployed Finns for two years. Finland didn't find an increase in employment,
 but did find increased happiness. When the recipients base was slated to
-increase, unsavory side effects such as increased nationalism manifested[^6].
+increase, unsavory side effects such as increased nationalism manifested<sup id="fnref:6" role="doc-noteref">[7](#fn:6)</sup>.
 
 Example 2: GiveDirectly gives unconditional cash transfers to impoverished areas
 in East Africa. GiveDirectly claims to have seen a large improvement in the
 earnings of those who received unconditional cash transfers several years after
-the transfer[^givedirectly].
+the transfer<sup id="fnref:givedirectly" role="doc-noteref">[8](#fn:givedirectly)</sup>.
 
 Example 3: The EU Africa Emergency trust, which is referenced in the
-Economist[^6], set up gifts to give to residents of countries which were below a
+Economist<sup id="fnref:6:1" role="doc-noteref">[7](#fn:6)</sup>, set up gifts to give to residents of countries which were below a
 certain poverty threshold if the government would share key reports and data.
 The program faced budgetary issues.
 
@@ -267,7 +267,7 @@ Giving away a large amount should be mostly infeasible because of
 regularization.  However, by giving away small amounts repeatedly, we have an
 opportunity to re-examine the money to wealth ratios for each individual, and we
 also give the money distributed a chance to impact wealth. This is reminiscent
-of gradient descent as used in Machine Learning[^grad].
+of gradient descent as used in Machine Learning<sup id="fnref:grad" role="doc-noteref">[9](#fn:grad)</sup>.
 
 The down side is that if the distributions are too small then the economy can
 sufficiently absorb and dissipate the extra money without benefiting anyone, and
@@ -288,13 +288,13 @@ giving money to one person fundamentally takes money from everyone else.
 
 Shown below, 90 people with 10 wealth and 10 assets each, and 10 people with 10
 wealth and 1 assets each. We give all 10 asset-poor people X assets each. Y is
-\\(\eta\\), the learning rate.
+\(\eta\), the learning rate.
 
 
 ![One Poor Person](/public/img/bitcoin/giveaway/one-poor-give.png)
 
 This shows us that there is a range of reasonable giveaways, so long as we
-discount giving money heavily (above \\(\eta \approx 0.01 \\) everyone is made
+discount giving money heavily (above \(\eta \approx 0.01 \) everyone is made
 worse off giving away any money).
 
 It's also critical to ensure that this is somewhat Pareto Efficient -- if
@@ -335,7 +335,7 @@ than conditional transfers, but improving the quality of education available
 could provide an even larger boost.
 
 Another take on this is to remove "wealth-conversion depressants". An example of
-this is hair stylist licenses[^2], they ultimately serve as a barrier for entry
+this is hair stylist licenses<sup id="fnref:2" role="doc-noteref">[10](#fn:2)</sup>, they ultimately serve as a barrier for entry
 based on assets available (not based on skill).
 
 
@@ -347,8 +347,8 @@ such a manner that there is a substantial worsening of wealth to assets ratio, a
 concurrent giveaway could counteract this. Two examples of this are giving
 resources to educated refugees and asylum seekers who left behind their property
 and assets (the conflict is reassigning their assets via violence) as is being
-done in Turkey[^turkey] and proposals to use Bitcoin in Venezuela to counteract
-the instability of the Bolivar[^4].
+done in Turkey<sup id="fnref:turkey" role="doc-noteref">[11](#fn:turkey)</sup> and proposals to use Bitcoin in Venezuela to counteract
+the instability of the Bolivar<sup id="fnref:4" role="doc-noteref">[12](#fn:4)</sup>.
 
 ------------------
 
@@ -380,18 +380,69 @@ we do for those of among us who are not as fortunate?
 
 ------------------
 
+<div class="footnotes" role="doc-endnotes">
+<ol>
+<li id="fn:0" role="doc-endnote">
 
+*disclosure: I am an advisor to Stellar, which aspires to give away cryptocurrency to many people.*&nbsp;<a href="#fnref:0" role="doc-backlink">↩</a>
 
-[^0]: *disclosure: I am an advisor to Stellar, which aspires to give away cryptocurrency to many people.*
-[^1]: A measure of centralization of wealth distribution. See [the wikipedia entry.](https://en.wikipedia.org/wiki/Gini_coefficient)
-[^2]: [Hair Licenses](https://www.theatlantic.com/business/archive/2016/08/hair-braider/494084/)
-[^3]: [Powerball](http://fortune.com/2016/01/15/powerball-lottery-winners/  )
-[^4]: [Sending coin to Venezuela](https://www.coindesk.com/plan-send-millions-bitcoin-venezuela-taking-shape/)
-[^6]: [Economist on UBI](http://worldif.economist.com/article/13518/giving-money-everyone)
+</li>
+<li id="fn:3" role="doc-endnote">
+
+[Powerball](http://fortune.com/2016/01/15/powerball-lottery-winners/  )&nbsp;<a href="#fnref:3" role="doc-backlink">↩</a>
+
+</li>
+<li id="fn:inspiredby" role="doc-endnote">
+
+This model is inspired by general format of a gradient descent problem.&nbsp;<a href="#fnref:inspiredby" role="doc-backlink">↩</a>
+
+</li>
+<li id="fn:unit" role="doc-endnote">
+
+Accounting for the fact that there could be X 'dollars' per unit wealth.&nbsp;<a href="#fnref:unit" role="doc-backlink">↩</a>
+
+</li>
+<li id="fn:1" role="doc-endnote">
+
+A measure of centralization of wealth distribution. See [the wikipedia entry.](https://en.wikipedia.org/wiki/Gini_coefficient)&nbsp;<a href="#fnref:1" role="doc-backlink">↩</a>
+
+</li>
+<li id="fn:war" role="doc-endnote">
+
+[https://en.wikipedia.org/wiki/War_of_attrition_(game)](<https://en.wikipedia.org/wiki/War_of_attrition_(game)>)&nbsp;<a href="#fnref:war" role="doc-backlink">↩</a>
+
+</li>
+<li id="fn:6" role="doc-endnote">
+
+[Economist on UBI](http://worldif.economist.com/article/13518/giving-money-everyone)&nbsp;<a href="#fnref:6" role="doc-backlink">↩</a>&nbsp;<a href="#fnref:6:1" role="doc-backlink">↩<sup>2</sup></a>
+
+</li>
+<li id="fn:givedirectly" role="doc-endnote">
+
+[GiveDirectly](https://givedirectly.org/research-on-cash-transfers)&nbsp;<a href="#fnref:givedirectly" role="doc-backlink">↩</a>
+
+</li>
+<li id="fn:grad" role="doc-endnote">
+
+Two great interactive sites demonstrating these methods, [one](https://www.benfrederickson.com/numerical-optimization/) and  [two](https://distill.pub/2017/momentum/).&nbsp;<a href="#fnref:grad" role="doc-backlink">↩</a>
+
+</li>
+<li id="fn:2" role="doc-endnote">
+
+[Hair Licenses](https://www.theatlantic.com/business/archive/2016/08/hair-braider/494084/)&nbsp;<a href="#fnref:2" role="doc-backlink">↩</a>
+
+</li>
+<li id="fn:turkey" role="doc-endnote">
+
+[Turkey](https://www.ft.com/content/5c7fdfde-e187-11e6-9645-c9357a75844a)&nbsp;<a href="#fnref:turkey" role="doc-backlink">↩</a>
+
+</li>
+<li id="fn:4" role="doc-endnote">
+
+[Sending coin to Venezuela](https://www.coindesk.com/plan-send-millions-bitcoin-venezuela-taking-shape/)&nbsp;<a href="#fnref:4" role="doc-backlink">↩</a>
+
+</li>
+</ol>
+</div>
+
 [^7]: [NYTimes on UBI](https://www.nytimes.com/2018/05/02/opinion/universal-basic-income-finland.html)
-[^unit]: Accounting for the fact that there could be X 'dollars' per unit wealth.
-[^inspiredby]: This model is inspired by general format of a gradient descent problem.
-[^givedirectly]: [GiveDirectly](https://givedirectly.org/research-on-cash-transfers)
-[^turkey]: [Turkey](https://www.ft.com/content/5c7fdfde-e187-11e6-9645-c9357a75844a)
-[^grad]: Two great interactive sites demonstrating these methods, [one](https://www.benfrederickson.com/numerical-optimization/) and  [two](https://distill.pub/2017/momentum/).
-[^war]: [https://en.wikipedia.org/wiki/War_of_attrition_(game)](<https://en.wikipedia.org/wiki/War_of_attrition_(game)>)

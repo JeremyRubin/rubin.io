@@ -1,5 +1,4 @@
 ---
-layout: project
 title: Junkyard Jumbotron
 pic: /public/img/junkyard.jpg
 date: 2011-08-01

@@ -1,8 +1,6 @@
 ---
-layout: post
 subtitle: Shenzhen Adventure Day 8
 title: Hard Earned Day Off
-date: 2015-06-14
 tags:
   - shenzhen
   - lifestyle

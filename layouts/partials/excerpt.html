@@ -1,0 +1,3 @@
+{{- $block := index (findRE `(?s)^.*?</(?:p|h[1-6]|table|ul|ol|pre|blockquote|iframe)>` .Content 1) 0 -}}
+{{- if strings.Contains .RawContent "<!--more-->" }}{{ $block = .Summary }}{{ end -}}
+{{- return (replaceRE `\s+` " " ($block | plainify | htmlUnescape) | strings.TrimSpace) -}}

@@ -1,10 +1,6 @@
 ---
-layout: post
 title: Directional Scope for Filtering Visual Data
-date: 2013-08-18
-section:
-  - scrap
-tags: design
+tags: [design]
 ---
 
 A telescope where you can look through and point/zoom in a closed environment.

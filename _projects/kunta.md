@@ -1,6 +1,5 @@
 ---
-layout: project
-subtitle: MAS.826&#58; Realtime Music Generation in Haskell
+subtitle: "MAS.826: Realtime Music Generation in Haskell"
 title: Kunta
 pic: /public/img/fft.gif
 date: 2016-05-11

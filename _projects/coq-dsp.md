@@ -1,8 +1,8 @@
 ---
-layout: project
+weight: 1
+card_order: 3
 title: Verified DSP in Coq
 subtitle: Final Project for 6.888 Certified Systems Software
-featured: True
 pic: /public/img/coq.png
 date: 2015-05-20
 ---

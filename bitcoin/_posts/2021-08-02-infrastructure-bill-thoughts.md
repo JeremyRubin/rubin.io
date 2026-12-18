@@ -1,7 +1,5 @@
 ---
-layout: post
 title: "Infrastructure Bill: It's Go Time for Radical Self Custody"
-date: 2021-08-02
 hashtags: [CTV, BIP119, Bitcoin, SelfCustody]
 ---
 
@@ -13,7 +11,7 @@ The infrastructure bill draft has been circulating which contains language that
 would have massive impact for the crypto ecosystem (and Bitcoin) in the United
 States, and most likely globally. The broad implication of the proposed bill is
 that many types of service provider would be categorized as brokers, even if
-fully 'non custodial'. E.g., a coinjoin coordinator might be a broker, even if
+fully ‘non custodial’. E.g., a coinjoin coordinator might be a broker, even if
 they never take control of the funds, because they are facilitating a
 transaction. There's a lot of nuance, and the language is still being changed,
 so we'll see where it lands. But that's not the point of this blog post.

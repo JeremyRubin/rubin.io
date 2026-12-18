@@ -1,10 +1,8 @@
 ---
-layout: post
 title: Kansai Trip
-date: 2017-02-09
 ---
 
-| *This post got backlogged, so just putting it up unfinished. Will backfill pictures when I find them later.*
+<table><tbody><tr><td><em>This post got backlogged, so just putting it up unfinished. Will backfill pictures when I find them later.</em></td></tr></tbody></table>
 
 I took a few day reprieve from Tokyo to visit the Kansai prefecture.
 

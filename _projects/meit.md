@@ -1,5 +1,4 @@
 ---
-layout: project
 title: MeIT & GeoNote
 pic: /public/img/meit.png
 date: 2013-01-30

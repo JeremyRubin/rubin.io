@@ -1,7 +1,7 @@
 ---
-layout: post
 title: United States Government Censorship of Fuck Nazis Virtual Lapel Pin
 subtitle: My Right to Say "Fuck Nazis"
+slug: usg-censorship-fuck-nazis
 date: 2017-09-01T00:10:00Z
 ---
 

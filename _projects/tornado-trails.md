@@ -1,5 +1,4 @@
 ---
-layout: project
 title: Tornado Trails
 pic: /public/img/tornado.png
 date: 2013-07-01

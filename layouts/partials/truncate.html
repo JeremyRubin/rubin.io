@@ -1,0 +1,5 @@
+{{- $text := .text -}}
+{{- if gt (strings.RuneCount $text) .limit -}}
+  {{- $text = printf "%s..." (substr $text 0 (sub .limit 3)) -}}
+{{- end -}}
+{{- return $text -}}

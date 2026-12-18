@@ -1,8 +1,7 @@
 ---
-layout: post
+weight: 2
 subtitle: Shenzhen Adventure Day 9
 title: Bootcamp Project Update
-date: 2015-06-15
 tags:
   - shenzhen
   - project

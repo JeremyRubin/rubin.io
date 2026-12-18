@@ -1,5 +1,6 @@
 ---
-layout: project
+card_order: 2
+weight: 2
 subtitle: Final Project for 6.338	Parallel Computing
 title: Pure Julia MapReduce
 pic: /public/img/julia.png

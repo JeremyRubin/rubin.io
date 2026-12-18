@@ -1,8 +1,7 @@
 ---
-layout: post
+weight: 2
 title: Templates, Eltoo, and Covenants, Oh My!
-date: 2021-07-02
-permalink: /blog/2021/07/02/covenants/
+url: /blog/2021/07/02/covenants/
 ---
 
 ![](/public/img/post-covenant-meme.png)
@@ -25,6 +24,8 @@ together a path we might take to roll them out and why that ordering makes
 sense. This post is for developers and engineers building in the Bitcoin space,
 but is intended to be followable by anyone technical or not who has a keen
 interest in Bitcoin.
+
+<!--more-->
 
 
 ## Bitcoin Eschews Roadmaps and Agendas.

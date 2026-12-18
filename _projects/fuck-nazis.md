@@ -1,5 +1,4 @@
 ---
-layout: project
 title: Fuck Nazis
 subtitle: Virtual Lapel Pin
 pic: /public/img/fuck-nazis-logo.png

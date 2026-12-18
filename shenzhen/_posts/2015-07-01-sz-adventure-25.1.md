@@ -1,8 +1,8 @@
 ---
-layout: post
+weight: 1
+slug: sz-adventure-25.1
 subtitle: Shenzhen Adventure Day 25
 title: Manual Board Population/SMT Factory Tour
-date: 2015-07-01
 tags:
   - shenzhen
   - factory tour

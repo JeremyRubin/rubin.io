@@ -1,8 +1,7 @@
 ---
-layout: project
+weight: 2
 title: Smell Clock
 pic: /public/img/smell-demo3.gif
-featured: True
 date: 2015-07-06
 ---
 

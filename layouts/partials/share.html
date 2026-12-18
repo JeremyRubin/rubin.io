@@ -1,0 +1,10 @@
+{{ $title := .Params.tweet | default .Title }}
+{{ $url := partial "canonical.html" . }}
+{{ $short := partial "truncate.html" (dict "text" $title "limit" 80) }}
+<div class="share-bar" role="list">
+  <a class="share-button" role="listitem" href="https://twitter.com/intent/tweet?text={{ $title }}&url={{ $url }}" target="_blank" rel="noopener">Twitter</a>
+  <a class="share-button" role="listitem" href="https://news.ycombinator.com/submitlink?u={{ $url }}&t={{ replace (urlquery $short) "+" "%20" | safeURL }}" target="_blank" rel="noopener">HN</a>
+  <a class="share-button" role="listitem" href="https://www.reddit.com/submit?url={{ $url }}&title={{ $title }}" target="_blank" rel="noopener">Reddit</a>
+  <a class="share-button" role="listitem" href="mailto:?subject={{ $title }}&body={{ $url }}">Email</a>
+  <a class="share-button" role="listitem" href="https://www.linkedin.com/sharing/share-offsite/?url={{ $url }}" target="_blank" rel="noopener">LinkedIn</a>
+</div>

@@ -1,7 +1,5 @@
 ---
-layout: post
 title: "Spookchains: Drivechain Analog with Trusted Setup & APO"
-date: 2022-09-14
 hashtags: [Bitcoin]
 ---
 
@@ -79,7 +77,7 @@ Key: Tr(NUMS, {<1 || K1> CHECKSIG})
 ```
 
 
-The signature from K1 can be bound to C to 'transition' it to (+1):
+The signature from K1 can be bound to C to ‘transition’ it to (+1):
 
 ```
 Amount: 1 satoshi
@@ -184,7 +182,7 @@ One solution would be to have the money at this point sent to an
 responsible for following the rules of the spookchain. Or, it could be
 specified to be some administrator key / federation for convenience,
 with a N block timeout that degrades it to fewer signers (eventually
-0) if the federation is dead to allow recovery.
+0\) if the federation is dead to allow recovery.
 
 This would look like, from any `K^i_j`, a signature for a transaction
 putting it into an `OP_TRUE` and immediately spending it. Other
@@ -327,7 +325,7 @@ requires a new federation to sign off on each contract instance.
 With that preface, let us analyze this covenant:
 
 
-1) A set of sets of transaction intents (a family), potentially
+1\) A set of sets of transaction intents (a family), potentially
 recursive or co-recursive (e.g., the types of state transitions that
 can be generated).  These intents can also be represented by a
 language that generates the transactions, rather than the literal
@@ -343,13 +341,13 @@ of covenant, with the excetion of the first and last, which have some
 special rules.
 
 
-2) A verifier generator function that generates a function that
+2\) A verifier generator function that generates a function that
 accepts an intent that is any element of one member of the family of
 intents and a proof for it and rejects others.
 
 The verifier generator is the simple APO CHECKSIG script.
 
-3) A prover generator function that generates a function that takes an
+3\) A prover generator function that generates a function that takes an
 intent that is any element of one member of the family and some extra
 data and returns either a new prover function, a finished proof, or a
 rejection (if not a valid intent).
@@ -361,7 +359,7 @@ Run the prover generator with the private keys present *once* to
 initialize over all reachable states, and cache the signatures, then
 the keys may be deleted for future runs.
 
-4) A set of proofs that the Prover, Verifier, and a set of intents are
+4\) A set of proofs that the Prover, Verifier, and a set of intents are
 "impedance matched", that is, all statements the prover can prove and
 all statements the verifier can verify are one-to-one and onto (or
 something similar), and that this also is one-to-one and onto with one
@@ -372,7 +370,7 @@ transactions, no other data is interpreted off of the stack. Therefore
 there is perfect impedance match.
 
 
-5) A set of assumptions under which the covenant is verified (e.g., a
+5\) A set of assumptions under which the covenant is verified (e.g., a
 multi-sig covenant with at least 1-n honesty, a multisig covenant with
 any 3-n honesty required, Sha256 collision resistance, Discrete Log
 Hardness, a SGX module being correct).
@@ -384,7 +382,7 @@ The usual suspects for any bitcoin transaction are also assumed for
 security.
 
 
-6) Composability:
+6\) Composability:
 
 The Terminal State can pay out into a pre-specified covenant if
 desired from any other family of covenants.

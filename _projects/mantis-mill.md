@@ -1,5 +1,4 @@
 ---
-layout: project
 title: Mantis 9 Mill
 pic: /public/img/mantis.png
 date: 2011-09-01

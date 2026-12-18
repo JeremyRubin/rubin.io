@@ -1,8 +1,6 @@
 ---
-layout: post
 title: "7 Theses on a next step for BIP-119"
 subtitle: "Martin Luther had 99, I'm going to give you 7"
-date: 2022-04-17
 hashtags: [Bitcoin, Covenants, Sapio]
 ---
 
@@ -17,7 +15,7 @@ those may provide much needed context about what CTV is and why a next step is
 being discussed. If you only have a little time, minimally I would advise these
 two from the advent calendar as the minimum required context: [Contracting
 Primitives and Upgrades to
-Bitcoin](https://rubin.io/bitcoin/2021/12/05/advent-8/) and [RoadMap or Load o'
+Bitcoin](https://rubin.io/bitcoin/2021/12/05/advent-8/) and [RoadMap or Load o’
 Crap?](https://rubin.io/bitcoin/2021/12/24/advent-27/)._
 
 This post starts with a conclusion:
@@ -72,7 +70,7 @@ to help with testing.
 ## Why this, why now?
 
 I've just returned from the Bitcoin Miami "Bacchanal". Personally, I had a
-couple different goals for being there[^skate]. One of my primary focuses was
+couple different goals for being there<sup id="fnref:skate" role="doc-noteref">[1](#fn:skate)</sup>. One of my primary focuses was
 on talking to as many people as possible about BIP-119 and the future road to
 take.
 
@@ -99,7 +97,7 @@ There were a couple common threads across the feedback I received:
 Some people had some suggestions on what I should do as a next step:
 
 1. Some folks said I should just do a UASF and rally the users.
-1. Some said I needed to organize a summit for developers to explore covenants[^pleb].
+1. Some said I needed to organize a summit for developers to explore covenants<sup id="fnref:pleb" role="doc-noteref">[2](#fn:pleb)</sup>.
 1. Some said I didn't need to do a UASF, nor advocate for it, but I *did* need
    to decide on exact release parameters and distribute a reproducible binary
    so that it was clear what should be run and when so that end-to-end
@@ -125,9 +123,8 @@ So why ship a binary and release parameters?
 This discussion has to start anchored in a "pre-flight checklist" for CTV.
 These are fundamental questions that we should be able to tick boxes for for
 *any* proposed upgrade...  Sadly, the community at large doesn't have a
-codified checklist[^doit], but personally I tick off the following boxes:
+codified checklist<sup id="fnref:doit" role="doc-noteref">[3](#fn:doit)</sup>, but personally I tick off the following boxes:
 
-[^doit]: I think defining such a process more formally would be great, but it'd be controversial.
 
 1. No material changes to the BIP/Spec/Ref Impl necessary for ~2 years (beyond rebases).
 1. A reasonably well reviewed and tested PR-implementation exists.
@@ -169,9 +166,8 @@ that's a lob high in the air and slow. But it looks like it's going out, so you
 do a little victory dance only to uncover that... the ball lands in. You had enough
 time to get to the ball, but you chose not to because you didn't think it would
 go in. Contrast this to a forced error -- your opponent hits a shot so hard and
-fast across the court no human could reach it let alone return it[^winner].
+fast across the court no human could reach it let alone return it<sup id="fnref:winner" role="doc-noteref">[4](#fn:winner)</sup>.
 
-[^winner]: technically, if you don't touch it, this is a winner. A forced error, as [Mike West](https://twitter.com/bitcoins/status/1516522926463410187) notes, is where you still got your racquet to the ball. However, winners and forced errors are pretty similar in contrast to unforced errors.
 
 What's this got to do with Bitcoin?
 
@@ -306,7 +302,7 @@ And it so happens that *I* am not happy with what we have in Bitcoin, so I did
 something about it. With respect to adoption,  people will likely be using CTV
 pretty soon after it's available, since it is a big step up for a number of
 critical uses like vaults. These applications are already being built. They can
-be used on signet which can be deployed to mainnet immediately[^sec]. The
+be used on signet which can be deployed to mainnet immediately<sup id="fnref:sec" role="doc-noteref">[5](#fn:sec)</sup>. The
 implementation details for basic custody contracts are pretty simple and don't
 require the level of coordination for support that other contracts like
 lightning or DLCs, so adoption can be at the individual level.
@@ -430,7 +426,7 @@ blogpost on why you don't.
 
 I've written [forkd software](https://github.com/jeremyrubin/forkd) in 40 lines
 of python which guarantees you to be on a non-activating chain.  Resist my
-evil[^really] fork!
+evil<sup id="fnref:really" role="doc-noteref">[6](#fn:really)</sup> fork!
 
 If you're a miner, you signal no during this period. You may want to optimize
 the forkd code for never building on the chain you don't like.
@@ -475,10 +471,6 @@ Thus, _Alea Iacta Est_.
 
 
 
-[^really]: sigh, if you really think I'm not working in good faith it's a lost cause...
-[^skate]: including roller skating along the beach of course...
-[^pleb]: in theory, pleb.fi was intended to be part of this...
-[^sec]: probably following a thorough security review
 
 
 # Bonus: What do I do now?
@@ -572,3 +564,38 @@ Stopping at height 749952
 End of signalling at expected time 2022-08-10 23:02:29
 Active at 2022-11-09 23:02:29
 ```
+
+<div class="footnotes" role="doc-endnotes">
+<ol>
+<li id="fn:skate" role="doc-endnote">
+
+including roller skating along the beach of course...&nbsp;<a href="#fnref:skate" role="doc-backlink">↩</a>
+
+</li>
+<li id="fn:pleb" role="doc-endnote">
+
+in theory, pleb.fi was intended to be part of this...&nbsp;<a href="#fnref:pleb" role="doc-backlink">↩</a>
+
+</li>
+<li id="fn:doit" role="doc-endnote">
+
+I think defining such a process more formally would be great, but it'd be controversial.&nbsp;<a href="#fnref:doit" role="doc-backlink">↩</a>
+
+</li>
+<li id="fn:winner" role="doc-endnote">
+
+technically, if you don't touch it, this is a winner. A forced error, as [Mike West](https://twitter.com/bitcoins/status/1516522926463410187) notes, is where you still got your racquet to the ball. However, winners and forced errors are pretty similar in contrast to unforced errors.&nbsp;<a href="#fnref:winner" role="doc-backlink">↩</a>
+
+</li>
+<li id="fn:sec" role="doc-endnote">
+
+probably following a thorough security review&nbsp;<a href="#fnref:sec" role="doc-backlink">↩</a>
+
+</li>
+<li id="fn:really" role="doc-endnote">
+
+sigh, if you really think I'm not working in good faith it's a lost cause...&nbsp;<a href="#fnref:really" role="doc-backlink">↩</a>
+
+</li>
+</ol>
+</div>

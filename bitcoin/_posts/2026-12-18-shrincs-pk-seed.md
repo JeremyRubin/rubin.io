@@ -1,7 +1,6 @@
 ---
-layout: post
+weight: 1
 title: "SHRINCS: How to 'Splain your RandGen"
-date: 2026-12-18
 abstract: "A hardware wallet can recover a derivation path from a SHRINCS public key without adding witness bytes."
 ---
 
@@ -24,7 +23,7 @@ pk   = pk_seed || sl_root || sf_root
 
 Derive two 256-bit keys, `K_loc` and `K_sign`, from the wallet master secret with separate KDF labels. Scope both to the network, wallet policy and encoding version. For concreteness, pack a path and the two FXMSS structure bytes into an eight-byte string `d`, most significant bit first.
 
-<div class="table-scroll" markdown="1">
+<div class="table-scroll">
 
 | Field | Bits |
 |---|---:|
@@ -55,7 +54,7 @@ if check != zeros(8): skip this key
 
 ## What can I recover?
 
-<div class="table-scroll" markdown="1">
+<div class="table-scroll">
 
 | What I give my wallet | What it can do |
 |---|---|
@@ -87,7 +86,7 @@ m || first_c_bits(SHA256(m))
 
 The wallet can pick the tradeoff when defining its encoding.
 
-<div class="table-scroll" markdown="1">
+<div class="table-scroll">
 
 | Check bits | Available payload bits | Expected false positives per million unrelated seeds |
 |---:|---:|---:|

@@ -1,8 +1,8 @@
 ---
-layout: post
+weight: 2
+slug: sz-adventure-11.2
 subtitle: Shenzhen Adventure Day 11
 title: Seaside Lunch and Opium War Museum
-date: 2015-06-17
 tags:
   - shenzhen
   - lifestyle

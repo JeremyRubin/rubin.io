@@ -1,7 +1,5 @@
 ---
-layout: post
 title: "CheckSequenceVerify DISCOURAGE_UPGRADABLE_NOPS Defect"
-date: 2021-09-03
 hashtags: [Bitcoin]
 ---
 
@@ -46,7 +44,7 @@ consensus of course, should a deviant miner mine such a transaction). Hopefully
 our users get the message to not use NOPs because we... discourage upgradable
 nops.
 
-CheckSequenceVerify (CSV) was one such NOP before it grew up to be a big n'
+CheckSequenceVerify (CSV) was one such NOP before it grew up to be a big n’
 important opcode. Essentially all that CSV does is check that the sequence
 field is set in a particular manner. This lets you set relative block and time
 lock (e.g., takes this much time before a coin is spendable again). However,

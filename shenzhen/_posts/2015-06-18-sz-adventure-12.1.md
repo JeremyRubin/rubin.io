@@ -1,8 +1,8 @@
 ---
-layout: post
+weight: 1
+slug: sz-adventure-12.1
 subtitle: Shenzhen Adventure Day 12
 title: Flex PCB Factory Tour at King Kredie
-date: 2015-06-18
 tags:
   - shenzhen
   - factory tour

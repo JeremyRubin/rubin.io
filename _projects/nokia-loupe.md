@@ -1,9 +1,7 @@
 ---
-layout: project
-title: Loupe&#58; a handheld near-eye display
+title: "Loupe: a handheld near-eye display"
 shorttitle: Loupe
 pic: /public/img/loupe.png
-featured: True
 date: 2014-10-05
 ---
 

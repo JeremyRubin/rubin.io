@@ -1,5 +1,4 @@
 ---
-layout: project
 title: pleb.fi/miami
 subtitle:  never stop improvin bitcoin
 pic: /public/img/pleb.jpg

@@ -1,10 +1,8 @@
 ---
-layout: project
 subtitle: Final Project for 6.s897 Large Scale Systems Engineering
-title: BTCSpark&#58; Scalable Analysis of the Bitcoin Blockchain using Spark
+title: "BTCSpark: Scalable Analysis of the Bitcoin Blockchain using Spark"
 shorttitle: BTCSpark
 pic: /public/img/btcspark.png
-featured: True
 date: 2015-12-06
 ---
 

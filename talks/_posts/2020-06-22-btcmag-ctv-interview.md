@@ -1,9 +1,7 @@
 ---
-layout: post
 subtitle: Bitcoin Magazine
 title: CTV Interview by Aaron van Wirdum
-date: 2020-06-22
-tags: bitcoin
+tags: [bitcoin]
 external_url: "https://www.youtube.com/watch?v=0rMQ1p6q36g"
 abstract: "Interview on CTV, covenants, and the considerations for a Bitcoin protocol upgrade."
 ---

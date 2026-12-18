@@ -1,5 +1,4 @@
 ---
-layout: project
 title: Judica
 subtitle: A mission to improve Bitcoin
 pic: /public/img/wizard.gif

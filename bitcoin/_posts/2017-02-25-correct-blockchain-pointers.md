@@ -1,8 +1,6 @@
 ---
-layout: post
 title: Drawing the Blockchain
-date: 2017-02-25
-permalink: /blog/2017/02/25/correct-blockchain-pointers/
+url: /blog/2017/02/25/correct-blockchain-pointers/
 ---
 
 ![This is correct](/public/img/bitcoin/blockchainpointers.png)

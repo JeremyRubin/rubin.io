@@ -1,7 +1,5 @@
 ---
-layout: post
 title: "CSFS Re-Keying and Laddering, Deterministic Update Rekeying, & Applications to LN-Symmetry"
-date: 2024-12-02
 ---
 
 _This is a collab post with [Rearden](https://twitter.com/reardencode)._
@@ -154,7 +152,7 @@ OP\_CAT to sign over collections of variables to be plugged into a script.
 
 For example, for 5 variables (not optimized, written for clarity):
 
-```
+``` {newlines="3"}
 DATASIGS: <sd1> <d1> <sd2> <d2> <sd3> <d3> <sd4> <d4> <sd5> <d5>
 stack: DATASIGS + <k5> <s5> <k4> <s4> <k3> <s3> <k2> <s2> <k1> <s1>
 
@@ -263,8 +261,6 @@ TOALT DROP
 // altstack: <d5> <d4> <d3> <d2> <d1>
 
 // Whatever else
-
-
 ```
 This lets you sign an arbitrary number of variables in a sequence.
 
@@ -276,7 +272,7 @@ One alternative scheme is to do "signature laddering". That is, instead of signi
 E.g., re-key by signing with IKEY the first signature. Then verify it against any key / message pair it will validate against. The key can be used with a different signature for the value, and the message signed is the next signature. E.g.:
 
 
-```
+``` {newlines="2"}
 stack:
 <sig B>
 <key A>
@@ -293,7 +289,6 @@ stack:
 <sig^A(sig B)>
 
 ROT ROT CSFS VERIFY
-
 ```
 
 This laddering is convenient, because the first IKEY sig commits to the roles of

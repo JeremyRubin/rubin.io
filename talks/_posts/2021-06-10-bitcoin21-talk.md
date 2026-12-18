@@ -1,9 +1,7 @@
 ---
-layout: post
 title: Designing Bitcoin Contracts with Sapio
 subtitle: Bitcoin 21 Miami
-date: 2021-06-10
-tags: bitcoin
+tags: [bitcoin]
 external_url: "https://www.youtube.com/watch?v=w3FL0kEO_R4"
 abstract: "Talk on Sapio's contract design and how it can be used to build Bitcoin-native contracts."
 ---

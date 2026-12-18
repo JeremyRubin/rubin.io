@@ -1,8 +1,6 @@
 ---
-layout: post
 subtitle: Shenzhen Adventure Day 6, 7
 title: Intro to Bootcamp Project
-date: 2015-06-13
 tags:
   - shenzhen
   - project

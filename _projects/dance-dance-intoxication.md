@@ -1,9 +1,7 @@
 ---
-layout: project
 title: Dance Dance Intoxication (500SW)
 shorttitle: BarBot
 pic: /public/img/500sw.jpg
-featured: True
 date: 2013-08-01
 ---
 

@@ -1,8 +1,6 @@
 ---
-layout: post
 subtitle: Shenzhen Adventure Day 17
 title: Leather Factory Tour
-date: 2015-06-23
 tags:
   - shenzhen
   - factory tour

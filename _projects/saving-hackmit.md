@@ -1,5 +1,4 @@
 ---
-layout: project
 title: Saving HackMIT?
 pic: /public/img/hackMIT.png
 date: 2013-09-20

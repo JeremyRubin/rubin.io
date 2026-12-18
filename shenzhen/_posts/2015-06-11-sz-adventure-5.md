@@ -1,8 +1,6 @@
 ---
-layout: post
 subtitle: Shenzhen Adventure Day 5
 title: Learning the Ropes
-date: 2015-06-11
 tags:
   - shenzhen
 ---

@@ -1,5 +1,6 @@
 ---
-layout: project
+weight: 2
+card_order: 2
 title: The Combine
 pic: /public/img/combine.png
 subtitle: Final Project for CMS.360 Intro to Civic Media

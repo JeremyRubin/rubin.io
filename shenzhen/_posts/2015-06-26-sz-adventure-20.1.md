@@ -1,8 +1,8 @@
 ---
-layout: post
+weight: 2
+slug: sz-adventure-20.1
 subtitle: Shenzhen Adventure Day 20
 title: Mannequin Factory Tour
-date: 2015-06-26
 tags:
   - shenzhen
   - factory tour

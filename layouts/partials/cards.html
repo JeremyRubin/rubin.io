@@ -1,0 +1,14 @@
+<div class="card-grid">
+  {{ range . }}
+    <a class="card" href="{{ .RelPermalink }}">
+      <div class="card-media">
+        {{ if .Params.pic }}
+          <img src="{{ .Params.pic }}" alt="{{ .Title }}">
+        {{ else }}
+          <div class="card-placeholder">{{ .Title }}</div>
+        {{ end }}
+      </div>
+      <div class="card-title">{{ .Params.shorttitle | default .Title }}</div>
+    </a>
+  {{ end }}
+</div>

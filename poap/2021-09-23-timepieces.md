@@ -1,8 +1,8 @@
 ---
-layout: post
 title: TIMEPieces NFT Failure
 date: 2021-09-23T09:00:00Z
-permalink: /poap/timepieces
+url: /poap/timepieces.html
+canonical: /poap/timepieces
 ---
 
 ![](/public/nfts/poap/timepoap.png)

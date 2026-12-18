@@ -1,8 +1,6 @@
 ---
-layout: post
 subtitle: Shenzhen Adventure Day 51
 title: Returning Home
-date: 2015-07-27
 tags:
   - shenzhen
 ---

@@ -1,8 +1,8 @@
 ---
-layout: post
+weight: 4
+slug: sz-adventure-4.4
 subtitle: Shenzhen Adventure Day 4
 title: PCB Factory Tour
-date: 2015-06-10
 tags:
   - shenzhen
   - factory tour

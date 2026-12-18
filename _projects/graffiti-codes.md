@@ -1,5 +1,4 @@
 ---
-layout: project
 title: Grafitti Codes
 pic: /public/img/graffiti.png
 date: 2013-04-02

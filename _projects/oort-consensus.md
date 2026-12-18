@@ -1,9 +1,9 @@
 ---
-layout: project
+weight: 3
+card_order: 1
 subtitle: Final Project for 6.824 Distributed Systems
-title: Oort&#58; Stellar Consensus Protocol
+title: "Oort: Stellar Consensus Protocol"
 shorttitle: Stellar Consensus
-featured: True
 pic: /public/img/oort.jpg
 date: 2015-05-20
 ---

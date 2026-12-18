@@ -1,8 +1,6 @@
 ---
-layout: post
 subtitle: Shenzhen Adventure Day 3
 title: Small Bootcamp Update
-date: 2015-06-09
 tags:
   - shenzhen
 ---

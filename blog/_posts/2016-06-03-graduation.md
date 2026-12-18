@@ -1,8 +1,6 @@
 ---
-layout: post
 title: Graduating MIT
 subtitle: finally...
-date: 2016-06-03
 pic: /public/img/nerdy.png
 ---
 

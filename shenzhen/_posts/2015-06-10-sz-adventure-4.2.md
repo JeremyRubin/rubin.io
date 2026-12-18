@@ -1,8 +1,8 @@
 ---
-layout: post
+weight: 2
+slug: sz-adventure-4.2
 subtitle: Shenzhen Adventure Day 4
 title: Injection Molding Factory Tour
-date: 2015-06-10
 tags:
   - shenzhen
   - factory tour

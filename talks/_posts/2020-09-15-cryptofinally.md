@@ -1,9 +1,7 @@
 ---
-layout: post
 title: Fireside Chat Jeremy Rubin BTC Core Dev & Judica
 subtitle: Crypto Finally 
-date: 2020-09-15
-tags: bitcoin
+tags: [bitcoin]
 external_url: "https://www.youtube.com/watch?v=srMXBHkoxEM"
 abstract: "Fireside chat covering Bitcoin Core development and Judica's research agenda."
 ---

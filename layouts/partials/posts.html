@@ -1,0 +1,3 @@
+{{/* Same-day posts sort by their published path, newest first. */}}
+{{- $posts := where site.RegularPages "Section" "not in" (slice "" "projects") -}}
+{{- return (sort (sort $posts "RelPermalink") "Date").Reverse -}}

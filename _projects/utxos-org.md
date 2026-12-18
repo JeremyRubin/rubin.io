@@ -1,5 +1,4 @@
 ---
-layout: project
 title: BIP-119 Advocacy
 subtitle: Informational site for BIP-119
 pic: /public/img/utxos.org.svg

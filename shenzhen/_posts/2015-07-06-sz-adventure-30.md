@@ -1,9 +1,8 @@
 ---
-layout: post
+weight: 1
 title: Smell Clock
 pic: /public/img/smell-demo3.gif
 subtitle: Shenzhen Adventure Day 30
-date: 2015-07-06
 tags:
   - shenzhen
   - project

@@ -1,9 +1,8 @@
 ---
-layout: post
+weight: 1
 title: Interview by Shin'ichiro Matsuo on Bitcoin Development
 subtitle: DG BC-2 Tokyo W'17
-date: 2017-02-01
-tags: bitcoin
+tags: [bitcoin]
 external_url: "https://www.youtube.com/watch?v=aycec_N59b8"
 abstract: "Interview segments on Bitcoin development, research directions, and the engineering challenges of scaling."
 ---

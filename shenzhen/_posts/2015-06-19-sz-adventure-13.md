@@ -1,8 +1,6 @@
 ---
-layout: post
 subtitle: Shenzhen Adventure Day 13
 title: How is Shenzhen so green?
-date: 2015-06-19
 tags:
   - shenzhen
 ---

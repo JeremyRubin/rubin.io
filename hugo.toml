@@ -1,0 +1,97 @@
+baseURL = "https://rubin.io/"
+title = "Jeremy Rubin"
+languageCode = "en-us"
+timeZone = "UTC"
+publishDir = "dist"
+disableKinds = ["taxonomy", "term", "rss"]
+disableAliases = true
+disablePathToLower = true
+disableHugoGeneratorInject = true
+enableRobotsTXT = true
+
+[params]
+description = "Bitcoin research, smart contracts, and applied cryptography."
+twitter = "JeremyRubin"
+analytics = "G-LF6VBT5B2T"
+image = "/public/img/jeremy.jpg"
+# Publication time of the PDF collection on GitHub Pages.
+pdfLastmod = "2026-12-18T20:33:21+00:00"
+
+[pagination]
+pagerSize = 5
+
+[frontmatter]
+date = ["date", ":filename"]
+
+[permalinks.page]
+bitcoin = "/:section/:year/:month/:day/:slugorcontentbasename/"
+blog = "/:section/:year/:month/:day/:slugorcontentbasename/"
+musings = "/:section/:year/:month/:day/:slugorcontentbasename/"
+shenzhen = "/:section/:year/:month/:day/:slugorcontentbasename/"
+talks = "/:section/:year/:month/:day/:slugorcontentbasename/"
+
+[outputs]
+home = ["HTML", "Atom", "Feed"]
+section = ["HTML"]
+
+[outputFormats.Atom]
+mediaType = "application/xml"
+baseName = "atom"
+[outputFormats.Feed]
+mediaType = "application/xml"
+baseName = "feed"
+
+[markup.goldmark.extensions]
+linkify = false
+[markup.goldmark.renderer]
+# Trusted posts include embedded media, tables and named footnotes.
+unsafe = true
+[markup.goldmark.extensions.passthrough]
+enable = true
+[markup.goldmark.extensions.passthrough.delimiters]
+block = [['\[', '\]']]
+inline = [['\(', '\)']]
+[markup.highlight]
+noClasses = false
+
+[[module.mounts]]
+source = "static"
+target = "static"
+[[module.mounts]]
+source = "public"
+target = "static/public"
+excludeFiles = ["**/_*.scss"]
+[[module.mounts]]
+source = "CNAME"
+target = "static/CNAME"
+[[module.mounts]]
+source = "LICENSE.md"
+target = "static/LICENSE.md"
+[[module.mounts]]
+source = "README.md"
+target = "static/README.md"
+
+[[module.mounts]]
+source = "content"
+target = "content"
+[[module.mounts]]
+source = "_projects"
+target = "content/projects"
+[[module.mounts]]
+source = "poap/2021-09-23-timepieces.md"
+target = "content/timepieces.md"
+[[module.mounts]]
+source = "bitcoin/_posts"
+target = "content/bitcoin"
+[[module.mounts]]
+source = "blog/_posts"
+target = "content/blog"
+[[module.mounts]]
+source = "musings/_posts"
+target = "content/musings"
+[[module.mounts]]
+source = "shenzhen/_posts"
+target = "content/shenzhen"
+[[module.mounts]]
+source = "talks/_posts"
+target = "content/talks"

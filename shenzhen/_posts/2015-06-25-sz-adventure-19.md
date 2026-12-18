@@ -1,8 +1,6 @@
 ---
-layout: post
 subtitle: Shenzhen Adventure Day 19
 title: Zipper Factory Tour
-date: 2015-06-25
 tags:
   - shenzhen
   - factory tour

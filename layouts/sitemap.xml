@@ -1,0 +1,40 @@
+{{- /* Keep the published groups and same-day tie order. */ -}}
+{{- $posts := (partialCached "posts.html" .).Reverse -}}
+{{- $projects := sort (sort (site.GetPage "/projects").RegularPages "RelPermalink") "Date" -}}
+{{ printf "<?xml version=\"1.0\" encoding=\"UTF-8\"?>" | safeHTML }}
+<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{{- range union $posts $projects }}
+<url>
+<loc>{{ .Permalink }}</loc>
+<lastmod>{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" | safeHTML }}</lastmod>
+</url>
+{{- end }}
+{{- range where site.RegularPages "Section" "" }}
+<url>
+<loc>{{ partial "canonical.html" . }}</loc>
+</url>
+{{- end }}
+{{- range site.Sections.ByWeight }}
+<url>
+<loc>{{ .Permalink }}</loc>
+</url>
+{{- end }}
+<url>
+<loc>{{ site.BaseURL }}</loc>
+</url>
+{{- range where site.Sections.ByWeight "Params.paginate" true }}
+{{- range after 1 (partial "paginate.html" .).Pagers }}
+<url>
+<loc>{{ .URL | absURL }}</loc>
+</url>
+{{- end }}
+{{- end }}
+{{- range readDir "public/pdfs" }}
+{{- if hasSuffix .Name ".pdf" }}
+<url>
+<loc>{{ printf "public/pdfs/%s" .Name | absURL }}</loc>
+<lastmod>{{ site.Params.pdfLastmod | safeHTML }}</lastmod>
+</url>
+{{- end }}
+{{- end }}
+</urlset>

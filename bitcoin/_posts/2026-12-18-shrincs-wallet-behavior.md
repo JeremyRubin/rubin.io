@@ -1,7 +1,6 @@
 ---
-layout: post
+weight: 2
 title: "SHRINCS, wallet behavior and block capacity"
-date: 2026-12-18
 abstract: "How often do wallets need to sign statefully for SHRINCS to save block space?"
 ---
 
@@ -33,7 +32,7 @@ By standalone SL I mean the particular SLH-DSA parameter set used in SHRINCS. If
 
 For the moment assume one revealed pubkey, one signature, same script framing, same depth in a [P2MR](https://bips.dev/360/) tree. The output commits to 32 bytes in all cases. We pay for the pubkey when we reveal the leaf.
 
-<div class="table-scroll" markdown="1">
+<div class="table-scroll">
 
 | Encoding | Key | Signature | Total (B) |
 | --- | ---: | ---: | ---: |
@@ -58,7 +57,7 @@ How much does giving SF its best case matter? If the mean size of the SF signatu
 
 Back to 548-byte SF signatures. Mean bytes and percentage saved count just the key and signature. For the fee column I use the one-in, two-out transaction in the next section. I [round each transaction up to whole vbytes](https://bips.dev/141/#transaction-size-calculations) before averaging the savings, then round to the nearest sat.
 
-<div class="table-scroll" markdown="1">
+<div class="table-scroll">
 
 | SF | SL | Mean B | Saved | Sat saved at 10 sat/vB |
 | --- | ---: | ---: | ---: | ---: |
@@ -101,7 +100,7 @@ Now pay ten people in each transaction. I'm counting one output as change and ea
 
 ![One input with one, ten or a hundred recipient outputs and one change output, measured in payments per block](/public/shrincs/payments.png)
 
-<div class="table-scroll" markdown="1">
+<div class="table-scroll">
 
 | SL | 1 in, 2 out | 2 in, 2 out | 1 in, 11 out | Payments, 11 out |
 | --- | ---: | ---: | ---: | ---: |
@@ -141,7 +140,7 @@ Here are two ways I can get you exactly the same ten SF and ninety SL signatures
 * A. A custodian has 90 coins for which they'd never permit SF. Ten coins belong to people who want to sign statefully and be able to recover from seed. All ten do an ordinary spend.
 * B. All 100 coins have the latter policy. Ten get spent statefully. The other 90 get swept from a restored wallet.
 
-<div class="table-scroll" markdown="1">
+<div class="table-scroll">
 
 | Of 100 spends | SL only | Either | SF used | 48 B format saves |
 | --- | ---: | ---: | ---: | ---: |
@@ -174,7 +173,7 @@ Take the [script reuse counts published by setherskine](https://gist.github.com/
 
 For the scripts with more than K outputs, subtract K times the number of such scripts from the number of outputs on them. That's how many SL signatures you need.
 
-<div class="table-scroll" markdown="1">
+<div class="table-scroll">
 
 | Slots | Scripts over budget | UTXOs on them | SL spends | SL share |
 | --- | ---: | ---: | ---: | ---: |
@@ -191,7 +190,7 @@ Lightning is funny here. If there's *anyone* who can maintain state, you'd think
 
 Take the BIP's example of five signatures a second under a funding key. For a balanced FXMSS tree of depth `d`, you have `2^d` slots and a signature size of `531 + 16d + ceil(min(d,32)/8)` bytes.
 
-<div class="table-scroll" markdown="1">
+<div class="table-scroll">
 
 | Depth | SF bytes | Slots | Days at 5 sig/s |
 | --- | ---: | ---: | ---: |
@@ -260,7 +259,7 @@ OP_IF <SL_B> OP_ELSE <SF_A> OP_ENDIF OP_CHECKSIG
 
 That's 72 bytes of script, two 34-byte pushes and four opcodes. [The selector](https://bips.dev/342/) is one more serialized byte for false (SF) or two for true (SL). Here's the whole input witness and the one-in, two-out block again. Only the shared and paired keys need the SL indicator.
 
-<div class="table-scroll" markdown="1">
+<div class="table-scroll">
 
 | Policy | SF wit. B | SL wit. B | All SF tx/block | All SL tx/block |
 | --- | ---: | ---: | ---: | ---: |
@@ -303,7 +302,7 @@ If I also want to avoid signing twice with the same key, let B be a balanced P2M
 
 Let's price that using the same assumptions as above, with one 43-byte output back to the exchange. The first input goes down nine levels, eight inside B and one above it. That adds 290 bytes including the CompactSize change. A depth-zero SF witness is 606 bytes. A delegated SL sweep of N deposits costs `6125 + 53(N-1)` witness bytes. The witness column sums the input witnesses. The whole transaction includes the marker and flag.
 
-<div class="table-scroll" markdown="1">
+<div class="table-scroll">
 
 | 100 deposits | Witness B | Whole tx vB | Sat at 10 sat/vB |
 | --- | ---: | ---: | ---: |
@@ -320,7 +319,7 @@ How many *payments* did we make sweeping those deposits? Zero. So let's also spe
 
 ![Deposits consolidated per sweep-only block and recipients paid per payout-only block under three different signing policies](/public/shrincs/delegation.png)
 
-<div class="table-scroll" markdown="1">
+<div class="table-scroll">
 
 | Input policy | Sweeps | Deposits | Payout txs | Payments |
 | --- | ---: | ---: | ---: | ---: |
@@ -339,7 +338,7 @@ Go back to comparing the 48-byte format alone with the two separate 32-byte form
 
 Take 900 SL-only exchange deposits and 100 ordinary wallet inputs which want both paths. Of those 100, 90 spend statefully. Leave the wallets alone and vary how many deposits the exchange sweeps per signature. Give both encoding designs the same delegation rules. Each exchange sweep costs us 17 extra bytes for a combined key. The 100 wallets save `90 × 16 + 10 × 15 = 1590` bytes between them.
 
-<div class="table-scroll" markdown="1">
+<div class="table-scroll">
 
 | Deposits/sig | Sigs | SF share | Either share | 48 B format saves |
 | --- | ---: | ---: | ---: | ---: |
@@ -370,7 +369,7 @@ That won't force either of us to keep a backup. We'd also have to handle [revoke
 
 At depth 24 I save `5,777 - 918 = 4,859` bytes per signature I send you using SF instead of SL. Same saving if that signature goes on chain, holding the rest of the witness fixed. Ordinary SHRINCS already gives us that. Short SF-only keys buy us another **32 witness bytes** once on a two-key close. I can see the appeal here and still sympathize with wanting an SL fallback generally.
 
-<details markdown="1">
+<details>
 <summary>Reproducing the tables and figures</summary>
 
 [Download shrincs.py](/public/shrincs/shrincs.py). Run `python3 shrincs.py --tables-only` with Python 3.10+ for Markdown and CSVs. For the PNGs, install Matplotlib (`python3 -m pip install matplotlib==3.10.8`) and run `python3 shrincs.py`. The script includes the published reuse counts and runs offline. Outputs go in `results/`.

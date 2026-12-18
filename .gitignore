@@ -39,3 +39,8 @@ validation-report.json
 
 # Folders to ignore
 node_modules
+
+# Hugo
+/dist/
+/.hugo_build.lock
+/resources/_gen/

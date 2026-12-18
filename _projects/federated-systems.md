@@ -1,5 +1,6 @@
 ---
-layout: project
+card_order: 3
+weight: 3
 subtitle: Final Project for CMS.S62 The Internet as Social Artifact
 title: Federated Systems
 pic: /public/img/federation.png

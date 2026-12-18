@@ -1,9 +1,7 @@
 ---
-layout: project
-title: Tidbit&#58; Monetize Without Ads
+title: "Tidbit: Monetize Without Ads"
 shorttitle: Tidbit
 pic: /public/img/tidbit.png
-featured: True
 date: 2014-02-14
 ---
 

@@ -1,5 +1,6 @@
 ---
-layout: project
+card_order: 2
+weight: 2
 subtitle: Final Project for 6.175 Constructive Computer Architecture
 title: Dedicated Message Passing Hardware in Multicore
 shorttitle: Multicore Bypass

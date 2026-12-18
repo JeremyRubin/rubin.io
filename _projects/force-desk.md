@@ -1,9 +1,9 @@
 ---
-layout: project
+card_order: 1
+weight: 1
 title: Force Desk
 subtitle: Final Project for MAS.837	Principles of  Electronic Music Interfaces
 pic: /public/img/force-desk.jpg
-featured: True
 date: 2015-12-20
 ---
 

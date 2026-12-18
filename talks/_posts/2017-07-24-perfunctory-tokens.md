@@ -1,9 +1,7 @@
 ---
-layout: post
 title: Perfunctory Tokens for Public Works 
 subtitle: DG NCC Tokyo '17
-date: 2017-07-24
-tags: bitcoin
+tags: [bitcoin]
 external_url: "https://vimeo.com/228186350"
 abstract: "Talk examining token designs for public works and the tradeoffs highlighted during the ICO era."
 ---

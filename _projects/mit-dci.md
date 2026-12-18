@@ -1,5 +1,4 @@
 ---
-layout: project
 title: Digital Currency Initiative
 subtitle: An institute wide research organization.
 pic: /public/img/dci.png

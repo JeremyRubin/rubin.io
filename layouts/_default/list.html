@@ -1,0 +1,63 @@
+{{ define "main" }}
+<div class="page page-full">
+  <div class="page-body">
+    <section class="section">
+      <div class="section-head">
+        {{ if eq .Section "blog" }}
+          <h2 class="section-title">Jeremy Rubin's Blog</h2>
+          <a class="section-link" href="/archive/">View full archive</a>
+        {{ else }}
+          <h2 class="section-title">{{ .Title }}</h2>
+        {{ end }}
+      </div>
+      {{ .Content }}
+      {{ if eq .Section "projects" }}
+        {{ partial "cards.html" (sort (sort .RegularPages "Params.card_order") "Date" "desc") }}
+      {{ else }}
+        {{ $posts := partialCached "posts.html" . }}
+        {{ $pages := where $posts "Section" .Section }}
+        {{ if .Params.paginate }}
+          {{ $pages = (partial "paginate.html" .).Pages }}
+        {{ else if eq .Section "archive" }}
+          {{ $pages = sort (where site.RegularPages "Section" "ne" "") "Date" "desc" }}
+        {{ else if eq .Section "advent21" }}
+          {{ $pages = (where $posts "Params.hashtags" "intersect" (slice "AdventCalendar")).Reverse }}
+        {{ else if eq .Section "musings" }}
+          {{ $pages = union $pages (where $posts "Params.category" "musings") }}
+          {{ $pages = $pages.ByDate.Reverse }}
+        {{ end }}
+        <div class="content-list">
+          {{ range $pages }}
+            <article class="content-item">
+              <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+              {{ if ne $.Section "shenzhen" }}
+                {{ with .Params.subtitle }}<div class="meta">{{ if eq $.Section "talks" }}@ {{ end }}{{ . }}</div>{{ end }}
+              {{ end }}
+              {{ if eq $.Section "blog" }}
+                <div class="meta">{{ .Date.Format "02 Jan 2006" }}</div>
+                {{ $excerpt := or .Params.abstract .Description (partial "excerpt.html" .) }}
+                <p class="post-excerpt">{{ partial "truncate.html" (dict "text" $excerpt "limit" 220) }}</p>
+              {{ else }}
+                <div class="meta">{{ .Date.Format "January 02, 2006" }}</div>
+                {{ if not $.Params.paginate }}
+                  {{ with .Params.tags }}<div class="meta">Tags: {{ delimit . ", " " and " }}</div>{{ end }}
+                {{ end }}
+              {{ end }}
+            </article>
+          {{ end }}
+        </div>
+        {{ if .Params.paginate }}
+          {{ with partial "paginate.html" . }}
+            <div class="pagination">
+              {{ with .Prev }}<a class="pagination-item newer" href="{{ .URL }}">Newer</a>
+              {{ else }}<span class="pagination-item newer">Newer</span>{{ end }}
+              {{ with .Next }}<a class="pagination-item older" href="{{ .URL }}">Older</a>
+              {{ else }}<span class="pagination-item older">Older</span>{{ end }}
+            </div>
+          {{ end }}
+        {{ end }}
+      {{ end }}
+    </section>
+  </div>
+</div>
+{{ end }}

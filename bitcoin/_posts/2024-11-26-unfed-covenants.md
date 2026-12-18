@@ -1,7 +1,5 @@
 ---
-layout: post
 title: Un-FE’d Covenants
-date: 2024-11-26
 pdf_url: "/public/pdfs/unfedcovenants.pdf"
 abstract: "Proposes a practical, oracle-assisted covenant system using off-chain computation, key management, and BitVM-style incentives to enforce covenant logic without protocol changes."
 ---
@@ -15,3 +13,6 @@ computation, key management, and a BitVM-style economic incentive structure
 to enforce covenants without requiring a Bitcoin soft fork.
 
 [Read the full paper.](/public/pdfs/unfedcovenants.pdf)
+
+
+<!--more-->

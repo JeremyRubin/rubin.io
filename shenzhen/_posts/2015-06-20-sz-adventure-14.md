@@ -1,8 +1,6 @@
 ---
-layout: post
 subtitle: Shenzhen Adventure Day 14
 title: Shenzhen Maker Faire
-date: 2015-06-20
 tags:
   - shenzhen
 ---

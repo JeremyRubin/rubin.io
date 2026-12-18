@@ -1,8 +1,6 @@
 ---
-layout: post
 title: Sapio Studio Tutorial for CTV Meeting #6
 subtitle: "On Your Mark Get Set GOOOOOO"
-date: 2022-03-22
 hashtags: [Bitcoin, Covenants, Sapio]
 ---
 
@@ -35,15 +33,14 @@ addnode=50.18.75.225
 minrelaytxfee=0
 ```
 
-3. You'll need to create a new wallet, if you've not done it before
+1. You'll need to create a new wallet, if you've not done it before
 
 ```bash
 ./bitcoin-cli -signet createwallet sapio-studio-tutorial # If you've done this before fine
 ./bitcoin-cli -signet getnewaddress
 ```
 
-2. Get coins to your address https://faucet.ctvsignet.com/ / DM me for more
-
+1. <p>Get coins to your address https://faucet.ctvsignet.com/ / DM me for more</p>
 2. Follow the install instructions on
    https://learn.sapio-lang.org/ch01-01-installation.html You can skip the the
    sapio-studio part / pod part and just do the Local Quickstart up until
@@ -53,20 +50,19 @@ minrelaytxfee=0
 ## Start Up Sapio Studio
 1. Get [Yarn](https://yarnpkg.com/getting-started/install)
 2. Install Sapio Studio
-```bash
-git clone --depth 1 git@github.com:sapio-lang/sapio-studio.git && cd sapio-studio
-yarn install
-```
+   ```bash
+   git clone --depth 1 git@github.com:sapio-lang/sapio-studio.git && cd sapio-studio
+   yarn install
+   ```
 3. Start react server
-```bash
-yarn start-react
-```
-Leave that running in  tab
-
+   ```bash
+   yarn start-react
+   ```
+   <p>Leave that running in  tab</p>
 4. Start electron server
-```bash
-yarn start-electron
-```
+   ```bash
+   yarn start-electron
+   ```
 
 Once it launches this is what you should see:
 ![](/public/img/bitcoin/sapio-studio-tut-ctv6/1-sapio-studio-init.png)

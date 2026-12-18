@@ -1,8 +1,8 @@
 ---
-layout: post
+weight: 6
+slug: sz-adventure-4.1
 subtitle: Shenzhen Adventure Day 4
 title: Day 4 Overview
-date: 2015-06-10
 tags:
   - shenzhen
 ---

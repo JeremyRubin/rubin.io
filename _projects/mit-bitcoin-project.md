@@ -1,5 +1,4 @@
 ---
-layout: project
 title: MIT Bitcoin Project
 pic: /public/img/mitbtcproj.jpg
 date: 2014-11-14

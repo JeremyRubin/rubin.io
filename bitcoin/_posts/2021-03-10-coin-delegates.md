@@ -1,7 +1,5 @@
 ---
-layout: post
 title: "Delegated signatures in Bitcoin within existing rules, no fork required (Connector Outputs)"
-date: 2021-03-10
 ---
 
 _This originally appeared on the [mailing list](https://gnusha.org/pi/bitcoindev/CAD5xwhhC1Y13p7KazfUOXFZ5vi5MA9EQ-scyafv4aNkjskoXBg@mail.gmail.com/), and has been edited lightly for some updates in 2025._
@@ -59,12 +57,12 @@ allow sighash_single to cover signing a set of outputs)
 *Delegation after time*: Because the lock_time field is covered,
 delegations can be set up to only be valid at some point in the future.
 Only a single sequence lock per delegated coin may be used directly.
-*Multiple Delegates: *By signing a txn with several delegate outputs, it is
+*Multiple Delegates: \*By signing a txn with several delegate outputs, it is
 possible to enforce multiple disparate conditions. Normally this is
 superfluous -- why not just concatenate S1 and S2? The answer is that you
 may have S1 require a relative height lock and S2 require a relative time
 lock (this was one of the mechanisms investigated for powswap.com).
-*Sequenced Contingent Delegation*: By constructing a specific TXID that may
+\*Sequenced Contingent Delegation*: By constructing a specific TXID that may
 delegate the coins, you can make a coin's delegation contingent on some
 other contract reaching a specific state. For example, suppose I had a
 contract that had 100 different possible end states, all with fixed

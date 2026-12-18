@@ -1,8 +1,8 @@
 ---
-layout: post
+weight: 2
+slug: sz-adventure-23.2
 subtitle: Shenzhen Adventure Evening 23
 title: Chinese Massage Parlor
-date: 2015-06-29
 tags:
   - shenzhen
   - lifestyle

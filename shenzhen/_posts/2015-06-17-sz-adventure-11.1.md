@@ -1,8 +1,8 @@
 ---
-layout: post
+weight: 3
+slug: sz-adventure-11.1
 subtitle: Shenzhen Adventure Day 11
 title: Printing Press Tour
-date: 2015-06-17
 tags:
   - shenzhen
   - factory tour

@@ -1,8 +1,8 @@
 ---
-layout: post
+weight: 2
+slug: sz-adventure-25.2
 subtitle: Shenzhen Adventure Day 25
 title: Wirebonding Factory Tour
-date: 2015-07-01
 tags:
   - shenzhen
   - factory tour

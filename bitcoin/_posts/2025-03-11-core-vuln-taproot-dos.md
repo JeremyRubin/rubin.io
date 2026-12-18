@@ -1,7 +1,5 @@
 ---
-layout: post
 title: "Taproot Denial of Service Bug"
-date: 2025-03-11
 ---
 
 TL;DR: Taproot's sighash implementation could cause blocks to take 60s or more to validate with specially crafted standard transactions. The patch adds a new cache during validation.
@@ -28,7 +26,7 @@ Before the patch, the `sha_single_output` is computed on the fly during script e
 
 After the patch, it is cached after the first evaluation (Cache on First Use).
 
-```diff
+```diff {newlines="0"}
 diff --git a/src/script/interpreter.cpp b/src/script/interpreter.cpp
 index 95ffe40a74..07b44971b7 100644
 --- a/src/script/interpreter.cpp

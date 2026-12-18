@@ -1,9 +1,7 @@
 ---
-layout: post
 title: The Problem with ASICBOOST
 subtitle: BC2 Tokyo
-date: 2018-11-04
-tags: bitcoin
+tags: [bitcoin]
 external_url: "https://www.youtube.com/watch?v=ET2QDRZVUwc"
 abstract: "Explains ASICBOOST, its effect on mining incentives, and why it became a protocol concern."
 ---

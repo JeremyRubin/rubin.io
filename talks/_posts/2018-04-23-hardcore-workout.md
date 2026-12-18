@@ -1,9 +1,7 @@
 ---
-layout: post
 subtitle: SF Crypto Devs
 title: A hardCORE workout w/ Bitcoin Core Dev Jeremy Rubin
-date: 2018-04-23
-tags: bitcoin
+tags: [bitcoin]
 external_url: "https://www.youtube.com/watch?v=PKzJktErUdk"
 abstract: "Developer-focused session on Bitcoin Core internals and the habits needed to contribute effectively."
 ---

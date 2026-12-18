@@ -1,0 +1,24 @@
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <link href="{{ "feed.xml" | absURL }}" rel="self" type="application/atom+xml"/>
+  <link href="{{ site.BaseURL }}" rel="alternate" type="text/html"/>
+  <updated>{{ site.Lastmod.Format "2006-01-02T15:04:05-07:00" }}</updated>
+  <id>{{ "feed.xml" | absURL }}</id>
+  <title type="html">{{ site.Title }}</title>
+  <subtitle>{{ site.Params.description }}</subtitle>
+  <author><name>{{ site.Title }}</name></author>
+  {{ range first 10 (partialCached "posts.html" .) }}
+  {{ $title := .Title | markdownify | plainify | htmlUnescape }}
+  <entry>
+    <title type="html">{{ $title | htmlEscape }}</title>
+    <link href="{{ .Permalink }}" rel="alternate" type="text/html" title="{{ $title }}"/>
+    <published>{{ .Date.Format "2006-01-02T15:04:05-07:00" }}</published>
+    <updated>{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}</updated>
+    <id>{{ strings.TrimSuffix "/" .Permalink }}</id>
+    <content type="html" xml:base="{{ .Permalink }}">{{ .Content | htmlEscape | safeHTML }}</content>
+    <author><name>{{ site.Title }}</name></author>
+    <category term="{{ .Section }}"/>
+    {{ with partial "excerpt.html" . }}<summary type="html">{{ . }}</summary>{{ end }}
+  </entry>
+  {{ end }}
+</feed>

@@ -1,8 +1,7 @@
 ---
-layout: post
+weight: 1
 title: CheckSigFromStack for 5 Byte Values
-date: 2021-07-02
-permalink: /blog/2021/07/02/signing-5-bytes/
+url: /blog/2021/07/02/signing-5-bytes/
 ---
 
 I recently published [a blog post](https://rubin.io/blog/2021/07/02/covenants/)
@@ -14,6 +13,8 @@ CheckSigFromStack in Bitcoin today.
 
 So I thought it would be worthwhile to fully describe the technique -- for the
 archives.
+
+<!--more-->
 
 There are two insights in this post:
 

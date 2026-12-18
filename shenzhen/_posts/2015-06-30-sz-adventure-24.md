@@ -1,8 +1,6 @@
 ---
-layout: post
 subtitle: Shenzhen Adventure Day 24
 title: South China Material City Tour
-date: 2015-06-30
 tags:
   - shenzhen
   - market tour

@@ -1,8 +1,8 @@
 ---
-layout: post
+weight: 1
+slug: sz-adventure-4.6
 subtitle: Shenzhen Adventure Day 4
 title: Assembly Line Factory Tour
-date: 2015-06-10
 tags:
   - shenzhen
   - factory tour

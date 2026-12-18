@@ -1,5 +1,6 @@
 ---
-layout: project
+card_order: 1
+weight: 3
 subtitle: Final Project for 6.858 Computer Systems Security 
 title: Merkelized Abstract Syntax Trees
 shorttitle: Merkelized ASTs

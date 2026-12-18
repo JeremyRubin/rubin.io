@@ -1,8 +1,8 @@
 ---
-layout: post
+weight: 1
+slug: sz-adventure-20.2
 subtitle: Shenzhen Adventure Day 20
 title: Precision Casting Factory Tour
-date: 2015-06-26
 tags:
   - shenzhen
   - factory tour

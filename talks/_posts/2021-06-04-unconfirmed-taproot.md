@@ -1,9 +1,7 @@
 ---
-layout: post
 title: How Taproot Could Improve Bitcoin — If It Gets Adopted
 subtitle: Unconfirmed w/ Laura Shin
-date: 2021-06-04
-tags: bitcoin
+tags: [bitcoin]
 external_url: "https://www.youtube.com/watch?v=pAcCNDiJX-I"
 abstract: "Interview on Taproot's benefits, what adoption enables, and remaining open questions."
 ---

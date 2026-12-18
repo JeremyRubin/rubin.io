@@ -1,24 +1,45 @@
 name: GitHub Pages publication
 
 on:
-  push
+  push:
+    branches: [master]
+
+permissions:
+  contents: write
+
+concurrency: github-pages
 
 jobs:
-  jekyll:
-    runs-on: ubuntu-22.04
+  publish:
+    runs-on: ubuntu-24.04
     steps:
-    - uses: actions/checkout@v2
+      - uses: actions/checkout@v4
 
-    # Use GitHub Actions' cache to shorten build times and decrease load on servers
-    - uses: actions/cache@v4
-      with:
-        path: vendor/bundle
-        key: ${{ runner.os }}-gems-${{ hashFiles('**/Gemfile') }}
-        restore-keys: |
-          ${{ runner.os }}-gems-
+      - name: Install Hugo
+        env:
+          VERSION: 0.147.1
+          SHA256: 292b1903655eaddb81a7a4d0477a2031cb425a0819f649a2d2d997dde549ae9e
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl --fail --location --retry 3 -o hugo.tar.gz \
+            "https://github.com/gohugoio/hugo/releases/download/v$VERSION/hugo_${VERSION}_linux-amd64.tar.gz"
+          echo "$SHA256  hugo.tar.gz" | sha256sum --check
+          tar -xzf hugo.tar.gz hugo
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
 
-    # Specify the target branch (optional)
-    - uses: JeremyRubin/jekyll-action@v6
-      with:
-        token: ${{ secrets.GITHUB_TOKEN }}
-        target_branch: 'gh-pages'
+      - name: Build and check against the published sitemap
+        run: |
+          git fetch --depth=1 origin gh-pages
+          git worktree add --detach "$RUNNER_TEMP/pages" FETCH_HEAD
+          make build PREVIOUS_SITEMAP="$RUNNER_TEMP/pages/sitemap.xml"
+
+      - name: Publish to gh-pages
+        run: |
+          rsync -a --delete --exclude=.git dist/ "$RUNNER_TEMP/pages/"
+          cd "$RUNNER_TEMP/pages"
+          git add --all
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m "Publish Hugo build of $GITHUB_SHA"
+          git push origin HEAD:gh-pages

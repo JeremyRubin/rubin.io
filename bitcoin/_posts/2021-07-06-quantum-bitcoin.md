@@ -1,9 +1,7 @@
 ---
-layout: post
 title: Quantum Proofing Bitcoin with a CAT
 subtitle: no cats harmed in the making of this post
-date: 2021-07-06
-permalink: /blog/2021/07/06/quantum-bitcoin/
+url: /blog/2021/07/06/quantum-bitcoin/
 hashtags: [Bitcoin, Quantum]
 ---
 
@@ -17,6 +15,8 @@ is most likely quantum safe...
 
 What would it mean if we signed the HASH160 digest of a signature? What the
 what? Why would we do that?
+
+<!--more-->
 
 Well, as it turns out, even if a quantum computer were able to crack ECDSA, it
 would yield revealing the private key but not the ability to malleate the

@@ -1,8 +1,6 @@
 ---
-layout: post
 subtitle: Thailand Adventure Day 38
 title: Jasmine Rice Factory Tour
-date: 2015-07-14
 tags:
   - shenzhen
   - factory tour
