@@ -70,28 +70,3 @@ target = "static/LICENSE.md"
 [[module.mounts]]
 source = "README.md"
 target = "static/README.md"
-
-[[module.mounts]]
-source = "content"
-target = "content"
-[[module.mounts]]
-source = "_projects"
-target = "content/projects"
-[[module.mounts]]
-source = "poap/2021-09-23-timepieces.md"
-target = "content/timepieces.md"
-[[module.mounts]]
-source = "bitcoin/_posts"
-target = "content/bitcoin"
-[[module.mounts]]
-source = "blog/_posts"
-target = "content/blog"
-[[module.mounts]]
-source = "musings/_posts"
-target = "content/musings"
-[[module.mounts]]
-source = "shenzhen/_posts"
-target = "content/shenzhen"
-[[module.mounts]]
-source = "talks/_posts"
-target = "content/talks"
