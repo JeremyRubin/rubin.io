@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 3df8c67051ffb4335ba41f34ad5b0c42499a976c
 layout: post
 title: London Advancing Bitcoin Tutorial
 subtitle: "Content for Following Along!"

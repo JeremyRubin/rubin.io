@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: ab6b8652d8b7bc3ed09f845fa07c231ba4aadd0d 
 layout: post
 subtitle: Shenzhen Adventure Day 17
 title: Leather Factory Tour

@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 7afe9cfb698f6f8bb4936411b47c7bb552721f73
 layout: post
 title: Censorship by Ethereum Maintainers
 date: 2017-09-01T00:00:00Z

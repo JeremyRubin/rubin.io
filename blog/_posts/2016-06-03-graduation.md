@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: dc08db95cb80e5fbf1c0437085bd7cb02c68878e
 layout: post
 title: Graduating MIT
 subtitle: finally...

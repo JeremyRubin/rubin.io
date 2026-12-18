@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: c2987dcb198046865fa54bdb9d6c46c2f39ce4ee 
 layout: post
 subtitle: Shenzhen Adventure Day 12
 title: Flex PCB Factory Tour at King Kredie

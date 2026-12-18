@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 5c40fd213283d92be74fb4c9e812c1650e01980c
 layout: project
 title: The Combine
 pic: /public/img/combine.png

@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 2969a57de4e845d5c00879485edc8db4b2bef12b 
 layout: post
 subtitle: Shenzhen Adventure Day 14
 title: Shenzhen Maker Faire

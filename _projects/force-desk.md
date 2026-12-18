@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 3e88a8111dc9b2161131918692e4ff6ba030a97f 
 layout: project
 title: Force Desk
 subtitle: Final Project for MAS.837	Principles of  Electronic Music Interfaces

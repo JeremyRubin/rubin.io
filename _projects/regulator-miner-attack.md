@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 1c9dcf3812ae539ac91b06ff33f347d59a834d94
 layout: project
 title: Regulator Miner Attack
 pic: /public/img/regulator.png

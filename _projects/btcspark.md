@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: cc78a8412d1805c02920945aa5c68b6f01a61440 
 layout: project
 subtitle: Final Project for 6.s897 Large Scale Systems Engineering
 title: BTCSpark&#58; Scalable Analysis of the Bitcoin Blockchain using Spark

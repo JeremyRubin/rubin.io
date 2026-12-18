@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 81c572be501de7cdd4e162f86967e0934ecdc90f 
 layout: project
 subtitle: Final Project for 6.338	Parallel Computing
 title: Pure Julia MapReduce

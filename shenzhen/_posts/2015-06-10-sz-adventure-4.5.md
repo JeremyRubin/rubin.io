@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 0f8826a4647245ea4c9af92def6577819131c58c
 layout: post
 subtitle: Shenzhen Adventure Day 4
 title: Automated Board Population/SMT Factory Tour

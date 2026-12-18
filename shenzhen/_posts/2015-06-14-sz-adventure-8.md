@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: aa9f18f5a101124871701abcae7954ecd7d82db5 
 layout: post
 subtitle: Shenzhen Adventure Day 8
 title: Hard Earned Day Off

@@ -1,6 +1,4 @@
-﻿---
-comments: True
-disqusId: 3d15c3e24acd5794eec1f2637d1a842936617b23 
+---
 layout: post
 title: Quantum Proofing Bitcoin with a CAT
 subtitle: no cats harmed in the making of this post

@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId:  0021a82cb71859201ef1f6d450716236063abd69
 layout: post
 subtitle: Shenzhen Adventure Day 4
 title: Toy Prototyping Factory Tour

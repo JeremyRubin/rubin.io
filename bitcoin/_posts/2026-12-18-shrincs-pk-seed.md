@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 76739220bf6262375b717210fb86703cb63af838
 layout: post
 title: "SHRINCS: How to 'Splain your RandGen"
 date: 2026-12-18

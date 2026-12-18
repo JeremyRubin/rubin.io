@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 6d1fd16598f8dea1f7cbe266e8e2de74a8347b74
 layout: post
 title: Bitcoin is DeFi Panel
 subtitle: Bitcoin 21 Miami

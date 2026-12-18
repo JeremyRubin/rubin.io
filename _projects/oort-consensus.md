@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 64d40ffef61ea13044b6fc870db601353ebe6969
 layout: project
 subtitle: Final Project for 6.824 Distributed Systems
 title: Oort&#58; Stellar Consensus Protocol

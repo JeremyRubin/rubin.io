@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: afb241a07d7f7822917a9d80fa861998e3d47fb3
 layout: post
 title: Sapio Studio Tutorial for CTV Meeting #6
 subtitle: "On Your Mark Get Set GOOOOOO"

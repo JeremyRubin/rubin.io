@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 3bb4cb333cf0b271d13928a6803208825818db2a
 layout: project
 title: CuckooCache
 subtitle: Memory Efficient Lock Free Data Structure for Bitcoin

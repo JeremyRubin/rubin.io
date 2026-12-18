@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: c5848eb3fe8becc556c00d9aa842adfa96070243 
 layout: post
 title: BIP-118 What Gets Hashed Chart
 date: 2021-07-09
@@ -24,7 +22,7 @@ refactoring this could be a table in the code replacing the cond logic).
 A few highlighted nuances:
 
 - input index is never signed (i previously thought one mode signed it). Key reuse under `APOAS | Default` and `APOAS | All` is a bit extra unsafe given susceptibility to the "half-spend" problem. This limits usability of APO for covenants a-la CTV because you can't stop someone from adding inputs to your contract nor can you prevent half-spend problems when reusing addresses.
-- APO signs the Amounts, APOAS never does. 
+- APO signs the Amounts, APOAS never does.
 - APO signs both the SPK and the Tapleaf hash, meaning that APO binds itself to the entire script rather than just it's fragment. There's no setting which is "just this fragment"
 - APO's signature binds it to a specific script fragment *within* a taproot key, but not a specific script path
 - the flag "default" is not really a flag at all -- when default is used (as a or'd byte) there are different results than when default is inferred (by absence of a byte) (this is maybe a bitcoin core specific quirk).

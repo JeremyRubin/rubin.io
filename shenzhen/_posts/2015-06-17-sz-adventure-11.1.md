@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 37647a5950fce75e8fa7a57b19cf46305f536bf4 
 layout: post
 subtitle: Shenzhen Adventure Day 11
 title: Printing Press Tour

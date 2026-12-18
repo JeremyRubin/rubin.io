@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 54a58506363c7306ef2c42440154cd0f77d29860
 layout: project
 title: Dance Dance Intoxication (500SW)
 shorttitle: BarBot

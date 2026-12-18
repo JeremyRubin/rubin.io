@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: eaedfc31fde1d12e4a8306ad1b1d7224a095e51d
 layout: project
 title: Fuck Nazis
 subtitle: Virtual Lapel Pin

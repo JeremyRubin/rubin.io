@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 7faf8cb796d23150a51fd53bde5de5b5e7e183a8 
 layout: post
 subtitle: Shenzhen Adventure Day 24
 title: South China Material City Tour

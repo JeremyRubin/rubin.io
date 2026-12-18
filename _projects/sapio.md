@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 026035bfb0fc2536b4da158022e77250b89f3fe6
 layout: project
 title: Sapio
 subtitle: A framework for creating composable multi-transaction Bitcoin Smart Contracts.

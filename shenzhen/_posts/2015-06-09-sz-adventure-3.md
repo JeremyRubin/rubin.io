@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: cde1aa3f723dfb1b0312c82a3d6994013806d45b 
 layout: post
 subtitle: Shenzhen Adventure Day 3
 title: Small Bootcamp Update

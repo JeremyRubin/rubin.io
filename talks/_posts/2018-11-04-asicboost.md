@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 4da36676e47bb72d3dc8a3e2598f083c25a80f26
 layout: post
 title: The Problem with ASICBOOST
 subtitle: BC2 Tokyo

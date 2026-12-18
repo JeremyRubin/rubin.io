@@ -1,10 +1,8 @@
 ---
 title: "Giving Money Away?"
 date: 2018-06-30T12:18:08-07:00
-disqusId: 876aa5904c07b9ffb4e1dfb735157c1191d7e678 
 draft: false
 author: Jeremy Rubin
-comments: True
 tweet: "It's hard to give money -- here's why:"
 layout: post
 ---

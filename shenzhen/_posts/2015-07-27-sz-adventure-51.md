@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 642e74997c6befa6cb2f0ae90768f2b2a16b43d5 
 layout: post
 subtitle: Shenzhen Adventure Day 51
 title: Returning Home

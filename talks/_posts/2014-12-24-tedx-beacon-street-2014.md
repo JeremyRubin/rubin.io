@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 562c4c11123ad6a464e6caa62804147591ec338b
 layout: post
 title: "What the #?!* is Bitcoin?"
 subtitle: TEDxBeaconStreet 2014

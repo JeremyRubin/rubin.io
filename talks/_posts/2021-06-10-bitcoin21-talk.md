@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 9db498ea495c8c2ad495023857efdeceff260568
 layout: post
 title: Designing Bitcoin Contracts with Sapio
 subtitle: Bitcoin 21 Miami

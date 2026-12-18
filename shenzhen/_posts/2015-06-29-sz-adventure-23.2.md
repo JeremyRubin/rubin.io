@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: bed129c20577baa3d76752e087fb86b1caaf73e1
 layout: post
 subtitle: Shenzhen Adventure Evening 23
 title: Chinese Massage Parlor

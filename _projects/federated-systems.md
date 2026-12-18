@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 0dbc2ae7e8385c80cf216e50898b48902d144bf2
 layout: project
 subtitle: Final Project for CMS.S62 The Internet as Social Artifact
 title: Federated Systems

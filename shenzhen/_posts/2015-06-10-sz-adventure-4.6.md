@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 6a650f7d00c371536d0c92d27df6ba6cd2a02104
 layout: post
 subtitle: Shenzhen Adventure Day 4
 title: Assembly Line Factory Tour

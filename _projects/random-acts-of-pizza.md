@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 3172f039e5d30aaacc09904e70c88170209a240d
 layout: project
 title: Machine Learning on Reddit
 shorttitle: ML on Reddit

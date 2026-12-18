@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 76080fcbb190c185d0a43bc032c6b7d14120b91d 
 layout: post
 subtitle: Shenzhen Adventure Day 13
 title: How is Shenzhen so green?

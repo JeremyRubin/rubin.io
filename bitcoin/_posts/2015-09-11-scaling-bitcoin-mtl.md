@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 7f470b01d16ec43ad5c791255cba83cd3b73eef8
 layout: post
 title: Scaling Bitcoin
 subtitle: Part One

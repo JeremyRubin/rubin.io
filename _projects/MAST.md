@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 5f434cb149f34b3c7f56673be55fa8fbfdd5a402
 layout: project
 subtitle: Final Project for 6.858 Computer Systems Security 
 title: Merkelized Abstract Syntax Trees

@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 8e76654ebed5348ff93449fa758bb6d4b3499550
 layout: post
 title: Interview by Shin'ichiro Matsuo on Bitcoin Development
 subtitle: DG BC-2 Tokyo W'17

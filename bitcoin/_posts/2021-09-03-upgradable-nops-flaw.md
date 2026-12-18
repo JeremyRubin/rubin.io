@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 058832a1d583110173ad3c0ada3b09173f57e8ab
 layout: post
 title: "CheckSequenceVerify DISCOURAGE_UPGRADABLE_NOPS Defect"
 date: 2021-09-03

@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 633193df870a9019490721d50fe4c094bbf58d82
 layout: post
 subtitle: Shenzhen Adventure Day 4
 title: Injection Molding Factory Tour

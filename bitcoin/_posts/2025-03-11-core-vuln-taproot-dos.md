@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: aa78185d8bdb0035bb9761f38e6c746d80f0e925 
 layout: post
 title: "Taproot Denial of Service Bug"
 date: 2025-03-11

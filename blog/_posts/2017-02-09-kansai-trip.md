@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 13b706e7ff6df7278b4dad7b565187882981f2ad
 layout: post
 title: Kansai Trip
 date: 2017-02-09

@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 81f57f0876984ed6b2f20b651a47721989aeb873
 layout: project
 title: BIP-119 Advocacy
 subtitle: Informational site for BIP-119

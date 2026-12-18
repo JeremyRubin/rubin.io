@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 1ad96a6f3368db52539e0e1e08096e2193bfbc03
 layout: project
 title: Epoch Mempool
 subtitle: Hansel and Gretel, left bread crumb trails as they went, but birds ate them all.

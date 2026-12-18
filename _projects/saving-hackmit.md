@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: d68a347bb2f3da04cf9222001ad130e26087e333
 layout: project
 title: Saving HackMIT?
 pic: /public/img/hackMIT.png

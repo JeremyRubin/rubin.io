@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 002ffaaf96e53b5a5f5a59debd8aa649acc16171 
 layout: post
 title: Smell Clock
 pic: /public/img/smell-demo3.gif

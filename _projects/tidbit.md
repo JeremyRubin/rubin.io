@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: dc5cfaab957aa76c6d562638dddbec936ef795d9
 layout: project
 title: Tidbit&#58; Monetize Without Ads
 shorttitle: Tidbit

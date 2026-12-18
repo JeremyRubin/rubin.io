@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: f5c49edb4b5e441d34db01eb1ce51ae49f9bb96b
 layout: post
 subtitle: Shenzhen Adventure Day 25
 title: Wirebonding Factory Tour

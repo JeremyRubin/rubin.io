@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 9c41382ef85c16e12211f3d66748f1a17bca92a7
 layout: project
 subtitle: Final Project for 6.175 Constructive Computer Architecture
 title: Dedicated Message Passing Hardware in Multicore

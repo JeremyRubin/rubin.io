@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: e88f2f6779dd2efe744f0e631f384d706c53aff3
 layout: post
 title: "SHRINCS, wallet behavior and block capacity"
 date: 2026-12-18

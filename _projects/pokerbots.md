@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: c712a732d2b57c54497e8406aaeb4a28ddac3231
 layout: project
 title: Pokerbots
 pic: /public/img/poker.png

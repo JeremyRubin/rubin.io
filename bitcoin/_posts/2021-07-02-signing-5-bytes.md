@@ -1,6 +1,4 @@
-﻿---
-comments: True
-disqusId: 4d29ec4a631014c3e615fbbdc0205862836c1536
+---
 layout: post
 title: CheckSigFromStack for 5 Byte Values
 date: 2021-07-02
@@ -19,7 +17,7 @@ archives.
 
 There are two insights in this post:
 
-1. to use a bitwise expansion of the number 
+1. to use a bitwise expansion of the number
 2. to use a lamport signature
 
 Let's look at the code in python and then translate to bitcoin script:
@@ -42,7 +40,7 @@ def get_signed_number(witnesses : List[Hash], keys : List[Tuple[Hash, Hash]]):
 ```
 
 So what's going on here? The signer generates a key which is a list of pairs of
-hash images to create the script. 
+hash images to create the script.
 
 To sign, the signer provides a witness of a list of preimages that match one or the other.
 
@@ -104,7 +102,7 @@ K_0_1
 This technique is kind of bulky! It's around 80x16 = 1280 length for the
 gadget, and 528 bytes for the witnesses. So it is _doable_, if not a bit
 expensive. There might be some more efficient scripts for this -- would a
-trinary representation be more efficient? 
+trinary representation be more efficient?
 
 The values that can be signed can be range limited either post-hoc (using
 OP\_WITHIN) or internally as was done with the 16 bit value circuit where it's

@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: f6bbf00808c926dd264a3e0e89cbcfece2f53976
 layout: post
 title: "7 Theses on a next step for BIP-119"
 subtitle: "Martin Luther had 99, I'm going to give you 7"

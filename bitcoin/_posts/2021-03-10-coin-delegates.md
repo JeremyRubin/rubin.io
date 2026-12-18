@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 3a25fabba41aaf8f963d9c3e3c44c0eb20a5f6b9 
 layout: post
 title: "Delegated signatures in Bitcoin within existing rules, no fork required (Connector Outputs)"
 date: 2021-03-10

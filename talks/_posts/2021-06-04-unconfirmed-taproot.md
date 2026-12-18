@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 5e27f2ed8320faa171554d713a33585e54ae8373
 layout: post
 title: How Taproot Could Improve Bitcoin — If It Gets Adopted
 subtitle: Unconfirmed w/ Laura Shin

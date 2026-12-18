@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 4405ae4d412fc3809419b0610db4da137e14a4f1 
 layout: post
 subtitle: Shenzhen Adventure Day 4
 title: Day 4 Overview

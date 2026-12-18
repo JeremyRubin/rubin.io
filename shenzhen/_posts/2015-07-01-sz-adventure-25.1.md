@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 993eeccb40743a238ec333ee904b4a6ca96a15f9 
 layout: post
 subtitle: Shenzhen Adventure Day 25
 title: Manual Board Population/SMT Factory Tour

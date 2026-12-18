@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 6bc37e943eb5a5f032031422d35b38b310c01517 
 layout: post
 subtitle: Shenzhen Adventure Day 9
 title: Security via Glitter

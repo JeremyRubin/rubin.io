@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: b18821f70b51a90e85f125e2971654a85e94d554
 layout: post
 title: United States Government Censorship of Fuck Nazis Virtual Lapel Pin
 subtitle: My Right to Say "Fuck Nazis"

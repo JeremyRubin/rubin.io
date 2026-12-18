@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 7a69c70845e8ea016d7830326a45394cc29142ab 
 layout: post
 subtitle: Shenzhen Adventure Day 11
 title: Tea Ceremony

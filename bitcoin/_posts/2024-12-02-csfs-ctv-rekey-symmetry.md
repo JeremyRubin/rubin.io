@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: b2e599366ec42732af04508978f7c91203a2308d
 layout: post
 title: "CSFS Re-Keying and Laddering, Deterministic Update Rekeying, & Applications to LN-Symmetry"
 date: 2024-12-02

@@ -1,8 +1,6 @@
-﻿---
-comments: True
-disqusId: 44f7db5bc4b35bf7c51d7d5cb460919dadfd72bb
+---
 layout: post
-title: Templates, Eltoo, and Covenants, Oh My! 
+title: Templates, Eltoo, and Covenants, Oh My!
 date: 2021-07-02
 permalink: /blog/2021/07/02/covenants/
 ---
@@ -55,7 +53,7 @@ recommend reading in any case as there are a few non obvious insights.
 
 
 Currently proposed as
-[BIP-118](https://github.com/bitcoin/bips/blob/d616d5492bc6e6566af1b9f9e43b660bcd48ca29/bip-0118.mediawiki). 
+[BIP-118](https://github.com/bitcoin/bips/blob/d616d5492bc6e6566af1b9f9e43b660bcd48ca29/bip-0118.mediawiki).
 
 
 APO provides two new signature digest algorithms that do not commit to the coin
@@ -68,7 +66,7 @@ in later I’ll trust that one instead.”).
 
 APO’s primary purpose is to enable off chain protocols like
 [Eltoo](https://blockstream.com/2018/04/30/en-eltoo-next-lightning/), an
-improved non-punitive payment channel protocol. 
+improved non-punitive payment channel protocol.
 
 
 APO can also
@@ -202,7 +200,7 @@ might be desirable.
     minor change)
    2. Should CTV include more template types? Possibly, CTV includes an upgrade
       mechanism baked in for new template types, so it is extensible for future
-    purposes. 
+    purposes.
    3. Should CTV commit to the amounts? CTV does not commit to the amount that
       a coin has. Input-inspecting functionality should be handled by separate
     opcodes, as CTV would be overly restrictive otherwise. E.g. dynamic fees
@@ -235,7 +233,7 @@ might be desirable.
       no, because it makes APO not "double opt-in".
    4. Should APO optimize signing with the internal taproot key? Answer:
       default key 0x01 refers to taproot internal key, so it can be made
-    cheaper if you're going to need it without having to repeat the entire key. 
+    cheaper if you're going to need it without having to repeat the entire key.
    5. Should APO commit to the signing script? Answer: let's do two variants.
    6. Should APO instead be a larger refactoring of sighash logic that
       encapsulates APO (e.g. sighash bitmasks)? Current Answer: No, APO is good
@@ -287,7 +285,7 @@ APO. This is the next safest because APO has some questions around key reuse
 safety and statefulness of information. See the above description in CTV for
 why this is tangibly worse for APO than CTV. [See more discussion of APO's
 safety & design trade offs
-here](https://lists.linuxfoundation.org/pipermail/lightning-dev/2019-September/002176.html). 
+here](https://lists.linuxfoundation.org/pipermail/lightning-dev/2019-September/002176.html).
 
 
 CAT is the least 'safe' in terms of extant Bitcoin concepts as it is highly
@@ -345,7 +343,7 @@ following order:
 
 This recommendation comes as a synthesis of the thoughts above on the
 composability, safety, and open design considerations of the various proposals
-currently in flight. 
+currently in flight.
 
 
 With CTV in place, we can begin experimenting with a wide variety of contracts
@@ -366,7 +364,7 @@ signature digests and key reuse safety.  A similar approach was [discussed on
 the mailing
 list](https://lists.linuxfoundation.org/pipermail/bitcoin-dev/2019-May/016996.html),
 but without the insight that CSFS + CTV was sufficient for Eltoo like
-constructions, requiring CAT instead. 
+constructions, requiring CAT instead.
 
 
 Lastly, OP_CAT can be delivered as part of an effort towards generalized

@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 8587a92b81ea6bbbc42c0bf352888a7d2c899308
 layout: post
 title: Structuring Multi Transaction Contracts in Bitcoin
 subtitle: Stanford BPASE 2017

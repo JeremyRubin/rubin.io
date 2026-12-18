@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: f19321219b4ff786b226f90c8b5411fabda65c7e
 layout: project
 title: MeIT & GeoNote
 pic: /public/img/meit.png

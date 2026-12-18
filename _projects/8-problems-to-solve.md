@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 605ba411389200b51e8b845269867a89af7ba08c
 layout: project
 title: 8 Problems for the Bitcoin Community to Solve Before Block Size
 shorttitle: Bitcoin Blocksize

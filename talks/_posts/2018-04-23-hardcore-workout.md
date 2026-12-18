@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: a98bfb51d9eac5997cf392f4ebc234f184d8a400
 layout: post
 subtitle: SF Crypto Devs
 title: A hardCORE workout w/ Bitcoin Core Dev Jeremy Rubin

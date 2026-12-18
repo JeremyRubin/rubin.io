@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: f01b8d23b935b385be593f701c1b38545669ba97 
 layout: post
 subtitle: Shenzhen Adventure Day 12
 title: Engineering Query at King Kredie

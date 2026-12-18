@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 048dba38f633affe45d10228b865a4ed3f9073ba
 layout: post
 title: "Grokking DelBrag: Out-of-Band On-Chain Fraud Proofs through Circuit Garbling @ Bitcoin++ Austin"
 date: 2025-05-04

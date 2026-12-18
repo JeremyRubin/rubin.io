@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: c050624f6929cf3d927fb55734b63cef58d68abd
 layout: post
 subtitle: Shenzhen Adventure Day 4
 title: PCB Factory Tour

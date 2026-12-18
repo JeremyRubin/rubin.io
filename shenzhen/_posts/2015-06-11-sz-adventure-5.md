@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 3219c8721bf439d58d6aecb911ac1a446e25f353 
 layout: post
 subtitle: Shenzhen Adventure Day 5
 title: Learning the Ropes

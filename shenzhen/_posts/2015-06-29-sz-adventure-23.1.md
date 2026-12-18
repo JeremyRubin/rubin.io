@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 62795f99e1a1c4c98b03be2b1295a835c2770e64 
 layout: post
 subtitle: Shenzhen Adventure Day 23
 title: Furniture Factory Tour

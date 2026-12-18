@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: bd22c907a6cd2c9e1098f8a32f7af97ea62bdc64 
 layout: post
 subtitle: Shenzhen Adventure Day 11
 title: Seaside Lunch and Opium War Museum

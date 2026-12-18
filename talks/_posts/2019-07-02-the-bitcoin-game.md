@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 099661289384334dcb4c8266f2b86d4e73f914c1
 layout: post
 title: The Bitcoin Game 66 Jeremy Rubin
 date: 2019-07-02

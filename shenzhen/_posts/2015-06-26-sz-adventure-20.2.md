@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: b4f5cae5abc10e63a6497c959a7a949a91db9a2b
 layout: post
 subtitle: Shenzhen Adventure Day 20
 title: Precision Casting Factory Tour

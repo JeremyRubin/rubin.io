@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: ff96e01edde236ff8eaf14fdcfd29a94153ac551
 layout: project
 title: Digital Currency Initiative
 subtitle: An institute wide research organization.

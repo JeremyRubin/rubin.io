@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 00fd5b5851f78bdb056fb621e17aeb3412c1b77c
 layout: post
 title: Directional Scope for Filtering Visual Data
 date: 2013-08-18

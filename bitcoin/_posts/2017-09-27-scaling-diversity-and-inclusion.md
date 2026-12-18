@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 6afbb190001890cb70fa61f5e5801ced0a88f3c2
 layout: post
 title: Open Letter on Diversity & Inclusion at Scaling Bitcoin
 subtitle: ATTN&#58; Scaling Bitcoin Participants and Sponsors

@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 35778c9628867fd7b7422a69fe6be93f1ecec17d
 layout: post
 title: "Infrastructure Bill: It's Go Time for Radical Self Custody"
 date: 2021-08-02

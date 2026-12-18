@@ -1,8 +1,6 @@
 ---
-comments: True
-disqusId: a47edcaabae72f624490ce7f0fb78bab5c3998b3
 layout: project
-title: TXGL 
+title: TXGL
 subtitle: Transaction Graphical Language
 pic: /public/img/txgl/txgl_logo.png
 date: 2017-01-28
@@ -192,7 +190,7 @@ clearly this sentinel-value output is possible to construct.
 
 An impossible component covenant could also be implemented as an introspective proof on the blockchain, as in:
 
-1. Specify a component $$I$$ desired to be proved impossible 
+1. Specify a component $$I$$ desired to be proved impossible
 1. Provide witness of how to construct $$I$$
 1. Provide witness of another component $$R$$ that already exists which shares
 has an ancestor input $$A$$ that $$I$$ must consume in it's construction.
@@ -247,7 +245,7 @@ This contract allows for $$O(log(n))$$ program compression by hashed branch elim
 
 #### Optical Isolation Contract
 
-Much like sensitive electronics can isolate components using an optical isolator, we 
+Much like sensitive electronics can isolate components using an optical isolator, we
 can build bitcoin contracts which isolate value from control flow. In the
 diagram below, $$M_0$$ provides the fee amount (like Gas in Ethereum) and
 $$M_1$$ provides the value. $$M_1$$ cannot spend to $$G$$ unless it is proven

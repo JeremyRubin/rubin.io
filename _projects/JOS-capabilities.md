@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 8d6f40a790729f0f99d55ca43e8496f0ba5fe1c6
 layout: project
 subtitle: Final Project for 6.828 Operating Systems Engineering
 title: Capabilities in JOS

@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 31e905da6e0519eab509e68d4b26032465e58dcd
 layout: post
 title: Introduction to Bitcoin Development
 subtitle: DG BC-2 Tokyo W'17

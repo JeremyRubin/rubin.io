@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: da0ed6f5a12c4be04123d0af87a90d3653d4425b
 layout: project
 title: Junkyard Jumbotron
 pic: /public/img/junkyard.jpg

@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: a1e5895ab6af420810c557e29601e17cbdb28cfd
 layout: post
 subtitle: Bitcoin Magazine
 title: CTV Interview by Aaron van Wirdum

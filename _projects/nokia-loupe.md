@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 7fda1fb3c3040a0a26efbb83a42507b235729033
 layout: project
 title: Loupe&#58; a handheld near-eye display
 shorttitle: Loupe

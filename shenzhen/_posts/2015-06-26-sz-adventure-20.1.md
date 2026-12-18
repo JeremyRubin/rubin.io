@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: aa3fb96bfe342deb5566fbf804bc2d53cd43d275 
 layout: post
 subtitle: Shenzhen Adventure Day 20
 title: Mannequin Factory Tour

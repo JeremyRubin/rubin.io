@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: afab01eed77b8aa92b818c076193e235e98ac147
 layout: project
 title: Transaction UX
 subtitle: A tool for viewing Bitcoin Smart Contracts

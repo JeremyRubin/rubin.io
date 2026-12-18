@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 204c73991a6f1ea621595dbc80a4c73532deaa50 
 layout: post
 title: Arriving in Shenzhen
 subtitle: Shenzhen Adventure Day 1

@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 3e86229d92665a8850827ec238791223688b16c1 
 layout: post
 subtitle: Shenzhen Adventure Day 6, 7
 title: Intro to Bootcamp Project

@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 67c3d908de053dd5226c655fd98734197da1d843
 layout: project
 title: Judica
 subtitle: A mission to improve Bitcoin

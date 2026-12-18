@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 38c182a1db0d3660c8ac4749c6587b079e0d61f3 
 layout: post
 subtitle: Thailand Adventure Day 38
 title: Jasmine Rice Factory Tour

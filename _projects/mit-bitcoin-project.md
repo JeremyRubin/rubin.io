@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 03644e60b95f20c82894ebb1863a385493a9654b
 layout: project
 title: MIT Bitcoin Project
 pic: /public/img/mitbtcproj.jpg

@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 7652ff852469117cb0f13ee7766d356c565a99d4 
 layout: project
 title: pleb.fi/miami
 subtitle:  never stop improvin bitcoin

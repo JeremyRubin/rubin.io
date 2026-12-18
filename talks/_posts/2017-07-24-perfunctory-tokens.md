@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 00aa4b9eae00ef07b41cb430ce8a25c7161b9b27
 layout: post
 title: Perfunctory Tokens for Public Works 
 subtitle: DG NCC Tokyo '17

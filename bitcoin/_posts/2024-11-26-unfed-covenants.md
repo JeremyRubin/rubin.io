@@ -1,6 +1,4 @@
-﻿---
-comments: True
-disqusId: 881a3856154d7360343c424492dbdc1d88e4b544
+---
 layout: post
 title: Un-FE’d Covenants
 date: 2024-11-26

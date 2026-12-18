@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 85a6ed749db09229c0a730021ed23dc978b63dd9 
 layout: post
 subtitle: Shenzhen Adventure Day 19
 title: Zipper Factory Tour

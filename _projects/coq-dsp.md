@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: b8457ab407369bf3c07622fbb8188e4925e3beee
 layout: project
 title: Verified DSP in Coq
 subtitle: Final Project for 6.888 Certified Systems Software

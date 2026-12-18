@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 0560f3ce3367e439c77cc480bf3483c68c640341 
 layout: post
 subtitle: Shenzhen Adventure Day 2
 title: Shenzhen Electronics Market Tour

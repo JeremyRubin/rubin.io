@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: d8cfd76c0fd5142a1c3dcb5e9f325f147773e922
 layout: project
 title: Grafitti Codes
 pic: /public/img/graffiti.png

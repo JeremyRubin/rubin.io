@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 04783b8858be00000b6c34d6f92bbfd8034aff45
 layout: post
 title: Fireside Chat Jeremy Rubin BTC Core Dev & Judica
 subtitle: Crypto Finally 

@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: ac1ee9fcd5bfbd28fe898a6d0d49d28dd6aba57d
 layout: post
 title: Contributing to Bitcoin
 subtitle: DG NCC SF '16

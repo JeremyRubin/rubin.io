@@ -1,6 +1,4 @@
-﻿---
-comments: True
-disqusId: 0e63bfd940033ea95ab7621035ebb603f3f5b06c 
+---
 layout: post
 title: FE'd Up Covenants
 date: 2024-05-29

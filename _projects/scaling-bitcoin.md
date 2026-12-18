@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 26b3b6d20a35025bc3bfa61f814ffb6f8190d61b 
 layout: project
 title: Scaling Bitcoin Montreal
 shorttitle: Scaling Bitcoin

@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: f1967570da11359537cc6492d4e30a134091f144
 layout: project
 title: Mantis 9 Mill
 pic: /public/img/mantis.png

@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: c69d6f9fe7086f3243df6fdee542928974d58e3d
 layout: project
 title: Tornado Trails
 pic: /public/img/tornado.png

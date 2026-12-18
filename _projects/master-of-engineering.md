@@ -1,6 +1,4 @@
 ---
-comments: True
-disqusId: 7d94f960a0d6ee7c573467d7a0d2942406eb9c09
 layout: project
 subtitle: Master of Engineering Thesis
 title: Decentralized Utilization Incentives in Electronic Cash
