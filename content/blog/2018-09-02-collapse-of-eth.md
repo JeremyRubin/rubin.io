@@ -32,7 +32,7 @@ abstract: "On September 2, 2018, I published an essay in TechCrunch asking how E
 
 In 2018, if you told someone Ethereum could succeed even if ETH went to zero, you might get two very different responses. One was that making ETH an investment would get in the way of what Ethereum was for. The other was that Ethereum had better change.
 
-What I find interesting in [Su Zhu’s account](#as-seen-in) is what convinced some bitcoiners to take ETH seriously as an investment. They saw people in Ethereum rally around making sure the scenario I’d laid out couldn’t happen.
+What I find interesting in [Su Zhu’s account](#discussion) is what convinced some bitcoiners to take ETH seriously as an investment. They saw people in Ethereum rally around making sure the scenario I’d laid out couldn’t happen.
 
 [Vitalik’s reply](https://www.reddit.com/r/ethtrader/comments/9ch5ls/comment/e5av470/) gives a concrete example. You could pay a third party in any token you liked, but somebody would still have to pay the protocol in ETH. He linked to an [August 2018 proposal](https://ethresear.ch/t/draft-position-paper-on-resource-pricing/2838) that predated the essay. [EIP-1559](https://eips.ethereum.org/EIPS/eip-1559) later made that base fee payable in ETH and burned it.
 

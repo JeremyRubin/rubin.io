@@ -15,19 +15,26 @@
   {{ if not $project }}
     {{ if and (not .Params.publication) (or .Params.external_url .Params.pdf_url) }}{{ partial "reference.html" . }}{{ end }}
   {{ end }}
-  {{ with .Params.forward_links }}
-    <section class="forward-links" id="as-seen-in">
-      <h2 class="eyebrow">As seen in</h2>
-      <ul class="simple-list">
-        {{ range . }}
-          <li>
-            <a href="{{ .url }}">{{ .title }}</a>
-            <div class="meta">{{ .source }} · {{ .year }}{{ with .transcript }} · <a href="{{ . }}">Transcript</a>{{ end }}</div>
-            {{ if .quote }}<blockquote cite="{{ .transcript | default .url }}">{{ .quote }}</blockquote>{{ end }}
-          </li>
+  {{ if or .Params.cited_by .Params.forward_links .Params.implementations }}
+    <div id="as-seen-in">
+      {{ range slice (slice "Cited by" .Params.cited_by) (slice "Discussion" .Params.forward_links) (slice "Implementations" .Params.implementations) }}
+        {{ $heading := index . 0 }}
+        {{ with index . 1 }}
+          <section class="forward-links" id="{{ $heading | anchorize }}">
+            <h2 class="eyebrow">{{ $heading }}</h2>
+            <ul class="simple-list">
+              {{ range . }}
+                <li>
+                  <a href="{{ .url }}">{{ .title }}</a>
+                  <div class="meta">{{ .source }} · {{ .year }}{{ with .transcript }} · <a href="{{ . }}">Transcript</a>{{ end }}</div>
+                  {{ if .quote }}<blockquote cite="{{ .transcript | default .url }}">{{ .quote }}</blockquote>{{ end }}
+                </li>
+              {{ end }}
+            </ul>
+          </section>
         {{ end }}
-      </ul>
-    </section>
+      {{ end }}
+    </div>
   {{ end }}
   {{ if not $project }}
     <div class="post-footer">

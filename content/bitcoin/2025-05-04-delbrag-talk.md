@@ -16,4 +16,4 @@ Also introduces new concepts of optimistic circuit consistency checks.
 
 [Get the Slides Here](/public/pdfs/delbrag-talk-btcpp-austin-2025.pdf)
 
-[Original paper](/bitcoin/2025/04/04/delbrag/) · [Citations and discussion](/bitcoin/2025/04/04/delbrag/#as-seen-in)
+[Original paper](/bitcoin/2025/04/04/delbrag/) · [Citations and discussion](/bitcoin/2025/04/04/delbrag/#cited-by)
