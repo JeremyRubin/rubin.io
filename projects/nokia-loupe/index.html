@@ -8,17 +8,31 @@
 
   
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#c08a3a">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#f8f5ed">
+  <meta name="color-scheme" content="light">
 
   
   <link rel="stylesheet" href="/public/css/syntax.css">
-  <link rel="stylesheet" href="/public/font-awesome-4.5.0/css/font-awesome.min.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="/public/css/jr-2026.css">
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  
+  
+  <meta name="citation_title" content="Loupe: a handheld near-eye display">
+  <meta name="citation_author" content="Kent Lyons">
+  <meta name="citation_author" content="Seung Wook Kim">
+  <meta name="citation_author" content="Shigeyuki Seko">
+  <meta name="citation_author" content="David Nguyen">
+  <meta name="citation_author" content="Audrey Desjardins">
+  <meta name="citation_author" content="Mélodie Vidal">
+  <meta name="citation_author" content="David Dobbelstein">
+  <meta name="citation_author" content="Jeremy Rubin">
+  <meta name="citation_publication_date" content="2014/10/05">
+  <meta name="citation_pdf_url" content="https://rubin.io/public/pdfs/loupe.pdf">
+  <meta name="citation_doi" content="10.1145/2642918.2647361">
+  <meta name="citation_conference_title" content="Proceedings of the 27th Annual ACM Symposium on User Interface Software and Technology">
+  
+  
 
   
   <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/public/apple-touch-icon-144-precomposed.png">
@@ -71,30 +85,66 @@
         <a class="skip-link" href="#main">Skip to content</a>
         <header class="site-header">
     <div class="header-inner">
-        <div class="brand">
-            <a class="brand-mark" href="/">JR</a>
-            <div class="brand-text">
-                <a class="brand-name" href="/">Jeremy Rubin</a>
-                <span class="brand-tagline">Bitcoin research, smart contracts, and applied cryptography.</span>
+        <div class="masthead">
+            <span class="imprint">Bitcoin protocol<br> &amp; applied cryptography</span>
+            <a class="brand" href="/">Jeremy Rubin</a>
+            <div class="site-actions">
+                <a href="/public/pdfs/resume.pdf">Résumé ↗</a>
+                <a href="https://twitter.com/JeremyRubin">Twitter ↗</a>
             </div>
         </div>
-        <nav class="site-nav">
-            <a class="nav-link" href="/">Home</a>
-            <a class="nav-link" href="/blog/">Blog</a>
-            <a class="nav-link" href="/talks/">Talks</a>
-            <a class="nav-link" href="/projects/">Projects</a>
-            <a class="nav-link" href="/archive/">Site Index</a>
+        <nav class="site-nav" aria-label="Main">
+            
+            
+            
+                
+                
+                
+                <a class="nav-link" href="/">Home</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/blog/">Blog</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/publications/">Publications</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/talks/">Talks</a>
+            
+                
+                
+                
+                    
+                
+                <a class="nav-link" href="/projects/" aria-current="location">Projects</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/about/">About</a>
+            
+            <button hidden class="search-open" aria-label="Search site" aria-haspopup="dialog">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+                <span>Search</span><kbd>⌘ K</kbd>
+            </button>
         </nav>
-        <div class="site-actions">
-            <a class="icon-button" href="/public/pdfs/resume.pdf" aria-label="Resume">
-                <i class="fa fa-file-text-o" aria-hidden="true"></i>
-            </a>
-            <a class="icon-button" href="https://twitter.com/JeremyRubin" aria-label="Twitter">
-                <i class="fa fa-twitter" aria-hidden="true"></i>
-            </a>
-        </div>
     </div>
 </header>
+<dialog id="search" aria-label="Site search">
+    <div class="search-bar">
+        <input type="search" aria-label="Search the site" placeholder="Search articles, talks, projects…" autofocus>
+        <button type="button" aria-label="Close search">×</button>
+    </div>
+    <p role="status"></p>
+    <div class="search-results"></div>
+</dialog>
+<script defer src="/public/search.js"></script>
 
         <main id="main" class="content container">
             
@@ -103,7 +153,7 @@
   <header class="post-header">
     <h1 class="post-title">Loupe: a handheld near-eye display</h1>
     
-    
+    <p class="post-abstract">A handheld near-eye display that uses position, focal depth and a circular field of view to navigate information feeds.</p>
     <span class="post-date">October 05, 2014</span>
   </header>
   <div class="post-body">
@@ -121,16 +171,57 @@ together in an example application designed to allow quick access to
 information feeds.</p></blockquote>
 <p><a href="/public/pdfs/loupe.pdf">See the full paper here</a></p>
 
+    
   </div>
+  <div class="citation" id="cite">
+  <p class="meta">UIST 2014 · 2014-10-05</p>
+  <p>Kent Lyons, Seung Wook Kim, Shigeyuki Seko, David Nguyen, Audrey Desjardins, Mélodie Vidal, David Dobbelstein and Jeremy Rubin. <cite>Loupe: a handheld near-eye display</cite>. 2014. <a href="https://doi.org/10.1145/2642918.2647361">DOI 10.1145/2642918.2647361</a></p>
+  <a href="/public/pdfs/loupe.pdf">Read PDF ↗</a>
+  <details>
+    <summary>BibTeX</summary>
+    <pre>@inproceedings{rubin-2014-loupe,
+  title = {{Loupe: a handheld near-eye display}},
+  author = {Kent Lyons and Seung Wook Kim and Shigeyuki Seko and David Nguyen and Audrey Desjardins and Mélodie Vidal and David Dobbelstein and Jeremy Rubin},
+  year = {2014},
+  booktitle = {Proceedings of the 27th Annual ACM Symposium on User Interface Software and Technology},
+  pages = {351--354},
+  doi = {10.1145/2642918.2647361},
+  url = {https://rubin.io/projects/nokia-loupe/}
+}</pre>
+  </details>
+</div>
+
+  
+  
   
 </article>
+
+  
+  
+    
+    
+  
+  
+    <aside class="related">
+      <h3>Further reading</h3>
+      <ul class="related-posts">
+        <li><a href="/projects/the-combine/">The Combine</a> <small>2015</small></li>
+      </ul>
+    </aside>
+  
+
 
 
         </main>
         <footer class="site-footer">
             <div class="footer-inner">
                 <p>&copy; 2011-2026 Jeremy Rubin. All rights reserved.</p>
-                <a href="/atom.xml">RSS</a>
+                <nav class="topics" aria-label="More links">
+                    <a href="/archive/">Site Index</a>
+                    <a href="/collections/">Collections</a>
+                    <a href="https://github.com/JeremyRubin">GitHub</a>
+                    <a href="/atom.xml">RSS</a>
+                </nav>
             </div>
         </footer>
     </body>

@@ -8,17 +8,15 @@
 
   
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#c08a3a">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#f8f5ed">
+  <meta name="color-scheme" content="light">
 
   
   <link rel="stylesheet" href="/public/css/syntax.css">
-  <link rel="stylesheet" href="/public/font-awesome-4.5.0/css/font-awesome.min.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="/public/css/jr-2026.css">
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  
 
   
   <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/public/apple-touch-icon-144-precomposed.png">
@@ -69,140 +67,99 @@
 
     <body>
         <a class="skip-link" href="#main">Skip to content</a>
-        <header class="site-header">
+        <header class="site-header cover">
     <div class="header-inner">
-        <div class="brand">
-            <a class="brand-mark" href="/">JR</a>
-            <div class="brand-text">
-                <a class="brand-name" href="/">Jeremy Rubin</a>
-                <span class="brand-tagline">Bitcoin research, smart contracts, and applied cryptography.</span>
+        <div class="masthead">
+            <span class="imprint">Bitcoin protocol<br> &amp; applied cryptography</span>
+            <a class="brand" href="/">Jeremy Rubin</a>
+            <div class="site-actions">
+                <a href="/public/pdfs/resume.pdf">Résumé ↗</a>
+                <a href="https://twitter.com/JeremyRubin">Twitter ↗</a>
             </div>
         </div>
-        <nav class="site-nav">
-            <a class="nav-link" href="/">Home</a>
-            <a class="nav-link" href="/blog/">Blog</a>
-            <a class="nav-link" href="/talks/">Talks</a>
-            <a class="nav-link" href="/projects/">Projects</a>
-            <a class="nav-link" href="/archive/">Site Index</a>
+        <nav class="site-nav" aria-label="Main">
+            
+            
+            
+                
+                
+                
+                    
+                
+                <a class="nav-link" href="/" aria-current="page">Home</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/blog/">Blog</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/publications/">Publications</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/talks/">Talks</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/projects/">Projects</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/about/">About</a>
+            
+            <button hidden class="search-open" aria-label="Search site" aria-haspopup="dialog">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+                <span>Search</span><kbd>⌘ K</kbd>
+            </button>
         </nav>
-        <div class="site-actions">
-            <a class="icon-button" href="/public/pdfs/resume.pdf" aria-label="Resume">
-                <i class="fa fa-file-text-o" aria-hidden="true"></i>
-            </a>
-            <a class="icon-button" href="https://twitter.com/JeremyRubin" aria-label="Twitter">
-                <i class="fa fa-twitter" aria-hidden="true"></i>
-            </a>
-        </div>
     </div>
 </header>
+<dialog id="search" aria-label="Site search">
+    <div class="search-bar">
+        <input type="search" aria-label="Search the site" placeholder="Search articles, talks, projects…" autofocus>
+        <button type="button" aria-label="Close search">×</button>
+    </div>
+    <p role="status"></p>
+    <div class="search-results"></div>
+</dialog>
+<script defer src="/public/search.js"></script>
 
         <main id="main" class="content container">
             
 <div class="page page-full">
   <div class="page-body">
     <section class="hero">
-        <div class="hero-text">
-            <p class="hero-eyebrow">Bitcoin Protocol / Smart Contracts / Applied Cryptography</p>
-            <h1>Jeremy Rubin</h1>
-            <p class="lead">
-                Building Char Network, a decentralized shared sequencer for Bitcoin Layer 2s.
-            </p>
-            <p>
-                Available for talks, workshops, special projects, and strategic advisory.
-                I also angel invest in startups (crypto and non-crypto).
-                To get in touch, <a href="mailto:jr@mit.edu">email me</a>.
-            </p>
-            <div class="hero-actions">
-                <a class="button primary" href="mailto:jr@mit.edu">Email me</a>
-                <a class="button secondary" href="/projects/">View projects</a>
-            </div>
-        </div>
         <div class="hero-media">
             <img src="/public/img/jeremy.jpg" alt="Jeremy Rubin">
         </div>
-    </section>
-
-    <section class="section">
-        <div class="section-head">
-            <h2 class="section-title">Highlights</h2>
+        <div class="hero-text">
+            <p class="eyebrow">From the desk of Jeremy Rubin</p>
+            <h1>Building <em><a href="/projects/char-network/">Char Network</a></em></h1>
+            <p class="lead">A decentralized shared sequencer for Bitcoin Layer 2s.</p>
+            <p>Available for talks, workshops, special projects, and strategic advisory.
+               I also angel invest in startups (crypto and non-crypto).</p>
+            <div class="hero-actions">
+                <a href="mailto:jr@mit.edu">Email me ↗</a>
+                <a href="/about/">About me →</a>
+            </div>
         </div>
-        <ul class="highlight-list">
-            <li>
-                <a href="/projects/tidbit">Tidbit:</a>
-                NJ's AG tried to jail me for saving the free web.
-            </li>
-            <li>
-                <a href="/projects/mit-bitcoin-project">MIT Bitcoin Project:</a>
-                Gave every MIT undergrad $100 of bitcoin.
-            </li>
-            <li>
-                Co-Founded the <a href="https://github.com/mit-dci">MIT Digital Currency Initiative</a>.
-            </li>
-            <li>
-                Co-Founded <a href="https://scalingbitcoin.org">Scaling Bitcoin</a>.
-            </li>
-            <li>
-                MIT '16 MEng EECS + SB CSE.
-            </li>
-            <li>
-                Thesis supervised by <a href="http://people.csail.mit.edu/rivest/">Professor Ronald L. Rivest</a>.
-            </li>
-            <li>
-                Censored by the US Government for saying <a href="https://fucknazis.us">Fuck Nazis</a>.
-            </li>
-        </ul>
-    </section>
-
-    <section class="section">
-        <div class="section-head">
-            <h2 class="section-title">Recent Projects</h2>
-            <a class="section-link" href="/projects/">See more projects</a>
-        </div>
-        <div class="card-grid">
-  
-    <a class="card" href="/projects/plebfimiami/">
-      <div class="card-media">
-        
-          <img src="/public/img/pleb.jpg" alt="pleb.fi/miami">
-        
-      </div>
-      <div class="card-title">pleb.fi/miami</div>
-    </a>
-  
-    <a class="card" href="/projects/sapio/">
-      <div class="card-media">
-        
-          <img src="/public/img/sapio.png" alt="Sapio">
-        
-      </div>
-      <div class="card-title">Sapio</div>
-    </a>
-  
-    <a class="card" href="/projects/judica/">
-      <div class="card-media">
-        
-          <img src="/public/img/wizard.gif" alt="Judica">
-        
-      </div>
-      <div class="card-title">Judica</div>
-    </a>
-  
-</div>
-
     </section>
 
     
+    
+    
     <section class="section">
         <div class="section-head">
-            <h2 class="section-title">Recent Posts</h2>
+            <h2 class="section-title">Latest writing</h2>
             <a class="section-link" href="/blog/">See all posts</a>
         </div>
-        <ul class="simple-list">
-            
-            <li>
-                <div class="meta">December 18, 2026</div>
-                <strong><a href="/talks/2026/12/18/2020-01-30-chaincode-3/"></a></strong>
-            </li>
+        <ul class="dispatches">
             
             <li>
                 <div class="meta">December 18, 2026</div>
@@ -214,7 +171,77 @@
                 <strong><a href="/bitcoin/2026/12/18/shrincs-pk-seed/">SHRINCS: How to &#39;Splain your RandGen</a></strong>
             </li>
             
+            <li>
+                <div class="meta">April 04, 2025</div>
+                <strong><a href="/bitcoin/2025/04/04/delbrag/">Delbrag</a></strong>
+            </li>
+            
         </ul>
+    </section>
+
+    <section class="section">
+        <div class="section-head">
+            <h2 class="section-title">Selected work</h2>
+            <a class="section-link" href="/publications/">Publications</a>
+        </div>
+        <ul class="dispatches">
+            <li><div class="meta">2014 · Campus experiment</div><a href="/projects/mit-bitcoin-project/">Giving MIT undergraduates $100 in bitcoin</a></li>
+            <li><div class="meta">Bitcoin contracts</div><a href="/projects/bip-119/">BIP 119 and CheckTemplateVerify</a></li>
+            <li><div class="meta">2025 · Research</div><a href="/bitcoin/2025/04/04/delbrag/">Delbrag and the cost of fraud proofs</a></li>
+        </ul>
+    </section>
+    <section class="section">
+        <div class="section-head">
+            <h2 class="section-title">From the archives</h2>
+            <a class="section-link" href="/collections/">All collections</a>
+        </div>
+        <div class="archive-feature">
+            <img loading="lazy" src="/public/img/shenzhen/img_0015.jpg" alt="">
+            <div>
+                <p class="eyebrow">Shenzhen · June 2015</p>
+                <h3><a href="/shenzhen/2015/06/10/sz-adventure-4.2/">Inside an injection molding factory</a></h3>
+                <p>On my fourth day in Shenzhen I visited the shops where toys go from a prototype to a production line.</p>
+                <a href="/shenzhen/">See the photo journal →</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-head">
+            <h2 class="section-title">Recent Projects</h2>
+            <a class="section-link" href="/projects/">See more projects</a>
+        </div>
+        <div class="card-grid">
+  
+    <a class="card" href="/projects/regscript/">
+      <div class="card-media">
+        
+          <img src="/public/img/regscript.svg" alt="Register Script">
+        
+      </div>
+      <div class="card-title">Register Script</div>
+    </a>
+  
+    <a class="card" href="/projects/unfold/">
+      <div class="card-media">
+        
+          <img src="/public/img/unfold.svg" alt="Unfold">
+        
+      </div>
+      <div class="card-title">Unfold</div>
+    </a>
+  
+    <a class="card" href="/projects/char-network/">
+      <div class="card-media">
+        
+          <img src="/public/img/char-network.svg" alt="Char Network">
+        
+      </div>
+      <div class="card-title">Char Network</div>
+    </a>
+  
+</div>
+
     </section>
 
     <section class="section">
@@ -225,18 +252,18 @@
         <ul class="simple-list">
             
             <li>
-                <strong><a href="/talks/2026/12/18/2020-01-30-chaincode-3/"></a></strong>
-                
+                <strong><a href="/talks/2026/07/07/optech-412/">Post-Quantum Signatures for Bitcoin</a></strong>
+                <div class="meta">@ Bitcoin Optech · 412</div>
             </li>
             
             <li>
-                <strong><a href="/talks/2021/06/10/bitcoin21-talk/">Designing Bitcoin Contracts with Sapio</a></strong>
-                <div class="meta">@ Bitcoin 21 Miami</div>
+                <strong><a href="/talks/2026/06/01/char-infrastructure/">Char: The Infrastructure Bet Underneath Every Bitcoin L2</a></strong>
+                <div class="meta">@ Bitcoin Magazine Podcast · MIT Bitcoin Expo 2026</div>
             </li>
             
             <li>
-                <strong><a href="/talks/2021/06/09/bitcoin21-panel/">Bitcoin is DeFi Panel</a></strong>
-                <div class="meta">@ Bitcoin 21 Miami</div>
+                <strong><a href="/talks/2026/05/19/wtf-is-char/">WTF Is Char?</a></strong>
+                <div class="meta">@ Bitcoin 2026</div>
             </li>
             
         </ul>
@@ -248,7 +275,12 @@
         <footer class="site-footer">
             <div class="footer-inner">
                 <p>&copy; 2011-2026 Jeremy Rubin. All rights reserved.</p>
-                <a href="/atom.xml">RSS</a>
+                <nav class="topics" aria-label="More links">
+                    <a href="/archive/">Site Index</a>
+                    <a href="/collections/">Collections</a>
+                    <a href="https://github.com/JeremyRubin">GitHub</a>
+                    <a href="/atom.xml">RSS</a>
+                </nav>
             </div>
         </footer>
     </body>

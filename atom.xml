@@ -8,15 +8,6 @@
   <author><name>Jeremy Rubin</name><email></email></author>
   
   <entry>
-    <title></title>
-    <link href="/talks/2026/12/18/2020-01-30-chaincode-3/"/>
-    <updated>2026-12-18T20:38:06&#43;00:00</updated>
-    <id>/talks/2026/12/18/2020-01-30-chaincode-3</id>
-    <content type="html">&lt;iframe src=&#34;https://anchor.fm/chaincode/embed/episodes/Jeremy-Rubin-and-CHECKTEMPLATEVERIFY---Episode-3-eahnt3/a-a1cotkp&#34; height=&#34;102px&#34; width=&#34;400px&#34; frameborder=&#34;0&#34; scrolling=&#34;no&#34;&gt;&lt;/iframe&gt;
-</content>
-  </entry>
-  
-  <entry>
     <title>SHRINCS, wallet behavior and block capacity</title>
     <link href="/bitcoin/2026/12/18/shrincs-wallet-behavior/"/>
     <updated>2026-12-18T00:00:00&#43;00:00</updated>
@@ -794,6 +785,66 @@
   </entry>
   
   <entry>
+    <title>Post-Quantum Signatures for Bitcoin</title>
+    <link href="/talks/2026/07/07/optech-412/"/>
+    <updated>2026-07-07T00:00:00&#43;00:00</updated>
+    <id>/talks/2026/07/07/optech-412</id>
+    <content type="html"></content>
+  </entry>
+  
+  <entry>
+    <title>Char: The Infrastructure Bet Underneath Every Bitcoin L2</title>
+    <link href="/talks/2026/06/01/char-infrastructure/"/>
+    <updated>2026-06-01T00:00:00&#43;00:00</updated>
+    <id>/talks/2026/06/01/char-infrastructure</id>
+    <content type="html">&lt;iframe style=&#34;width:100%;aspect-ratio:16/9;border:0&#34; src=&#34;https://www.youtube-nocookie.com/embed/OygF8WKnMg8&#34; title=&#34;Char: The Infrastructure Bet Underneath Every Bitcoin L2&#34; loading=&#34;lazy&#34; allowfullscreen&gt;&lt;/iframe&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>WTF Is Char?</title>
+    <link href="/talks/2026/05/19/wtf-is-char/"/>
+    <updated>2026-05-19T00:00:00&#43;00:00</updated>
+    <id>/talks/2026/05/19/wtf-is-char</id>
+    <content type="html">&lt;iframe style=&#34;width:100%;aspect-ratio:16/9;border:0&#34; src=&#34;https://www.youtube-nocookie.com/embed/LMPRkPA-Cw0&#34; title=&#34;WTF Is Char?&#34; loading=&#34;lazy&#34; allowfullscreen&gt;&lt;/iframe&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>CTV, Char &amp; Building on Bitcoin</title>
+    <link href="/talks/2026/05/06/bitcoin-takeover/"/>
+    <updated>2026-05-06T00:00:00&#43;00:00</updated>
+    <id>/talks/2026/05/06/bitcoin-takeover</id>
+    <content type="html">&lt;iframe style=&#34;width:100%;aspect-ratio:16/9;border:0&#34; src=&#34;https://www.youtube-nocookie.com/embed/6iAEk34ojKg&#34; title=&#34;CTV, Char &amp;amp; Building on Bitcoin&#34; loading=&#34;lazy&#34; allowfullscreen&gt;&lt;/iframe&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>The Rubin Review: What Bitcoin Must Fix in 2026</title>
+    <link href="/talks/2026/01/07/rubin-review/"/>
+    <updated>2026-01-07T00:00:00&#43;00:00</updated>
+    <id>/talks/2026/01/07/rubin-review</id>
+    <content type="html">&lt;iframe style=&#34;width:100%;aspect-ratio:16/9;border:0&#34; src=&#34;https://www.youtube-nocookie.com/embed/IOAummgnSUE&#34; title=&#34;The Rubin Review: What Bitcoin Must Fix in 2026&#34; loading=&#34;lazy&#34; allowfullscreen&gt;&lt;/iframe&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>Tapscript, OP_TWEAKADD and Simplicity</title>
+    <link href="/talks/2025/09/09/optech-370/"/>
+    <updated>2025-09-09T00:00:00&#43;00:00</updated>
+    <id>/talks/2025/09/09/optech-370</id>
+    <content type="html"></content>
+  </entry>
+  
+  <entry>
+    <title>Bitcoin Has Stockholm Syndrome</title>
+    <link href="/talks/2025/06/18/stockholm-syndrome/"/>
+    <updated>2025-06-18T00:00:00&#43;00:00</updated>
+    <id>/talks/2025/06/18/stockholm-syndrome</id>
+    <content type="html"></content>
+  </entry>
+  
+  <entry>
     <title>Grokking DelBrag: Out-of-Band On-Chain Fraud Proofs through Circuit Garbling @ Bitcoin&#43;&#43; Austin</title>
     <link href="/bitcoin/2025/05/04/delbrag-talk/"/>
     <updated>2025-05-04T00:00:00&#43;00:00</updated>
@@ -805,6 +856,24 @@
   </entry>
   
   <entry>
+    <title>CTV, CSFS and Bitcoin Opcodes</title>
+    <link href="/talks/2025/04/21/opnext-opcodes/"/>
+    <updated>2025-04-21T00:00:00&#43;00:00</updated>
+    <id>/talks/2025/04/21/opnext-opcodes</id>
+    <content type="html">&lt;iframe style=&#34;width:100%;aspect-ratio:16/9;border:0&#34; src=&#34;https://www.youtube-nocookie.com/embed/OaSQ6JEiUSg&#34; title=&#34;CTV, CSFS and Bitcoin Opcodes&#34; loading=&#34;lazy&#34; allowfullscreen&gt;&lt;/iframe&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>Building Char Network</title>
+    <link href="/talks/2025/04/09/building-char/"/>
+    <updated>2025-04-09T00:00:00&#43;00:00</updated>
+    <id>/talks/2025/04/09/building-char</id>
+    <content type="html">&lt;iframe style=&#34;width:100%;aspect-ratio:16/9;border:0&#34; src=&#34;https://www.youtube-nocookie.com/embed/eEtxKbERWyA&#34; title=&#34;Building Char Network&#34; loading=&#34;lazy&#34; allowfullscreen&gt;&lt;/iframe&gt;
+</content>
+  </entry>
+  
+  <entry>
     <title>Delbrag</title>
     <link href="/bitcoin/2025/04/04/delbrag/"/>
     <updated>2025-04-04T00:00:00&#43;00:00</updated>
@@ -812,6 +881,15 @@
     <content type="html">&lt;p&gt;Delbrag is a paper explaining how garbled circuits can be applied to make BitVM style constructs fraud proofs substantially more efficient, at the cost of increased out-of-band information exchange.&lt;/p&gt;
 &lt;p&gt;Delbrag was originally authored in November, 2024, but wasn&amp;rsquo;t published sooner as the author procrastinated.&lt;/p&gt;
 &lt;p&gt;&lt;a href=&#34;/public/pdfs/delbrag.pdf&#34;&gt;Read the full paper.&lt;/a&gt;&lt;/p&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>CTV/CSFS: Is This Bitcoin’s Next Upgrade?</title>
+    <link href="/talks/2025/03/18/ctv-csfs/"/>
+    <updated>2025-03-18T00:00:00&#43;00:00</updated>
+    <id>/talks/2025/03/18/ctv-csfs</id>
+    <content type="html">&lt;iframe style=&#34;width:100%;aspect-ratio:16/9;border:0&#34; src=&#34;https://www.youtube-nocookie.com/embed/GdgQ3IflBJ0&#34; title=&#34;CTV/CSFS: Is This Bitcoin’s Next Upgrade?&#34; loading=&#34;lazy&#34; allowfullscreen&gt;&lt;/iframe&gt;
 </content>
   </entry>
   
@@ -960,6 +1038,23 @@ is_anyonecanpay=1, is_none=1, has_annex=0, size=93+65&lt;/p&gt;
 is_anyonecanpay=1, is_none=0, has_annex=1, size=157+65&lt;/p&gt;
 &lt;p&gt;note: the other flags can still be set given these ones!&lt;/p&gt;
 </content>
+  </entry>
+  
+  <entry>
+    <title>Bitcoin Soft Fork in 2025?</title>
+    <link href="/talks/2025/01/08/hell-money/"/>
+    <updated>2025-01-08T00:00:00&#43;00:00</updated>
+    <id>/talks/2025/01/08/hell-money</id>
+    <content type="html">&lt;iframe style=&#34;width:100%;aspect-ratio:16/9;border:0&#34; src=&#34;https://www.youtube-nocookie.com/embed/svh3X9X9K8o&#34; title=&#34;Bitcoin Soft Fork in 2025?&#34; loading=&#34;lazy&#34; allowfullscreen&gt;&lt;/iframe&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>CTV Enhancement Opcodes</title>
+    <link href="/talks/2025/01/07/optech-335/"/>
+    <updated>2025-01-07T00:00:00&#43;00:00</updated>
+    <id>/talks/2025/01/07/optech-335</id>
+    <content type="html"></content>
   </entry>
   
   <entry>
@@ -1272,6 +1367,32 @@ to enforce covenants without requiring a Bitcoin soft fork.&lt;/p&gt;
   </entry>
   
   <entry>
+    <title>OP_CTV Revisited</title>
+    <link href="/talks/2024/11/11/opnext-ctv/"/>
+    <updated>2024-11-11T00:00:00&#43;00:00</updated>
+    <id>/talks/2024/11/11/opnext-ctv</id>
+    <content type="html"></content>
+  </entry>
+  
+  <entry>
+    <title>Jeremy Season</title>
+    <link href="/talks/2024/08/28/jeremy-season/"/>
+    <updated>2024-08-28T00:00:00&#43;00:00</updated>
+    <id>/talks/2024/08/28/jeremy-season</id>
+    <content type="html">&lt;iframe style=&#34;width:100%;aspect-ratio:16/9;border:0&#34; src=&#34;https://www.youtube-nocookie.com/embed/Z3UTr7tUhps&#34; title=&#34;Jeremy Season&#34; loading=&#34;lazy&#34; allowfullscreen&gt;&lt;/iframe&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>BitVM: Innovation Without a Soft Fork</title>
+    <link href="/talks/2024/08/28/bitvm-panel/"/>
+    <updated>2024-08-28T00:00:00&#43;00:00</updated>
+    <id>/talks/2024/08/28/bitvm-panel</id>
+    <content type="html">&lt;iframe style=&#34;width:100%;aspect-ratio:16/9;border:0&#34; src=&#34;https://www.youtube-nocookie.com/embed/c1CW1v4u99g&#34; title=&#34;BitVM: Innovation Without a Soft Fork&#34; loading=&#34;lazy&#34; allowfullscreen&gt;&lt;/iframe&gt;
+</content>
+  </entry>
+  
+  <entry>
     <title>FE&#39;d Up Covenants</title>
     <link href="/bitcoin/2024/05/29/fed-up-covenants/"/>
     <updated>2024-05-29T00:00:00&#43;00:00</updated>
@@ -1284,6 +1405,22 @@ covenants could be introduced to Bitcoin without a soft fork using Functional
 Encryption and Zero Knowledge Proofs.
 &lt;a href=&#34;/public/pdfs/fedcov.pdf&#34;&gt;Read the full paper.&lt;/a&gt;&lt;/p&gt;
 </content>
+  </entry>
+  
+  <entry>
+    <title>Evolving Bitcoin’s Code</title>
+    <link href="/talks/2023/05/20/evolving-bitcoin/"/>
+    <updated>2023-05-20T00:00:00&#43;00:00</updated>
+    <id>/talks/2023/05/20/evolving-bitcoin</id>
+    <content type="html"></content>
+  </entry>
+  
+  <entry>
+    <title>Drivechains with ANYPREVOUT and a Trusted Setup</title>
+    <link href="/talks/2022/09/22/optech-218/"/>
+    <updated>2022-09-22T00:00:00&#43;00:00</updated>
+    <id>/talks/2022/09/22/optech-218</id>
+    <content type="html"></content>
   </entry>
   
   <entry>
@@ -1547,6 +1684,15 @@ security.&lt;/p&gt;
 &lt;p&gt;6) Composability:&lt;/p&gt;
 &lt;p&gt;The Terminal State can pay out into a pre-specified covenant if
 desired from any other family of covenants.&lt;/p&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>Why</title>
+    <link href="/talks/2022/07/06/why/"/>
+    <updated>2022-07-06T00:00:00&#43;00:00</updated>
+    <id>/talks/2022/07/06/why</id>
+    <content type="html">&lt;iframe style=&#34;width:100%;aspect-ratio:16/9;border:0&#34; src=&#34;https://www.youtube-nocookie.com/embed/NB0O6RYjDhY&#34; title=&#34;Why&#34; loading=&#34;lazy&#34; allowfullscreen&gt;&lt;/iframe&gt;
 </content>
   </entry>
   
@@ -2106,15 +2252,14 @@ your bitcoin.conf too:&lt;/p&gt;
 &lt;li&gt;
 &lt;p&gt;Get coins to your address https://faucet.ctvsignet.com/ / DM me for more&lt;/p&gt;
 &lt;/li&gt;
-&lt;li&gt;Follow the install instructions on
-https://learn.sapio-lang.org/ch01-01-installation.html You can skip the the
+&lt;li&gt;Follow the &lt;a href=&#34;https://github.com/sapio-lang/sapio/blob/master/docs/learn-sapio/src/ch01-01-installation.md&#34;&gt;Sapio install instructions&lt;/a&gt;. You can skip the
 sapio-studio part / pod part and just do the Local Quickstart up until
 &amp;ldquo;Instantiate a contract from the plugin&amp;rdquo;.&lt;/li&gt;
 &lt;li&gt;run cargo build &amp;ndash;release from the root directory to build the sapio-cli.&lt;/li&gt;
 &lt;/ol&gt;
 &lt;h2 id=&#34;start-up-sapio-studio&#34;&gt;Start Up Sapio Studio&lt;/h2&gt;
 &lt;ol&gt;
-&lt;li&gt;Get &lt;a href=&#34;https://yarnpkg.com/getting-started/install&#34;&gt;Yarn&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Get &lt;a href=&#34;https://classic.yarnpkg.com/en/docs/install/&#34;&gt;Yarn&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;Install Sapio Studio
 &lt;div class=&#34;language-bash&#34;&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre class=&#34;highlight&#34; tabindex=&#34;0&#34;&gt;&lt;code&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;git clone --depth &lt;span class=&#34;m&#34;&gt;1&lt;/span&gt; git@github.com:sapio-lang/sapio-studio.git &lt;span class=&#34;o&#34;&gt;&amp;amp;&amp;amp;&lt;/span&gt; &lt;span class=&#34;nb&#34;&gt;cd&lt;/span&gt; sapio-studio
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;yarn install&lt;/span&gt;&lt;/span&gt;
@@ -2228,8 +2373,7 @@ your bitcoin.conf too:&lt;/p&gt;
 &lt;p&gt;Get coins https://faucet.ctvsignet.com/ / DM me&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;
-&lt;p&gt;Follow the install instructions on
-https://learn.sapio-lang.org/ch01-01-installation.html You can skip the the
+&lt;p&gt;Follow the &lt;a href=&#34;https://github.com/sapio-lang/sapio/blob/master/docs/learn-sapio/src/ch01-01-installation.md&#34;&gt;Sapio install instructions&lt;/a&gt;. You can skip the
 sapio-studio part / pod part and just do the Local Quickstart up until
 “Instantiate a contract from the plugin”. You’ll also want to run cargo
 build –release from the root directory to build the sapio-cli.&lt;/p&gt;
@@ -2332,6 +2476,22 @@ fe2bb9c4dc48b31a7e3d1a66d9104bbb5936698f8ef8a92ac27a650663500000000
 &lt;li&gt;Try out other contracts?&lt;/li&gt;
 &lt;/ul&gt;
 </content>
+  </entry>
+  
+  <entry>
+    <title>What Is Check Template Verify?</title>
+    <link href="/talks/2022/01/17/ctv-livera/"/>
+    <updated>2022-01-17T00:00:00&#43;00:00</updated>
+    <id>/talks/2022/01/17/ctv-livera</id>
+    <content type="html"></content>
+  </entry>
+  
+  <entry>
+    <title>Smart Contracts for Bitcoin?</title>
+    <link href="/talks/2022/01/07/compass/"/>
+    <updated>2022-01-07T00:00:00&#43;00:00</updated>
+    <id>/talks/2022/01/07/compass</id>
+    <content type="html"></content>
   </entry>
   
   <entry>
@@ -4637,7 +4797,7 @@ I&amp;rsquo;ve been focusing on the end of the series too :)&lt;/p&gt;
 the posts &lt;a href=&#34;/advent21&#34;&gt;here&lt;/a&gt; or subscribe at
 &lt;a href=&#34;https://judica.org/join&#34;&gt;judica.org/join&lt;/a&gt; to get new posts in your inbox&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;Today&amp;rsquo;s a bit of a cheat day for me &amp;ndash; not really &amp;ldquo;new&amp;rdquo; content, but mostly
-stuff re-packaged&lt;sup id=&#34;fnref:pun&#34; role=&#34;doc-noteref&#34;&gt;&lt;a href=&#34;#fn:pun&#34;&gt;1&lt;/a&gt;&lt;/sup&gt; from &lt;a href=&#34;https://learn.sapio-lang.org&#34;&gt;learn.sapio-lang.org&lt;/a&gt;.&lt;/p&gt;
+stuff re-packaged&lt;sup id=&#34;fnref:pun&#34; role=&#34;doc-noteref&#34;&gt;&lt;a href=&#34;#fn:pun&#34;&gt;1&lt;/a&gt;&lt;/sup&gt; from &lt;a href=&#34;https://github.com/sapio-lang/sapio/blob/master/docs/learn-sapio/src/SUMMARY.md&#34;&gt;the Sapio book&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;But it belongs in the series, and is it really plagarism if I wrote it myself?&lt;/p&gt;
 &lt;hr&gt;
 &lt;p&gt;So you&amp;rsquo;ve written a Sapio contract and you&amp;rsquo;re ready to get it out into the
@@ -4944,7 +5104,7 @@ more secure since it creates an incentive to continue to build the chain.&lt;/p&
 &lt;p&gt;To begin, we&amp;rsquo;ll define some ‘type tags’. This is a technique in rust where we
 define empty structs that let us build a little state machine in the type
 system. You can read more on the technique
-&lt;a href=&#34;https://learn.sapio-lang.org/ch08-01-state-machines.html&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;a href=&#34;https://github.com/sapio-lang/sapio/blob/master/docs/learn-sapio/src/ch08-01-state-machines.md&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
 &lt;div class=&#34;language-rust&#34;&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre class=&#34;highlight&#34; tabindex=&#34;0&#34;&gt;&lt;code&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;sd&#34;&gt;/// # Operational State
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;sd&#34;&gt;/// State where stakes should be recognized for voting
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;sd&#34;&gt;&lt;/span&gt;&lt;span class=&#34;cp&#34;&gt;#[derive(JsonSchema, Deserialize)]&lt;/span&gt;&lt;span class=&#34;w&#34;&gt;
@@ -5710,7 +5870,7 @@ Pretty cool!
 &lt;p&gt;There are also some settings you can configure for display settings, the node,
 and for sapio-cli. The first time you run Sapio, you&amp;rsquo;ll need to get some of
 these things configured correctly or else it will be broken. Currently, if you
-look  &lt;a href=&#34;https://github.com/JeremyRubin/sapio-pod/blob/master/runner.sh&#34;&gt;here&lt;/a&gt; you
+look  &lt;a href=&#34;https://github.com/JeremyRubin/sapio-pod/blob/7115632b1d1d739c48521375195afed8e483ee4d/runner.sh&#34;&gt;here&lt;/a&gt; you
 can find a template for a script to get everything up and running for a first
 shot at it, otherwise you&amp;rsquo;ll have to do it by hand, or just change your
 &lt;code&gt;preferences.json&lt;/code&gt; to be similar to mine in the note&lt;sup id=&#34;fnref:config&#34; role=&#34;doc-noteref&#34;&gt;&lt;a href=&#34;#fn:config&#34;&gt;3&lt;/a&gt;&lt;/sup&gt;.&lt;/p&gt;
@@ -7946,8 +8106,7 @@ through a cold-storage smart contract. While there is not formal definition of
 what is and is not a Vault, generally a Vault has more structure around a
 withdrawal than just a multisig.&lt;/p&gt;
 &lt;p&gt;One of the earlier
-&lt;a href=&#34;https://hackingdistributed.com/2016/02/26/how-to-implement-secure-bitcoin-vaults/&#34;&gt;references&lt;/a&gt;
-for Vaults was a design whereby every time you request to withdraw from it you
+designs for &lt;a href=&#34;https://bitcoinops.org/en/topics/vaults/&#34;&gt;vaults&lt;/a&gt; worked like this. Each time you request to withdraw from it you
 can &amp;ldquo;reset&amp;rdquo; the request within a time limit.  This means that while an attacker
 might steal your keys, you can &amp;ldquo;fight&amp;rdquo; to make it a negative sum game &amp;ndash; e.g.,
 they&amp;rsquo;ll just keep on paying fees to eventually steal an amount less than they
@@ -8214,8 +8373,8 @@ the posts &lt;a href=&#34;/advent21&#34;&gt;here&lt;/a&gt; or subscribe at
 &lt;p&gt;We&amp;rsquo;re through the basics sections of the Advent calendar ow! Time for some more…
 specific content on the bleeding edge!&lt;/p&gt;
 &lt;p&gt;This post is your introduction to the world of
-&lt;a href=&#34;https://learn.sapio-lang.org&#34;&gt;Sapio&lt;/a&gt;. Sapio is the programming framework I&amp;rsquo;ve
-been developing for Bitcoin Smart Contracts. There&amp;rsquo;s a &lt;em&gt;ton&lt;/em&gt; of material on &lt;a href=&#34;https://learn.sapio-lang.org&#34;&gt;the
+&lt;a href=&#34;https://github.com/sapio-lang/sapio/blob/master/docs/learn-sapio/src/SUMMARY.md&#34;&gt;Sapio&lt;/a&gt;. Sapio is the programming framework I&amp;rsquo;ve
+been developing for Bitcoin Smart Contracts. There&amp;rsquo;s a &lt;em&gt;ton&lt;/em&gt; of material on &lt;a href=&#34;https://github.com/sapio-lang/sapio/blob/master/docs/learn-sapio/src/SUMMARY.md&#34;&gt;the
 website&lt;/a&gt;, so this post is going to be a bit
 high-level and then you should jump into the docs after to learn more.&lt;/p&gt;
 &lt;h2 id=&#34;what-the-heck-is-sapio&#34;&gt;What the heck is Sapio?&lt;/h2&gt;
@@ -8256,7 +8415,7 @@ deposit&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;This is not a hypothetical, all of these components exist and are usable today!
 Where there is an asterisk is that BIP-119 CTV does not yet exist, and so for
-apps like this the exchange would have to run some kind of &lt;a href=&#34;https://learn.sapio-lang.org/ch05-01-ctv-emulator.html&#34;&gt;signing
+apps like this the exchange would have to run some kind of &lt;a href=&#34;https://github.com/sapio-lang/sapio/blob/master/docs/learn-sapio/src/ch05-01-ctv-emulator.md&#34;&gt;signing
 server&lt;/a&gt; you connect to.
 This works, but is a worse trust model.  For some applications, you don&amp;rsquo;t need
 CTV if you can get all of a contract&amp;rsquo;s parties to run their own oracles.
@@ -8264,8 +8423,8 @@ Therefore you can still accomplish a lot without a worse trust model with what&a
 there today!&lt;/p&gt;
 &lt;hr&gt;
 &lt;p&gt;Over the remaining posts we&amp;rsquo;ll go into great detail on different applications
-built in Sapio, but for now you can &lt;a href=&#34;https://learn.sapio-lang.org&#34;&gt;skim through
-learn.sapio-lang.org&lt;/a&gt; to get started playing
+built in Sapio, but for now you can &lt;a href=&#34;https://github.com/sapio-lang/sapio/blob/master/docs/learn-sapio/src/SUMMARY.md&#34;&gt;skim through
+the Sapio book&lt;/a&gt; to get started playing
 around with your own designs.&lt;/p&gt;
 </content>
   </entry>
@@ -8287,7 +8446,7 @@ state, no recursion, and primarily works through validation.&lt;/p&gt;
 &lt;p&gt;Essentially, CTV only lets you select a specific next transaction that can
 occur. Consensus just checks a transaction hash against a CTV hash.&lt;/p&gt;
 &lt;p&gt;Although this seems to be limited functionality, it can be used with a template
-metaprogramming system such as &lt;a href=&#34;learn.sapio-lang.org&#34;&gt;Sapio&lt;/a&gt; to create
+metaprogramming system such as &lt;a href=&#34;/projects/sapio/&#34;&gt;Sapio&lt;/a&gt; to create
 sophisticated programs.&lt;/p&gt;
 &lt;p&gt;The limited functionality isn&amp;rsquo;t a bug, it&amp;rsquo;s a feature.  CTV was designed to be
 quick and easy to garner technical consensus with the entire Bitcoin community
@@ -8950,7 +9109,7 @@ Bitcoin contracts.&lt;/p&gt;
 &lt;p&gt;Snapshot from December 2nd 2021 &lt;a href=&#34;#fnref:date&#34; role=&#34;doc-backlink&#34;&gt;↩&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li id=&#34;fn:gent&#34; role=&#34;doc-endnote&#34;&gt;
-&lt;p&gt;Shoutout &lt;a href=&#34;https://pleb.fi/transcripts/2020/miami/ryang/&#34;&gt;Ryan Gentry&lt;/a&gt;. &lt;a href=&#34;#fnref:gent&#34; role=&#34;doc-backlink&#34;&gt;↩&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Shoutout &lt;a href=&#34;https://pleb.fi/transcripts/2021/miami/ryang/&#34;&gt;Ryan Gentry&lt;/a&gt;. &lt;a href=&#34;#fnref:gent&#34; role=&#34;doc-backlink&#34;&gt;↩&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
 &lt;/div&gt;
@@ -9419,6 +9578,14 @@ but I&amp;rsquo;ll do my best to present the balance and nuance!&lt;/p&gt;
   </entry>
   
   <entry>
+    <title>Covenants with Andrew Poelstra</title>
+    <link href="/talks/2021/11/05/tabconf-covenants/"/>
+    <updated>2021-11-05T00:00:00&#43;00:00</updated>
+    <id>/talks/2021/11/05/tabconf-covenants</id>
+    <content type="html"></content>
+  </entry>
+  
+  <entry>
     <title>CheckSequenceVerify DISCOURAGE_UPGRADABLE_NOPS Defect</title>
     <link href="/bitcoin/2021/09/03/upgradable-nops-flaw/"/>
     <updated>2021-09-03T00:00:00&#43;00:00</updated>
@@ -9576,7 +9743,7 @@ on the network. If you wait until a problem is manifest, it can take years to
 deploy a solution. This merits proactivity in solving a problem before it
 comes. Today, the need to improve self-custody looms urgently on the horizon.&lt;/p&gt;
 &lt;p&gt;CTV is not a panacea solution. It doesn&amp;rsquo;t magically fix all custodial issues.
-But, along with &lt;a href=&#34;https://learn.sapio-lang.org&#34;&gt;Sapio&lt;/a&gt;, it does offer a pathway
+But, along with &lt;a href=&#34;https://github.com/sapio-lang/sapio/blob/master/docs/learn-sapio/src/SUMMARY.md&#34;&gt;Sapio&lt;/a&gt;, it does offer a pathway
 to dramatically improving self custody options, letting users customize vault
 smart contracts which do not depend on any third parties. Deploying CTV now is
 an opportunity to put in motion the wheels for broad ecosystem support for
@@ -9596,6 +9763,15 @@ individually control our own compliance with measures we see as unjust, and as
 a community we can advance technologies and solutions that ensure that choice
 remains squarely in the hands of every user and not the service providers they
 may use.&lt;/p&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>Sapio, Next Generation Bitcoin Smart Contracts</title>
+    <link href="/talks/2021/07/11/wasabi-sapio/"/>
+    <updated>2021-07-11T00:00:00&#43;00:00</updated>
+    <id>/talks/2021/07/11/wasabi-sapio</id>
+    <content type="html">&lt;iframe style=&#34;width:100%;aspect-ratio:16/9;border:0&#34; src=&#34;https://www.youtube-nocookie.com/embed/yxwbgJxXpFQ&#34; title=&#34;Sapio, Next Generation Bitcoin Smart Contracts&#34; loading=&#34;lazy&#34; allowfullscreen&gt;&lt;/iframe&gt;
 </content>
   </entry>
   
@@ -9862,7 +10038,7 @@ a new promise enforced by Bitcoin (ex. “You can close this Lightning channel
 and receive these coins if you give me the right proof. If a newer proof comes
 in later I’ll trust that one instead.”).&lt;/p&gt;
 &lt;p&gt;APO’s primary purpose is to enable off chain protocols like
-&lt;a href=&#34;https://blockstream.com/2018/04/30/en-eltoo-next-lightning/&#34;&gt;Eltoo&lt;/a&gt;, an
+&lt;a href=&#34;https://blog.blockstream.com/en-eltoo-next-lightning&#34;&gt;Eltoo&lt;/a&gt;, an
 improved non-punitive payment channel protocol.&lt;/p&gt;
 &lt;p&gt;APO can also
 &lt;a href=&#34;https://lists.linuxfoundation.org/pipermail/bitcoin-dev/2019-June/017038.html&#34;&gt;emulate&lt;/a&gt;
@@ -9914,7 +10090,7 @@ logic, you can nest multiple different CTV Hashes either using taproot or up to
 the script length limits in regular script.&lt;/p&gt;
 &lt;p&gt;CTV can be used for vaults, channels, and &lt;a href=&#34;https://utxos.org/uses/&#34;&gt;many other
 uses&lt;/a&gt;. There’s also
-&lt;a href=&#34;https://learn.sapio-lang.org&#34;&gt;Sapio&lt;/a&gt; which is a language and toolkit for
+&lt;a href=&#34;https://github.com/sapio-lang/sapio/blob/master/docs/learn-sapio/src/SUMMARY.md&#34;&gt;Sapio&lt;/a&gt; which is a language and toolkit for
 creating many kinds of programs with CTV.&lt;/p&gt;
 &lt;p&gt;CTV compliments CSFS to be able to emulate APO-like functionality
 sufficient to build Eltoo, potentially making APO feature-wise redundant.&lt;/p&gt;
@@ -10259,7 +10435,7 @@ probably missing some of the fun stuff &amp;ndash; please riff on this!&lt;/p&gt
     <link href="/talks/2020/09/09/vallis/"/>
     <updated>2020-09-09T00:00:00&#43;00:00</updated>
     <id>/talks/2020/09/09/vallis</id>
-    <content type="html">&lt;iframe width=&#34;560&#34; height=&#34;315&#34; src=&#34;https://www.youtube.com/embed/q3pgcVfR-KY&#34; title=&#34;YouTube video player&#34; frameborder=&#34;0&#34; allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture&#34; allowfullscreen&gt;&lt;/iframe&gt;
+    <content type="html">&lt;p&gt;&lt;a href=&#34;https://www.ivoox.com/developer-in-focus-must-everyone-agree-on-what-audios-mp3_rf_56477895_1.html&#34;&gt;Listen to the interview on iVoox&lt;/a&gt;&lt;/p&gt;
 </content>
   </entry>
   
@@ -10282,12 +10458,37 @@ probably missing some of the fun stuff &amp;ndash; please riff on this!&lt;/p&gt
   </entry>
   
   <entry>
+    <title>Jeremy Rubin and Rockstar Developer</title>
+    <link href="/talks/2020/05/08/swan-signal/"/>
+    <updated>2020-05-08T00:00:00&#43;00:00</updated>
+    <id>/talks/2020/05/08/swan-signal</id>
+    <content type="html"></content>
+  </entry>
+  
+  <entry>
     <title>BIP-119</title>
     <link href="/talks/2020/04/06/mit-expo-2020/"/>
     <updated>2020-04-06T00:00:00&#43;00:00</updated>
     <id>/talks/2020/04/06/mit-expo-2020</id>
     <content type="html">&lt;iframe width=&#34;560&#34; height=&#34;315&#34; src=&#34;https://www.youtube.com/embed/UgIEJeJg_ik&#34; title=&#34;YouTube video player&#34; frameborder=&#34;0&#34; allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture&#34; allowfullscreen&gt;&lt;/iframe&gt;
 </content>
+  </entry>
+  
+  <entry>
+    <title></title>
+    <link href="/talks/2026/12/18/2020-01-30-chaincode-3/"/>
+    <updated>2026-12-18T20:38:06&#43;00:00</updated>
+    <id>/talks/2026/12/18/2020-01-30-chaincode-3</id>
+    <content type="html">&lt;iframe src=&#34;https://anchor.fm/chaincode/embed/episodes/Jeremy-Rubin-and-CHECKTEMPLATEVERIFY---Episode-3-eahnt3/a-a1cotkp&#34; height=&#34;102px&#34; width=&#34;400px&#34; frameborder=&#34;0&#34; scrolling=&#34;no&#34;&gt;&lt;/iframe&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>BIP: OP_SECURETHEBAG</title>
+    <link href="/talks/2019/09/11/securethebag/"/>
+    <updated>2019-09-11T00:00:00&#43;00:00</updated>
+    <id>/talks/2019/09/11/securethebag</id>
+    <content type="html"></content>
   </entry>
   
   <entry>
@@ -10313,7 +10514,7 @@ probably missing some of the fun stuff &amp;ndash; please riff on this!&lt;/p&gt
     <link href="/talks/2019/02/06/sbc-spork/"/>
     <updated>2019-02-06T00:00:00&#43;00:00</updated>
     <id>/talks/2019/02/06/sbc-spork</id>
-    <content type="html">&lt;iframe width=&#34;560&#34; height=&#34;315&#34; src=&#34;https://www.youtube.com/embed/J1CP7qbnpqA&#34; title=&#34;YouTube video player&#34; frameborder=&#34;0&#34; allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture&#34; allowfullscreen&gt;&lt;/iframe&gt;
+    <content type="html">&lt;p&gt;&lt;a href=&#34;https://btctranscripts.com/stanford-blockchain-conference/2019/spork-probabilistic-bitcoin-soft-forks&#34;&gt;Read the transcript at Bitcoin Transcripts&lt;/a&gt;&lt;/p&gt;
 </content>
   </entry>
   
@@ -10327,11 +10528,26 @@ probably missing some of the fun stuff &amp;ndash; please riff on this!&lt;/p&gt
   </entry>
   
   <entry>
+    <title>The collapse of ETH is inevitable</title>
+    <link href="/blog/2018/09/02/collapse-of-eth/"/>
+    <updated>2018-09-02T00:00:00&#43;00:00</updated>
+    <id>/blog/2018/09/02/collapse-of-eth</id>
+    <content type="html">&lt;p&gt;&lt;a href=&#34;https://techcrunch.com/2018/09/02/the-collapse-of-eth-is-inevitable/&#34;&gt;Read the original essay&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&#34;looking-back&#34;&gt;Looking back&lt;/h2&gt;
+&lt;p&gt;In 2018, if you told someone Ethereum could succeed even if ETH went to zero, you might get two very different responses. One was that making ETH an investment would get in the way of what Ethereum was for. The other was that Ethereum had better change.&lt;/p&gt;
+&lt;p&gt;What I find interesting in &lt;a href=&#34;#as-seen-in&#34;&gt;Su Zhu’s account&lt;/a&gt; is what convinced some bitcoiners to take ETH seriously as an investment. They saw people in Ethereum rally around making sure the scenario I’d laid out couldn’t happen.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.reddit.com/r/ethtrader/comments/9ch5ls/comment/e5av470/&#34;&gt;Vitalik’s reply&lt;/a&gt; gives a concrete example. You could pay a third party in any token you liked, but somebody would still have to pay the protocol in ETH. He linked to an &lt;a href=&#34;https://ethresear.ch/t/draft-position-paper-on-resource-pricing/2838&#34;&gt;August 2018 proposal&lt;/a&gt; that predated the essay. &lt;a href=&#34;https://eips.ethereum.org/EIPS/eip-1559&#34;&gt;EIP-1559&lt;/a&gt; later made that base fee payable in ETH and burned it.&lt;/p&gt;
+&lt;p&gt;Since then, the Ethereum ecosystem has fragmented. Take Uniswap. The smart contract for trading tokens got &lt;a href=&#34;https://blog.uniswap.org/uni&#34;&gt;its own token, UNI&lt;/a&gt;. Then it got &lt;a href=&#34;https://blog.uniswap.org/unichain-mainnet-is-here&#34;&gt;its own chain, Unichain&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Had we gone down the economic abstraction and heterogeneous deposit route, what would the ecosystem look like today?&lt;/p&gt;
+</content>
+  </entry>
+  
+  <entry>
     <title>Giving Money Away?</title>
     <link href="/bitcoin/2018/06/30/cant-give-wealth/"/>
     <updated>2018-06-30T19:18:08&#43;00:00</updated>
     <id>/bitcoin/2018/06/30/cant-give-wealth</id>
-    <content type="html">&lt;p&gt;&lt;em&gt;a version of this originally appeared on &lt;a href=&#34;https://www.tokendaily.co/blog/giving-money-away&#34;&gt;tokendaily.co&lt;/a&gt;, I still need to verify all edits match.&lt;/em&gt;&lt;/p&gt;
+    <content type="html">&lt;p&gt;&lt;em&gt;a version of this originally appeared on tokendaily.co, I still need to verify all edits match.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Give a Man a Bitcoin, and You Feed Him for a Day. Teach a Man To Mine Bitcoin, and You
 Feed Him for a Lifetime. &amp;ndash; Ancient Proverb&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;Don&amp;rsquo;t snooze &amp;ndash; many cryptocurrency projects are giving away coins for free &amp;ndash; act
@@ -10695,7 +10911,7 @@ diligent study and effort. This is an intimidating prospect for almost anyone,
 and many capable developers drop out for lack of good support. Initiatives like
 &lt;a href=&#34;http://chaincode.com&#34;&gt;Chaincode&lt;/a&gt;&amp;rsquo;s &lt;a href=&#34;http://bluematt.bitcoin.ninja/2016/08/08/chaincode/&#34;&gt;Hacker
 Residency&lt;/a&gt; and
-&lt;a href=&#34;https://www.dglab.com/en/&#34;&gt;DGLAB&lt;/a&gt;&amp;rsquo;s &lt;a href=&#34;https://bc-2.jp/&#34;&gt;BC2&lt;/a&gt; workshop have been
+&lt;a href=&#34;https://www.dglab.com/en/&#34;&gt;DGLAB&lt;/a&gt;&amp;rsquo;s &lt;a href=&#34;https://media.dglab.com/2017/03/10-workshop-bc2/&#34;&gt;BC2&lt;/a&gt; workshop have been
 wildly successful in nurturing talented Bitcoin Core Developers. Scaling
 Bitcoin is simply doing our part to onboard more talent. Explicitly seeking to
 onboard talent from diverse backgrounds is a critical for engineering Bitcoin
@@ -10795,7 +11011,7 @@ Because they are managing a federally owned property, I beleive they are
 obligated to follow the First Amendment with respect to registered names.
 Otherwise, I do not think the FCC may legally continue to use them as a
 contractor. To quote
-&lt;a href=&#34;http://www.icannwatch.org/article.pl?sid=02/04/25/082532&#34;&gt;ICANNWatch&lt;/a&gt;:&lt;/p&gt;
+ICANNWatch:&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;[W]hile a private entity like Neustar is under no intrinsic obligation to
 respect the First Amendment, the fact that they did this under government
@@ -10990,6 +11206,15 @@ allowfullscreen&gt;&lt;/iframe&gt;
   </entry>
   
   <entry>
+    <title>What is Asicboost?</title>
+    <link href="/talks/2017/04/20/asicboost-interview/"/>
+    <updated>2017-04-20T00:00:00&#43;00:00</updated>
+    <id>/talks/2017/04/20/asicboost-interview</id>
+    <content type="html">&lt;p&gt;I returned to the subject in &lt;a href=&#34;/talks/2018/11/04/asicboost/&#34;&gt;a 2018 talk in Tokyo&lt;/a&gt;.&lt;/p&gt;
+</content>
+  </entry>
+  
+  <entry>
     <title>Drawing the Blockchain</title>
     <link href="/blog/2017/02/25/correct-blockchain-pointers/"/>
     <updated>2017-02-25T00:00:00&#43;00:00</updated>
@@ -11026,20 +11251,17 @@ just OK, there was no shower in the morning, and they didn&amp;rsquo;t dim the l
 past midnight (these are all problems I&amp;rsquo;ve heard higher-end Manga Kissaten do
 not suffer). Blearly eyed, I made my way to the train station and purchased a
 ticket, and boarded the first train to Osaka.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;&#34; alt=&#34;Shinkansen! Shinkansen!&#34;&gt;&lt;/p&gt;
 &lt;h3 id=&#34;osaka&#34;&gt;Osaka&lt;/h3&gt;
 &lt;p&gt;Upon arriving in Osaka I made my way down to a place called Spa World in an area
 called Dotonbori-Mae. Unfortunately, they were overbooked/expensive so I looked
 elsewhere nearby. After comparing the offerings across the street, I found a
 really nice backpacker&amp;rsquo;s hostel where I was able to secure a private room
 (Japanese style) for about $13 USD a night.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;&#34; alt=&#34;Selfie in the hostel&#34;&gt;&lt;/p&gt;
 &lt;p&gt;From the hostel I decided to just walk the length of the city, starting from the
 hostel all the way to Umeda. As a straight shot, this is about 4 miles, but I
 wandered around so it was longer.&lt;/p&gt;
 &lt;p&gt;For lunch I ate okonomiyaki (a Japanese &amp;ldquo;pizza&amp;rdquo; that&amp;rsquo;s a little closer to a
 omelette). It is served on a hot griddle, yum!&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;&#34; alt=&#34;&#34;&gt;&lt;/p&gt;
 &lt;p&gt;Later that night I went to the Don Quixote. DQ is like a wacky Walmart/Spencer&amp;rsquo;s
 Gifts hybrid. It has everything from groceries to a sex shop. A few floors up
 there was an (unrelated?) arcade/casino. I bought some chips and started playing
@@ -11049,7 +11271,6 @@ for &lt;em&gt;anything&lt;/em&gt;. I asked some other players if they could help
 they agreed because they thought you could cash out too. When they found out
 they couldn&amp;rsquo;t, they seemed to be a little off put, but I gave them my tokens so
 they were happy. What was weird is they even had a bank for the tokens&amp;hellip;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;&#34; alt=&#34;Token bank&#34;&gt;&lt;/p&gt;
 &lt;h3 id=&#34;nara&#34;&gt;Nara&lt;/h3&gt;
 &lt;p&gt;I really enjoyed my visit to Nara. The deer are so kawaii!&lt;/p&gt;
 &lt;p&gt;In Nara you can find the Tōdai-ji, or a temple featuring a huge bronze Buddha
@@ -11063,7 +11284,7 @@ Tōdai-ji temple is also one of the largest wooden buildings in the world.&lt;/p
     <link href="/talks/2017/02/01/matsuo-interview/"/>
     <updated>2017-02-01T00:00:00&#43;00:00</updated>
     <id>/talks/2017/02/01/matsuo-interview</id>
-    <content type="html">&lt;p&gt;Here&amp;rsquo;s a few cuts of an interview from when I taught at &lt;a href=&#34;https://bc-2.jp/season1/&#34;&gt;BC-2 Workshop Winter 2017&lt;/a&gt;.&lt;/p&gt;
+    <content type="html">&lt;p&gt;Here&amp;rsquo;s a few cuts of an interview from when I taught at &lt;a href=&#34;https://media.dglab.com/2017/03/10-workshop-bc2/&#34;&gt;BC-2 Workshop Winter 2017&lt;/a&gt;.&lt;/p&gt;
 &lt;iframe width=&#34;100%&#34; height=&#34;360&#34; src=&#34;https://www.youtube.com/embed/aycec_N59b8&#34; frameborder=&#34;0&#34; allowfullscreen&gt;&lt;/iframe&gt;
 &lt;iframe width=&#34;100%&#34; height=&#34;360&#34; src=&#34;https://www.youtube.com/embed/xGZVUnav8eU&#34; frameborder=&#34;0&#34; allowfullscreen&gt;&lt;/iframe&gt;
 &lt;iframe width=&#34;100%&#34; height=&#34;360&#34; src=&#34;https://www.youtube.com/embed/HCoFQybzIbo&#34; frameborder=&#34;0&#34; allowfullscreen&gt;&lt;/iframe&gt;
@@ -11075,14 +11296,14 @@ Tōdai-ji temple is also one of the largest wooden buildings in the world.&lt;/p
     <link href="/talks/2017/02/01/intro-bitcoin-dev-jp/"/>
     <updated>2017-02-01T00:00:00&#43;00:00</updated>
     <id>/talks/2017/02/01/intro-bitcoin-dev-jp</id>
-    <content type="html">&lt;p&gt;Here&amp;rsquo;s an introduction to Bitcoin Core Development I gave at the &lt;a href=&#34;https://bc-2.jp/season1/&#34;&gt;BC-2 Workshop&lt;/a&gt;.&lt;/p&gt;
+    <content type="html">&lt;p&gt;Here&amp;rsquo;s an introduction to Bitcoin Core Development I gave at the &lt;a href=&#34;https://media.dglab.com/2017/03/10-workshop-bc2/&#34;&gt;BC-2 Workshop&lt;/a&gt;.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Bitcoin Development process&lt;/li&gt;
 &lt;li&gt;Bitcoin Improvement Proposals (BIP) Process&lt;/li&gt;
 &lt;li&gt;Performance improvement walk through&lt;/li&gt;
 &lt;/ul&gt;
 &lt;iframe webkitallowfullscreen mozallowfullscreen allowfullscreen src=&#34;https://player.vimeo.com/video/215140673&#34; height=&#34;360&#34; frameborder=&#34;0&#34; width=&#34;640&#34;&gt;&lt;/iframe&gt;
-&lt;p&gt;&lt;a href=&#34;https://bc-2.jp/archive/season1/materials/0104_performace.pdf&#34;&gt;PDF of slides here&lt;/a&gt;&lt;/p&gt;
+&lt;!-- Original slides: https://bc-2.jp/archive/season1/materials/0104_performace.pdf --&gt;
 </content>
   </entry>
   
@@ -11091,7 +11312,7 @@ Tōdai-ji temple is also one of the largest wooden buildings in the world.&lt;/p
     <link href="/blog/2017/01/28/japan/"/>
     <updated>2017-01-28T00:00:00&#43;00:00</updated>
     <id>/blog/2017/01/28/japan</id>
-    <content type="html">&lt;p&gt;I&amp;rsquo;m visiting Japan for two weeks to help teach &lt;a href=&#34;https://bc-2.jp&#34;&gt;BC-2&lt;/a&gt; at
+    <content type="html">&lt;p&gt;I&amp;rsquo;m visiting Japan for two weeks to help teach &lt;a href=&#34;https://media.dglab.com/2017/03/10-workshop-bc2/&#34;&gt;BC-2&lt;/a&gt; at
 Digital Garage.&lt;/p&gt;
 &lt;p&gt;I&amp;rsquo;m very excited to have the chance to explore Tokyo and hope to make many new
 friends while out here!&lt;/p&gt;
@@ -11192,8 +11413,8 @@ OP_SIZE might enable probabilistic payments, but not specifically.&lt;/p&gt;
     <id>/shenzhen/2015/07/27/sz-adventure-51</id>
     <content type="html">&lt;p&gt;Well, my travels in Asia are over. What better way to wrap things up
 than to make tea ceremony with mom and take photos on a shenzhen-selfie stick.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/nhju1iddy6wmr9c/IMG_1300.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/dikp5tyzoqdcpbp/IMG_1310.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;</content>
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_1300.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_1310.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;</content>
   </entry>
   
   <entry>
@@ -11205,33 +11426,33 @@ than to make tea ceremony with mom and take photos on a shenzhen-selfie stick.&l
 &lt;p&gt;While I was in Thailand visiting my friend there; I had the fortune of being
 able to visit his family&amp;rsquo;s rice processing factory. They&amp;rsquo;re basically the
 world&amp;rsquo;s largest Thai Jasmine Rice processing company.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/9ln625lh861e7pw/IMG_1077.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_1077.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 That’s a lot of rice!&lt;/p&gt;
 &lt;p&gt;Unprocessed rice comes in like this.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/x12eof3n7ogz53x/IMG_1069.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_1069.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Lots of random stuff mixed in…&lt;/p&gt;
 &lt;p&gt;The junk gets removed in big gravity sifters.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/poui33yaj2dcg3r/IMG_1067.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_1067.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Gravity Sifting&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/vfnlnfr67f9q9cn/IMG_1064.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_1064.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Look at that junk!&lt;/p&gt;
 &lt;p&gt;The rice is then polished&amp;hellip;&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/h7c260vx6o91af0/IMG_1056.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_1056.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 An array of polishers.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/aw698mu1f84ng27/IMG_1057.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_1057.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Shiny!&lt;/p&gt;
 &lt;p&gt;Then, an electronic separator uses jets of air to eliminate non rice things.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/vr22y9ri1zob6ek/riceblower.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/riceblower.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;
 This uses some fancy machine vision to detect rice/non-rice.&lt;/p&gt;
 &lt;p&gt;The finished products&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/b3slhse3otj5922/IMG_1073.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_1073.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Shown are two different grades of rice&lt;/p&gt;
 &lt;h2 id=&#34;science&#34;&gt;Science!&lt;/h2&gt;
 &lt;p&gt;There is also some cool stuff going on to make sure the rice is of the right quality.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/v5aouwdqb0uuccl/IMG_1084.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_1084.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Spectrophotometer.&lt;/p&gt;
 &lt;p&gt;Rice-o-meter&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/mivfkt9hap6p0gu/IMG_1100.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_1100.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Measures transparency, whiteness, and the milling degree to judge quality.&lt;/p&gt;
 &lt;p&gt;There were several other tests as well, including an amylose test.&lt;/p&gt;
 </content>
@@ -11246,24 +11467,24 @@ Measures transparency, whiteness, and the milling degree to judge quality.&lt;/p
 we had a challenge to build a prototype on a tight budget. The assignment was to build something
 that could denote the passage of time.&lt;/p&gt;
 &lt;p&gt;I decided, while walking around the market, that these little bottle top humidifiers were really cool:
-&lt;img src=&#34;https://www.dropbox.com/s/js3k86kf9574e89/IMG_0293.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0293.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;So I knew I had to incorporate them. I walked around the market scoping out
 prices and couldn&amp;rsquo;t find them for a good deal.  Just when I was about to give
 up, I found them at a price I could afford &amp;ndash; if I recall it was a few dollars
 a piece, but I needed a lot.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/gtpkrgtlxk4hjtg/IMG_0294.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0294.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;I laser cut a case for each humidifier out of acrylic and opened up each humidifier and attached a wire
 to trigger the toggle switch.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/3y5zyd1433yddp2/IMG_0296.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0296.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;In order for it to look nice, I needed some good looking bottles, so I hit the grocery store, where I found:&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/xm58idnqu2o6de1/IMG_0915.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0915.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 A bicycle built from toothpaste.&lt;/p&gt;
 &lt;p&gt;I didn&amp;rsquo;t find any nice bottles, so I ended up using some ugly ones.&lt;/p&gt;
 &lt;p&gt;The design uses 4x4 grid of individually controllable humidifiers connected to an arduino mega. Each of the bottle is filled with different fragrances.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/dbhpdkn5x00uyrc/IMG_0916.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0916.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;I ended up running into trouble with the plastic case, so I cut a new one from wood.&lt;/p&gt;
 &lt;p&gt;And the finished product:&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/x2p6e8yox5xcmzm/smell-demo-large2.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/smell-demo-large2.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;&lt;/p&gt;
 </content>
   </entry>
   
@@ -11284,26 +11505,26 @@ it.&lt;/p&gt;
 have come down drastically making this an interesting technique for a
 cost-concious engineer.&lt;/p&gt;
 &lt;p&gt;The factory boss here was a very friendly lady, and she gave us an awesome tour!&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/7idk63gzj0b3eh1/IMG_0858.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0858.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Example of a finished wire bonded board.&lt;/p&gt;
 &lt;p&gt;A worker, by hand, places the tiny raw dies onto the circuit boards using little wooden chopsticks.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/5in5azgdcvy6foy/IMG_0836.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0836.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 The dies are really tiny to be working with by hand!&lt;/p&gt;
 &lt;p&gt;An employee configures the machine. In the upper left, you can see a wiring
 diagram, as well as a computer showing the current alignment.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/lit9vwvz6apcu4o/IMG_0846.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0846.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;The wirebonding machine drops small conductive wires from the bond points.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/7p2zduixs0tjp3b/wirebond.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/wirebond.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;
 Go! Go! Go!&lt;/p&gt;
 &lt;p&gt;After wire bonding:&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/5svqtylo4wd5ajh/IMG_0844.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0844.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Ok… maybe this is before, I can’t recall. The wires are hard to see…&lt;/p&gt;
 &lt;p&gt;If there is a mistake, a worker uses a machine to correct it. The machine has
 knobs which scale each human movement down by a factor of 10. This allows them
 to do the detailed work needed to operate on these tiny wires.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/tuqbu24x3t336mt/manual.jpg?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/manual.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Afterwards, the boards have protective goop placed on them.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/m0bq2b06syh9d3n/goop.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/goop.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;
 Goop laying machine.&lt;/p&gt;
 &lt;p&gt;The boards then go into an oven to cure the goop to a hard shell.&lt;/p&gt;
 &lt;p&gt;They can also do clear goops!&lt;/p&gt;
@@ -11320,18 +11541,18 @@ Programming a SMT line takes time and is expensive. So you can do the dumb thing
 &lt;p&gt;Yes, even though the components are tiny the employees are highly skilled with surgically precise hands.&lt;/p&gt;
 &lt;p&gt;When you&amp;rsquo;re getting hand done SMT, it&amp;rsquo;s obviously at a smaller scale, so things
 are a bit more laid back you could say.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/omlavw0mnkm2y8h/randomcat.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/randomcat.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 E.g., there was a random cat hanging out.&lt;/p&gt;
 &lt;p&gt;First, schematics and PCBs come in and are marked up to help the workers place parts.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/47el1bsuhkyoxsn/schematic_study.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/schematic_study.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Silk screens get made to put the solder paste down.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/cffmqpvdjhvc31m/silksolder.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/silksolder.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Parts get carefully placed onto the boards.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/m4xw75dawjjuddz/twezeplace.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/twezeplace.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;The workers have really steady hands :)&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/xtdvdaf5v973ucs/place.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/place.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;&lt;/p&gt;
 &lt;p&gt;Lastly, as with any SMT process, the boards get sent to the oven.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/i6zjirhf6lg6gpo/reflowoven.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/reflowoven.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 </content>
   </entry>
   
@@ -11344,53 +11565,53 @@ E.g., there was a random cat hanging out.&lt;/p&gt;
 was time for the South China Material City.&lt;/p&gt;
 &lt;p&gt;The South China Material City is an industrial region situated in Shenzhen where
 you can go to get raw goods or materials in bulk quantity.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/pe99swsejv3f2kx/IMG_0736.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0736.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;It&amp;rsquo;s basically a big outdoor mall where you can go into one of many vendors and find
 anything you need, from gears to leather. Everyone is very hospitable and there were
 offers of tea at some of the shops.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/5alzmgi03jn0oja/IMG_0737.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0737.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;There was also some (very large) indoor malls, with lots of outlet priced goods:&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/61p9nsapibey9tk/IMG_0813.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0813.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;There was also some more random stuff, like people drying spices on their shop fronts:&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/1oiqz8prz4cz3t0/IMG_0750.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/xb0pbzy3mne6dil/IMG_0751.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0750.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0751.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Or a seemingly abandoned amusement park:&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/86sti4p15o45czi/IMG_0768.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/7lxft6pugcddvmc/IMG_0769.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/yyhrne3gc63krkl/IMG_0770.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/d05v92kauyawctq/IMG_0771.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/nmzmveshn6myfvm/IMG_0772.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/78eakighro1mia6/IMG_0764.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/8jaku73dmlpfy79/IMG_0765.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0768.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0769.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0770.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0771.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0772.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0764.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0765.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;You really could find anything there, from chemical supplies:&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/x1bhs6lq2xpf1zi/IMG_0801.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/z2ehw64l2wx74am/IMG_0803.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/ud32t1jguhh4odg/IMG_0805.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0801.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0803.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0805.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;To raw plastics used for cables (something like $10/25 kg):&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/fl06u60rblp14hc/IMG_0797.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/0onfhadfb0k1rqg/IMG_0799.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0797.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0799.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;To clips:&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/7o9a6f82jjjd1ut/IMG_0784.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/y44tfirjrc2d0k7/IMG_0788.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/4k2hyo2u8cixq5y/IMG_0785.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0784.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0788.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0785.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 That one is absurd – knives on carabiner clips to cut your rope?&lt;/p&gt;
 &lt;p&gt;Leathers:&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/bqphxz7ml4bqs0f/IMG_0760.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0760.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Creepy Leathers:&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/pscban3cvdh8rtx/IMG_0789.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/t8hbnyby3ozmo9j/IMG_0761.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0789.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0761.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Sewing machines &amp;ndash; from new, to very old:&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/wdfaygbnz71bple/IMG_0762.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/xzlfi1uycas0rf3/IMG_0773.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0762.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0773.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Tile carvers:&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/bkelzr8tbwg2ncx/IMG_0743.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/i5zfudzkrz1pn1b/IMG_0747.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0743.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0747.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Papercraft store where you can get nice boxes made:&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/2ce8tfe6mpwtpz4/IMG_0729.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/mz2hlmuh4bbckvz/IMG_0731.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0729.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0731.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Lastly, there was cool finished good store with lots of cool electronics:&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/v1gyocpe0y30bjr/IMG_0810.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/tyzcdbwpcsgenna/IMG_0808.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0810.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0808.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Overall, one of the funniest parts of the South China Material City was all the
 samples people were willing to give for free.  I got clips, bracelets, ropes,
 fabrics, and many other things for free or very cheap. I almost made it into a
@@ -11460,29 +11681,29 @@ avoid the TCM massage.&lt;/p&gt;
 factory; probably the largest we saw on our trip, spanning many many hangars.
 Unfortunately I didn&amp;rsquo;t take too many pictures at this factory.&lt;/p&gt;
 &lt;p&gt;We start our journey in the furniture factory with some basic processing of raw materials:&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/1rla5prdm66209y/IMG_0655.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0655.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;The beams get cut up into little pieces and glued together.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/54v0tdivv34w3sn/glue-tiny.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/nywbc868vkjqr01/IMG_0661.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/glue-tiny.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0661.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 All done!&lt;/p&gt;
 &lt;p&gt;Did I mention that it&amp;rsquo;s a large factory?&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/ukg22y2ba9qqb6j/IMG_0662.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0662.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;h2 id=&#34;distressingpainting&#34;&gt;Distressing/Painting&lt;/h2&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/nezrhonea04itec/IMG_0684.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0684.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;h2 id=&#34;two-kinds-of-leg&#34;&gt;Two Kinds of Leg&lt;/h2&gt;
 &lt;h3 id=&#34;wooden-leg&#34;&gt;Wooden Leg&lt;/h3&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/rj7q6v1z3ar5p2z/IMG_0677.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/i57152dke4fwpki/IMG_0678.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0677.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0678.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;h3 id=&#34;resin-leg&#34;&gt;Resin Leg&lt;/h3&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/g2whlscnjqkkqoy/IMG_0714.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/pyxn805qqhw0w3d/IMG_0722.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0714.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0722.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;h2 id=&#34;shipping&#34;&gt;Shipping&lt;/h2&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/sqjri5wqvqm6jk2/IMG_0720.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0720.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;h2 id=&#34;showroom&#34;&gt;Showroom&lt;/h2&gt;
 &lt;p&gt;They make a lot of varieties of furniture!&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/nsihxm7plpoa0jz/IMG_0643.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0643.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;These gorgeous wood tables are all for domestic market! Too big to ship.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/5laeqta95wqbpk5/IMG_0646.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0646.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 </content>
   </entry>
   
@@ -11499,25 +11720,25 @@ components.&lt;/p&gt;
 &lt;p&gt;A precision mold starts with precision materials. The materials they make use
 of here are void free, meaning that there are no microscopic pockets or bubbles
 in the material which would make it hard to machine precisely.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/megdqy2lxlnd3fm/voidfree.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/voidfree.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Pretty sure this specific piece is tungsten.&lt;/p&gt;
 &lt;p&gt;The blanks are then given a rough CNC cut, and then brought to a precision
 grinder where a worker uses a device to trim all edges. The device scales all
 of the workers movements by a large factor, and greatly magnifies the part. A
 bouncing rotary tool allows the worker to grind away slowly.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/4x2b05ds2o0eux2/cut.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/cut.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;&lt;/p&gt;
 &lt;p&gt;The next step is an ablation process which uses a super high current arc to
 blast off material bit by bit and polish the mold and give it a mirror finish
 (if I recall correctly).&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/oyag7ev874vohmm/ablate.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/ablate.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;The polished mold pieces are very pretty!&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/e2sq59sqpj393j7/moldpieces.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/moldpieces.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;The finished pieces are then assembled into a mold housing.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/3hu5hvlzusjqsal/moldassemble.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/moldassemble.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;The parts are made by injection molding a metal powder into the mold. These are
 very delicately held together, you could easily snap them with your bare hands.&lt;/p&gt;
 &lt;p&gt;They are then forged at high heat, which bonds the metal, making it very strong.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/84glx83udxsefoo/part.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/part.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Hmm… where have I seen this part in the wild ;)&lt;/p&gt;
 &lt;p&gt;Overall, this is a process you could hope-to-afford one day when either prices
 come down, your company is doing really well, or you are operating in a niche
@@ -11540,60 +11761,60 @@ original ideas and very skilled hand craftsmen. The company owner/head artist
 was a very charismatic Chinese man, he gave us a really wonderful tour of his
 facility!&lt;/p&gt;
 &lt;p&gt;Check out some of the really cool pieces designed here:&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/2pazk2z8pmg4pyb/copper.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/5wng153zi8425g4/zebra.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/rjs58cwipnu0338/punk.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/p3cvvngoizpg86p/trio.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/copper.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/zebra.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/punk.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/trio.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;A mannequin starts with a sculptor making a small mockup to play with style and
 form:&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/vgc343jv7xnagk9/miniman.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/miniman.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Then the sculptor produces a master mannequin:&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/qnnv9ky97uqlp4m/wireframe.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/wireframe.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Wireframe model.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/k9w1muvcdwi95gg/form.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/form.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Shaping the form.&lt;/p&gt;
 &lt;p&gt;From that mannequin, molds are made:&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/36t4joza2kkmfls/mold.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/mold.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;From the molds, mannequins are cast:&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/n43vt195oz4q4ng/glass.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/glass.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;
 Casts are done using fiberglass&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/t6vj8b42fylz415/sadmold.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/sadmold.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 A particularly sad looking mold curing.&lt;/p&gt;
 &lt;p&gt;The factory operates at a pretty large scale!&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/bwb58fzt7d7lzwa/scale.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/scale.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 A lot of casts being made!&lt;/p&gt;
 &lt;p&gt;I like this show because you can see casts being freshly opened and queued for
 the next phase.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/ppnuf53hatcjucx/opening.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/opening.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;After casting, the mannequins are powdercoated/painted/glossed.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/gqmncv9mad2fkcl/painting.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/painting.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;After painting, blemishes are marked and repaired:&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/2x84xoewd6mvlcn/blem.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/blem.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Red tape is used to mark the faults.&lt;/p&gt;
 &lt;p&gt;Optionally, cosmetics (or other finishing touches) are applied:&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/y14zu3padyyb6cl/cosmetics1.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/cosmetics1.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;The Archives:&lt;/p&gt;
 &lt;p&gt;They keep copies of various parts of mannequins that they have produced in the
 past, in case they want to reference old work.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/ov303y4jd3xx0py/archive.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/qp3g7kgxhgyabbk/headarchive.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/archive.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/headarchive.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Headroom?&lt;/p&gt;
 &lt;h2 id=&#34;water-treatment&#34;&gt;Water Treatment&lt;/h2&gt;
 &lt;p&gt;This factory also has an on-site water treatment facility&lt;/p&gt;
 &lt;p&gt;It was not quite as involved as the one at the leather treatment facility, but
 this factory does do a lot of sanding and painting so they treat their waste
 water on-site.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/h1aal3z0pfqipgl/water.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/water.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;h2 id=&#34;oddities&#34;&gt;Oddities&lt;/h2&gt;
 &lt;p&gt;There are definitely odd things to see in a mannequin factory, or if not odd,
 visually striking sights. Here are a few images, left without comment:&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/egatm1nrt2uuo1i/oddity1.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/ivp0qffooeud4e4/oddity2.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/94bornea5wnkxbl/oddity3.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/abkgj1jp4g4ecnb/oddity4.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/oddity1.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/oddity2.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/oddity3.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/oddity4.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;h3 id=&#34;lastly&#34;&gt;Lastly&lt;/h3&gt;
 &lt;p&gt;I got a really fantastic parting gift at this factory&amp;hellip; an arm!&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/gxx9rs7oajwwx4k/gift.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/gift.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;This will be fun to take through customs&amp;hellip;&lt;/p&gt;
 &lt;p&gt;I&amp;rsquo;d love to do a project with it like turn it into a handy desk lamp. It&amp;rsquo;s made
 of a very nice quality wood.&lt;/p&gt;
@@ -11612,55 +11833,55 @@ finished spools of zipper material and zips come out.&lt;/p&gt;
 &lt;h2 id=&#34;filament-making&#34;&gt;Filament Making&lt;/h2&gt;
 &lt;p&gt;Filaments are used to make the plastic zipping ribs.&lt;/p&gt;
 &lt;p&gt;They start out as raw plastic pelts.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/n8br4vzqq44xze7/raw_pelts.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/raw_pelts.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;If a black color is desired, a small amount of dye pellets are added.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/7l965n0n6di2wt4/dyed_pelts.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/dyed_pelts.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;The pellets go into the hopper (far left) to be melted down/mixed and then extruded.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/jp0i21hx2k4ehkh/filament_pano.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/filament_pano.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Unfortunately, I didn&amp;rsquo;t get great pictures of this part, but the filaments are
 pulled through, cooled, and then spooled.&lt;/p&gt;
 &lt;p&gt;Maybe this picture will help you, but I can&amp;rsquo;t really make sense of it.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/749pvs877ijxpfc/extruded.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/extruded.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;h2 id=&#34;tape-weaving&#34;&gt;Tape Weaving&lt;/h2&gt;
 &lt;p&gt;Tapes are woven from some nylon/cotton thread. I&amp;rsquo;m not sure if this is made on
 site or not, but I think if I recall it is a separate factory.&lt;/p&gt;
 &lt;p&gt;The thread goes into weaving machines.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/ewpefmt4c3hfgoi/weaver3.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/weaver3.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;
 Weaving machine, slowed down many times.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/xqmq8galwcy6w2o/weaverarray.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/weaverarray.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Many arrays of weaving machines. Each machine weaves several tapes at once.&lt;/p&gt;
 &lt;h1 id=&#34;zip-integrating&#34;&gt;Zip Integrating&lt;/h1&gt;
 &lt;p&gt;These machines knit in the filaments into a plastic zipper. This is either onto a woven tape, or standalone (both are pictured below).&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/tf9ije2g7k0wku9/knit-tape.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/sde4tpradlqmrmz/standalone.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/knit-tape.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/standalone.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;h2 id=&#34;slider-making&#34;&gt;Slider Making&lt;/h2&gt;
 &lt;p&gt;A Zipper Slider starts out
 looking like this:&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/30yzyuzpifdwl8e/IMG_0404.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0404.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Raw metal.&lt;/p&gt;
 &lt;p&gt;The metal is melted down and sent to die casting molds.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/lqd42depoi45sb4/IMG_0408.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0408.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Die casting machines cranking out zips.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/03ie51qj76bhl2e/diecast.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/diecast.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;
 Live die casting, metal refil pouring in the background.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/7dc639ray9w58j0/diecastscale.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/diecastscale.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 They make a lot of sliders!&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/jnowflshwct6sqc/IMG_0403.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0403.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Die cast pieces coming out of the mold.&lt;/p&gt;
 &lt;p&gt;Then the pieces go through multiple polishing phases.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/heoqlh1027reqgn/IMG_0418.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0418.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Separated pieces going into the polisher. One of ~5 polish phases.&lt;/p&gt;
 &lt;p&gt;Lastly, some assembly of the flap and the zip.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/vp2jjp6y839a0w6/zip_assemble.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/zip_assemble.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;
 Putting together the zipper metal components by hand.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/7n41t42b6q8mcfv/auto_assemble.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/auto_assemble.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;
 Less specialized zipper assemblies are automated.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/cv1pqe54yijs3fl/auto_assemble2.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/auto_assemble2.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;
 The alignment process involves a properly shaped “needle” and a vibrating, spinning bowl.&lt;/p&gt;
 &lt;h2 id=&#34;packaging&#34;&gt;Packaging&lt;/h2&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/t64pz1vw0gthzk5/spindle2.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/spindle2.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;
 Chord spindling machine. Back and forth makes it tidy for sale!&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/194k2isakds9mq9/spindle.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/spindle.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;
 Chord spindling machine release.&lt;/p&gt;
 </content>
   </entry>
@@ -11671,54 +11892,53 @@ Chord spindling machine release.&lt;/p&gt;
     <updated>2015-06-23T00:00:00&#43;00:00</updated>
     <id>/shenzhen/2015/06/23/sz-adventure-17</id>
     <content type="html">&lt;p&gt;Today we visited the &lt;a href=&#34;http://www.primeasialeather.com&#34;&gt;PrimeAsia Leather&lt;/a&gt; Factory.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/p6m1pr5llmmihbb/IMG_0298.JPG?raw=1&#34; alt=&#34;Welcome to PrimeAsia&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0298.jpg&#34; alt=&#34;Welcome to PrimeAsia&#34; class=&#34;center-image&#34; /&gt;
 A warm welcome.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/3hz414mnjf3inrt/IMG_0300.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0300.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 A ‘real’ welcome.&lt;/p&gt;
 &lt;p&gt;The leather comes in to the factory pre-treated. The tannery is (typically) these days co-located with the slaughterhouse.
 At the tannery they chrome treat the raw leather and then put it in a shipping container to wherever it is going.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/5gy8408la8tarxb/IMG_0305.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0305.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Pile of raw leather “wet blues”, waiting to be processed&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/3exymrt58a479wr/IMG_0303.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0303.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Quality Inspection&lt;/p&gt;
 &lt;p&gt;The leather is then cut through the middle (ie, reducing the thickness) to a top-grain piece and a suede piece.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/otbddrkajga1cvg/splice.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/splice.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;&lt;/p&gt;
 &lt;p&gt;The suede leather is then buffed down to standardize thickness. (the top-grain needs no buffing as it is cut to the right size).&lt;/p&gt;
 &lt;p&gt;The leather dust is then captured and put into random products, like asphalt.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/eag7mdd45ckwwtf/IMG_0317.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0317.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Leather dust&lt;/p&gt;
 &lt;p&gt;The leathers are then dyed in these big tumblers. They can do any color &amp;ndash; they mix chemicals on site.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/i2f1j96qrmicvzt/dye.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/dye.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;&lt;/p&gt;
 &lt;p&gt;Oh that tumbler was just a baby, for color testing and sample runs. No. This is a tumbler:&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/pdq54x61p517n0v/big_dye.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/big_dye.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;
 Look at the people to get a sense of scale&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/xhxmcjob73ktvm7/IMG_0346.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0346.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 The dyed leather comes off the line&lt;/p&gt;
 &lt;h2 id=&#34;post-processing&#34;&gt;Post Processing&lt;/h2&gt;
 &lt;p&gt;There&amp;rsquo;s a myriad of leather post processing steps depending on the finished product.&lt;/p&gt;
 &lt;p&gt;You can turn a cow into a crocodile:&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/kxvpjvd839l795m/IMG_0368.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0368.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;This is done by melting a plastic sheet into the leather.&lt;/p&gt;
 &lt;p&gt;You can embed thermal-color change wax:&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/qiw5brassdcsuvv/thermal_wax.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/thermal_wax.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;&lt;/p&gt;
 &lt;p&gt;Bright pink dyed and super soft suede:&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/ps2nuscf4uy7sia/IMG_0361.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0361.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Waterproofed:&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/lhd1pwenz7ymnoh/IMG_0366.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0366.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;h2 id=&#34;testing&#34;&gt;Testing&lt;/h2&gt;
 &lt;p&gt;A really cool section was the testing facilities. This ensures the quality of the finished product.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/m0gp4niqisne6eo/testing.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/testing.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;&lt;/p&gt;
 &lt;p&gt;There are machines that can test the rigidity, flexibility, waterproofness, etc.&lt;/p&gt;
 &lt;h2 id=&#34;water-purification&#34;&gt;Water Purification&lt;/h2&gt;
 &lt;p&gt;Leather is notorious for pollution. At PrimeAsia, they have a big and fancy water purification plant on-site.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/zxla0m2xis6xnhg/IMG_0382.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0382.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 We start our tour from the control panel&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/u6bfabjt9m9dqk4/IMG_0384.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0384.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Water starts out a bit frothy (I believe it’s a bacterial processing phase)&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/cj1sf134gs634nh/IMG_0387.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0387.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Water is cleaner!&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/6be038hipisdfzf/IMG_0389.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0389.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Clean water comes out here.&lt;/p&gt;
 &lt;h2 id=&#34;trivia&#34;&gt;Trivia&lt;/h2&gt;
 &lt;p&gt;Leather is cheaper than I thought. It was maybe $100 for a whole pelt.&lt;/p&gt;
@@ -11732,18 +11952,18 @@ Clean water comes out here.&lt;/p&gt;
     <updated>2015-06-20T00:00:00&#43;00:00</updated>
     <id>/shenzhen/2015/06/20/sz-adventure-14</id>
     <content type="html">&lt;p&gt;We were lucky enough to overlap our stay with the Shenzhen Maker Faire!&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/v00lmytnibmbqzf/IMG_0270.JPG?raw=1&#34; alt=&#34;Panorama of  the faire&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/dpl8xi72jf3i8pg/IMG_0268.JPG?raw=1&#34; alt=&#34;Panorama of  the faire&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0270.jpg&#34; alt=&#34;Panorama of  the faire&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0268.jpg&#34; alt=&#34;Panorama of  the faire&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;There were a lot of drones&amp;hellip;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/p4acqzacf4bpp1z/IMG_0252.JPG?raw=1&#34; alt=&#34;Drones! Drones everywhere&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0252.jpg&#34; alt=&#34;Drones! Drones everywhere&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;I even ran into some friends!&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/ihnsvo6iu1ufcsx/IMG_0262.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0262.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 &lt;a href=&#34;https://twitter.com/mentisoasis&#34;&gt;Lizhou Sha&lt;/a&gt; MIT ‘18&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/n0urvuvezbx8odi/1972495_1615199928734038_5094817963364884169_n.jpg?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/1972495_1615199928734038_5094817963364884169_n.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 &lt;a href=&#34;https://twitter.com/debweinswig&#34;&gt;Deb Weinswig&lt;/a&gt;, my cousin!&lt;/p&gt;
 &lt;p&gt;We finished off the day at the &lt;a href=&#34;http://hackaday.com/2015/06/29/the-spirit-of-hackaday-shines-in-shenzhen/&#34;&gt;Hackaday pizza party&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;What struck me most is that we were like an hour out of the city by subway but it still looked like this:&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/5wxvgeb5j8pmdie/IMG_0267.JPG?raw=1&#34; alt=&#34;Skyscrapers&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0267.jpg&#34; alt=&#34;Skyscrapers&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;The amount of construction in the region is insane.&lt;/p&gt;
 </content>
   </entry>
@@ -11755,8 +11975,8 @@ Clean water comes out here.&lt;/p&gt;
     <id>/shenzhen/2015/06/19/sz-adventure-13</id>
     <content type="html">&lt;p&gt;Watering trucks! Saw this during a night out. They go around and spray
 down all the fancy greenery.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/qmza1bv8utlid9z/IMG_0244.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/ecvqb87fe50re94/IMG_0243.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0244.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0243.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 </content>
   </entry>
   
@@ -11765,7 +11985,7 @@ down all the fancy greenery.&lt;/p&gt;
     <link href="/shenzhen/2015/06/18/sz-adventure-12/"/>
     <updated>2015-06-18T00:00:00&#43;00:00</updated>
     <id>/shenzhen/2015/06/18/sz-adventure-12</id>
-    <content type="html">&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/90unrey3pm2fmft/engquer.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+    <content type="html">&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/engquer.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Inside the King Kredie Engineering Query room&lt;/p&gt;
 &lt;p&gt;On Day 9 I mentioned that we had submitted our boards for Engineering Queries,
 but I didn&amp;rsquo;t quite explain what those are.&lt;/p&gt;
@@ -11798,19 +12018,19 @@ more often as a custom connector, can be populated with components as well so ar
 technique to experiment with.&lt;/p&gt;
 &lt;p&gt;The process is pretty different from traditional PCB etching.&lt;/p&gt;
 &lt;p&gt;You start with a big roll of copper foil.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/bblzqgz89ygqe25/foil.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/foil.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Punch out a pattern using a big press.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/vm0nhnl0zgvgifu/cut.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/cut.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;The die looks like this:&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/mair9oscbir97ch/die.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/die.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Then you laminate it. The laminate sheet has also been punch cut appropriately.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/huupl28achi91lm/laminate.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/laminate.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 An iron is used to bond the plastic laminate to the copper/backing laminate.&lt;/p&gt;
 &lt;p&gt;Then you (optionally) silkscreen print on&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/s7dzg4g17f1qba1/silk.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/silk.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Alignment is not critical here.&lt;/p&gt;
 &lt;p&gt;Finished product:&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/b8jp50qy9ksxxxf/finished.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/finished.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 This flexpcb has a stiff copper trace inside of it as well for rigidity on that axis&lt;/p&gt;
 &lt;p&gt;Later on, these will need to be cut out/depanelized.&lt;/p&gt;
 </content>
@@ -11821,7 +12041,7 @@ This flexpcb has a stiff copper trace inside of it as well for rigidity on that 
     <link href="/shenzhen/2015/06/17/sz-adventure-11.3/"/>
     <updated>2015-06-17T00:00:00&#43;00:00</updated>
     <id>/shenzhen/2015/06/17/sz-adventure-11.3</id>
-    <content type="html">&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/uku47k5rpa0yndd/tea.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+    <content type="html">&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/tea.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;The printing press guys were really the best &amp;ndash; so good, they get three posts
 for one day!&lt;/p&gt;
 &lt;p&gt;Following our visit, they taught us how to do &amp;ndash; and appreciate &amp;ndash; the
@@ -11850,16 +12070,16 @@ generosity of everyone who made us so welcome there!&lt;/p&gt;
     <id>/shenzhen/2015/06/17/sz-adventure-11.2</id>
     <content type="html">&lt;p&gt;With the guys from the printing press we got lunch in the middle of our tour.&lt;/p&gt;
 &lt;p&gt;We went to this lovely restuarant by the sea that had really fantastic seafood.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/ux6lrbs6dpazdv7/restaurant.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/restaurant.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 The sea is that color from sediment&lt;/p&gt;
 &lt;p&gt;After lunch, we went to Shenzhen&amp;rsquo;s Opium war musuem and saw some of the
 exhibits.  It was really interesting to see the Chinese perspective on this
 era, and the museum itself was interesting architecturally.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/re9whccma38aa2f/thegang.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/thegang.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 The MIT Crew entering the museum&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/xl51f6s0lnrda3f/warroom.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/g8mm2umt8a67e3p/tig.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/eaerawd3m4tzhbc/zombies.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/warroom.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/tig.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/zombies.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 </content>
   </entry>
   
@@ -11887,12 +12107,10 @@ like 10,000 copies because it prints that many in about the time they can turn t
 &lt;p&gt;These big rotary machines are used to bind pages&lt;/p&gt;
 &lt;h2 id=&#34;special-requests&#34;&gt;Special Requests&lt;/h2&gt;
 &lt;p&gt;Printing presses &amp;ndash; or at least this very awesome one &amp;ndash; can accommodate a lot of special requests.&lt;/p&gt;
-&lt;p&gt;Here are a few examples of special processes&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
-Adding a bookmark&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
-Plastic window&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Adding a bookmark&lt;/li&gt;
+&lt;li&gt;Plastic window&lt;/li&gt;
+&lt;/ul&gt;
 </content>
   </entry>
   
@@ -11903,17 +12121,16 @@ Plastic window&lt;/p&gt;
     <id>/shenzhen/2015/06/15/sz-adventure-9</id>
     <content type="html">&lt;p&gt;Today we wrapped up our electrical changes to the orchard board. At the end of
 the day, we submitted our boards for Engineering Queries and price quotes.&lt;/p&gt;
-&lt;p&gt;I also added some sweet graphics to my board, this is what is will look like:&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://shenzhenadventure.files.wordpress.com/2015/06/boardtop.png?w=271&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://shenzhenadventure.files.wordpress.com/2015/06/boardbottom.png?w=261&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;I also added some sweet graphics to my board.&lt;/p&gt;
+&lt;!-- Private WordPress image: https://shenzhenadventure.files.wordpress.com/2015/06/boardtop.png?w=271 --&gt;
+&lt;!-- Private WordPress image: https://shenzhenadventure.files.wordpress.com/2015/06/boardbottom.png?w=261 --&gt;
 &lt;p&gt;One thing people often ask is how bad the pollution is&amp;hellip; Actually Shenzhen is
 basically a physically greener city than any other I&amp;rsquo;ve been to and the air is
 very clear. Of course, some days are better than others, today was particularly
 clear. What does suck is that everyone is smoking everywhere; that is probably
 worse for the air quality than other factors.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://shenzhenadventure.files.wordpress.com/2015/06/img_0080.jpg?w=300&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;Bonus office selfie from Hax:&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://shenzhenadventure.files.wordpress.com/2015/06/img_0079.jpg?w=225&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;!-- Private WordPress image: https://shenzhenadventure.files.wordpress.com/2015/06/img_0080.jpg?w=300 --&gt;
+&lt;!-- Private WordPress image: https://shenzhenadventure.files.wordpress.com/2015/06/img_0079.jpg?w=225 --&gt;
 &lt;p&gt;After work, we went out to dinner at Coco Park, the notorious clubbing part of
 Shenzhen. We didn&amp;rsquo;t go clubbing, but we went to a pretty western-menued bar
 &amp;amp; grill for beers and dinner.&lt;/p&gt;
@@ -11927,7 +12144,7 @@ Shenzhen. We didn&amp;rsquo;t go clubbing, but we went to a pretty western-menue
     <id>/shenzhen/2015/06/15/sz-adventure-9.1</id>
     <content type="html">&lt;p&gt;So you find yourself in China, and you want to go out in the evening. How can you be sure that your electronics aren&amp;rsquo;t tampered with?&lt;/p&gt;
 &lt;p&gt;Use tamper evident seals!&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/uo0cpvfybqm8j7m/glitter_sealed.jpeg?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/glitter_sealed.jpeg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Basically you go and buy a big plastic bin, tape over the edges,
 paint glitter nailpolish over the tape, and take a picture. You can&amp;rsquo;t get into the box without destroying the seals/re-aligning them perfectly.&lt;/p&gt;
 &lt;p&gt;&amp;ldquo;Reasonably Secure&amp;rdquo;&lt;/p&gt;
@@ -11956,7 +12173,7 @@ quick cups, some larger ones are placed on and left to sit for a few minutes.
 These ones really hurt! Actually, come to think of it most of the massage
 hurt&amp;hellip; Anyways, after cupping the remainder of the massage was fairly normal.
 My feet felt pretty fucking awesome afterwards, not bad for 65 RMB.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://shenzhenadventure.files.wordpress.com/2015/06/img_0077.jpg?w=225&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;!-- Private WordPress image: https://shenzhenadventure.files.wordpress.com/2015/06/img_0077.jpg?w=225 --&gt;
 </content>
   </entry>
   
@@ -11970,9 +12187,9 @@ My feet felt pretty fucking awesome afterwards, not bad for 65 RMB.&lt;/p&gt;
 &lt;blockquote&gt;Orchard is a low-power, multi-band radio-connected embedded computing solution. In other words, it&#39;s an IoT platform.
 Orchard is open source hardware and software.
 Orchard is also a supply chain solution. Derivatives of Orchard are meant to be prototyped easily and brought to volume manufacturing with less effort than typical. Unlike breadboard solutions like Arduino, Orchard is targeted toward prototyping through board spins. This is possible thanks to China&#39;s low-cost prototyping infrastructure. The effort to prototype is higher than a breadboard, but the on-ramp to scale production once you&#39;ve got your design finished is also less steep.&lt;/blockquote&gt;
-&lt;p&gt;Orchard is really cool, you can read more about it &lt;a href=&#34;http://www.kosagi.com/w/index.php?title=Orchard_Main_Page&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Orchard is really cool, you can read more about it &lt;a href=&#34;https://www.kosagi.com/w/index.php%3Ftitle%3DOrchard_Main_Page.html&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;My customization is adding a sensor chip called an APDS 9960. It&amp;rsquo;s a hell of a sensor: it can do ambient light, proximity, and gesture sensing baked into a tiny tiny package and communicates over I2C.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://shenzhenadventure.files.wordpress.com/2015/06/apds9960.png&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;!-- Private WordPress image: https://shenzhenadventure.files.wordpress.com/2015/06/apds9960.png --&gt;
 &lt;p&gt;Originally I was going to try to do a radio astronomy antenna on the board, so that you could chuck out a bunch of orchard boards in a field and make a radio telescope, but getting the RF engineering correct was going to be too difficult for the scope of the course and my background in said materials.&lt;/p&gt;
 </content>
   </entry>
@@ -12049,8 +12266,8 @@ very long pipeline, so they have to carfully balance the pipeline to prevent
 bottlenecks and keep throughput high. It takes multiple revisions to get it
 right. Apparently setting up such a line, from end to end, is 3-6 months. Each
 printer is also fully tested.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/h6z1g7u1eqbzhgh/IMG_0053.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/vi28mwp1lxy8buv/IMG_0055.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0053.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0055.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 </content>
   </entry>
   
@@ -12063,11 +12280,11 @@ printer is also fully tested.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Solder Paste Machine&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/uz87gw1hfqhuwjx/IMG_0040.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0040.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;SMT Machine&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/hlv509ncoejegyr/IMG_0043.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0043.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;Pick and Place&lt;/p&gt;
@@ -12076,16 +12293,16 @@ printer is also fully tested.&lt;/p&gt;
 &lt;p&gt;Inspection&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/rlg40ytvnwzhjyf/IMG_0046.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/09yxcxwh99cnuy9/screen.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0046.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/screen.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Touch up&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/2op0w8yqc2ral4j/IMG_0047.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0047.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Solder machine ( a pool of solder grazes the board)&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/9nrt7zu5jbqkvdh/IMG_0049.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0049.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 </content>
   </entry>
   
@@ -12095,28 +12312,28 @@ printer is also fully tested.&lt;/p&gt;
     <updated>2015-06-10T00:00:00&#43;00:00</updated>
     <id>/shenzhen/2015/06/10/sz-adventure-4.4</id>
     <content type="html">&lt;p&gt;First they hand check the design to conform with their capabilities. They will make minor changes if necessary.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/j4il6h2m1w3e6c1/IMG_0038.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0038.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Next they drill out any holes needed in the boards. They very frequently check the bit quality, and bits are only used for 3000 holes before being swapped out.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/j1901rd3d1di9j3/holes.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/holes.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;&lt;/p&gt;
 &lt;p&gt;Next they do some electroplating stages&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/0yxdwm3oeekmb14/dip.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/dip.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;&lt;/p&gt;
 &lt;p&gt;Here they do the photo chemical processing steps that are light sensitive&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/xs2m11p80pjqywv/IMG_0034.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0034.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Then they do silkscreening (I&amp;rsquo;m missing a picture of this&amp;hellip;)&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/0tvj1gpxcdy4f9o/IMG_0027.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0027.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Next is depanelization, or cutting out the individual boards from the panel.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/3g8enfn3aixzio2/IMG_0025.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0025.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Finished boards&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/wc6k185fml34nqi/IMG_0028.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0028.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Next they have Quality Control:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Chemical checks that boards have the correct properties&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/x6la9qn3a2yndru/IMG_0032.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0032.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Inspecting the boards quality visually, they cut out a chunk of board, encase it in resin and then grind it down to the edge&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/cqpi9xtx3wacs9x/IMG_0031.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0031.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;They also digitally check every single board for continuity/impedance.  This machine essentially has two needles it touches between each point to test,&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/jgfp1zp2uqg68we/tester2.gif?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;video class=&#34;center-image&#34; style=&#34;max-width:100%&#34; src=&#34;/public/img/shenzhen/tester2.mp4&#34; muted autoplay loop playsinline controls&gt;&lt;/video&gt;&lt;/p&gt;
 </content>
   </entry>
   
@@ -12142,16 +12359,16 @@ cuts out the design layer by layer by blasting away the steel and copper.&lt;/p&
     <updated>2015-06-10T00:00:00&#43;00:00</updated>
     <id>/shenzhen/2015/06/10/sz-adventure-4.2</id>
     <content type="html">&lt;p&gt;This was fun! At the injection molder they had a massive pile of not being run molds&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/hj1nb7x8d7s7ugo/IMG_0015.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0015.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;and about 20 machines which were cranking out parts. We got to see our mold for the class pried apart which was cool.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/llkyy6q9898izvm/IMG_0017.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0017.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;&lt;/p&gt;
 &lt;p&gt;Molds are super complicated; I didn&amp;rsquo;t have an appreciation for how hard they are to make before.&lt;/p&gt;
 &lt;p&gt;Here&amp;rsquo;s a run down:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Tolerances are ridiculous. They need to be airtight metal with no gaskets so that the plastics don&amp;rsquo;t leak&lt;/li&gt;
 &lt;li&gt;For nice looking parts, the molds need to be basically mirror finish.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src=&#34;https://www.dropbox.com/s/ciab2zcmuppm1vx/IMG_0018.JPG?raw=1&#34; alt=&#34;&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;/public/img/shenzhen/img_0018.jpg&#34; alt=&#34;&#34;&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Molds can be made from Aluminium for lower cost but they basically don&amp;rsquo;t do it in China because Steel is cheap enough there.&lt;/li&gt;
 &lt;li&gt;A mold will run about $5000-$10000 USD for a reasonably sized design, and can do about 500,000 casts. This is mostly the price of the steel&lt;/li&gt;
@@ -12170,12 +12387,12 @@ cuts out the design layer by layer by blasting away the steel and copper.&lt;/p&
     <content type="html">&lt;p&gt;Today (Day 4) was awesome, we toured various manufacturers to see the &amp;ldquo;end to
 end&amp;rdquo; development of a device. I&amp;rsquo;ve broken out the blogposts on each factory separately.&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;/2015/06/10/sz-adventure-4.2/&#34;&gt;Injection Molding&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;/2015/06/10/sz-adventure-4.3/&#34;&gt;Injection Mold Factory&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;/2015/06/10/sz-adventure-4.4/&#34;&gt;PCB Factory&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;/2015/06/10/sz-adventure-4.5/&#34;&gt;Automated SMT/Board Population&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;/2015/06/10/sz-adventure-4.6/&#34;&gt;Assembly Line&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;/2015/06/10/sz-adventure-4.7/&#34;&gt;Toy Prototyping Shop&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;/shenzhen/2015/06/10/sz-adventure-4.2/&#34;&gt;Injection Molding&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;/shenzhen/2015/06/10/sz-adventure-4.3/&#34;&gt;Injection Mold Factory&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;/shenzhen/2015/06/10/sz-adventure-4.4/&#34;&gt;PCB Factory&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;/shenzhen/2015/06/10/sz-adventure-4.5/&#34;&gt;Automated SMT/Board Population&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;/shenzhen/2015/06/10/sz-adventure-4.6/&#34;&gt;Assembly Line&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;/shenzhen/2015/06/10/sz-adventure-4.7/&#34;&gt;Toy Prototyping Shop&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;strong&gt;Lunch:&lt;/strong&gt;
 We went out to lunch with some of the guys from one of the factories to a local
@@ -12261,9 +12478,9 @@ other things.  I don&amp;rsquo;t think words can do the next part justice.&lt;/p
 &lt;p&gt;The electronics markets in Shenzhen are insane. There a skyscrapers on which
 each floor is filled with vendors hawking components. The scale is enormous,
 and the prices are dirt cheap.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/y0jymdoq4mrgyfa/IMG_0010.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0010.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 One floor…&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/6zeg8yehru2yxaz/IMG_0011.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0011.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Two floor, red floor, blue floor…&lt;/p&gt;
 &lt;p&gt;Reels of 10,000 components can be had for less than it would cost to buy 5 of
 them at Radio Shack. There are also these incredible &amp;ldquo;recycling&amp;rdquo; markets which
@@ -12279,7 +12496,7 @@ seem to not have seen them either. For instance, I picked up (along with
 several of the other students) the miniature iPhone which runs full android,
 has 3g, and works quite well except for the fact that it is tiny as hell but
 locals were just as amused as we all were at them.&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;&lt;img src=&#34;https://www.dropbox.com/s/ke4j5zen5dafzdb/IMG_0014.JPG?raw=1&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
+&lt;p class=&#34;caption&#34;&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/public/img/shenzhen/img_0014.jpg&#34; alt=&#34;&#34; class=&#34;center-image&#34; /&gt;
 Tiny phone, but runs full android and has 3g!&lt;/p&gt;
 &lt;p&gt;Following the tour of the markets, we went back to the hackerspace, did our
 errand (getting access cards), and then headed over to dinner with everyone

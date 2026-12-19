@@ -1,24 +1,22 @@
 <!DOCTYPE html>
 <html lang="en-us">
     <head>
-  <title> BIP-119 CheckTemplateVerify &middot; Jeremy Rubin </title>
+  <title> BIP 119 · CheckTemplateVerify &middot; Jeremy Rubin </title>
   <link href="https://gmpg.org/xfn/11" rel="profile">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta http-equiv="content-type" content="text/html; charset=utf-8">
 
   
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#c08a3a">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#f8f5ed">
+  <meta name="color-scheme" content="light">
 
   
   <link rel="stylesheet" href="/public/css/syntax.css">
-  <link rel="stylesheet" href="/public/font-awesome-4.5.0/css/font-awesome.min.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="/public/css/jr-2026.css">
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  
 
   
   <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/public/apple-touch-icon-144-precomposed.png">
@@ -34,7 +32,7 @@
   <meta name="description" content="Covenants are restrictions on how a coin may be spent beyond key ownership. Covenants can be useful to construct smart contracts. As covenants are complex to...">
   <meta name="author" content="Jeremy Rubin">
   <meta name="robots" content="index, follow">
-  <meta property="og:title" content="BIP-119 CheckTemplateVerify - Jeremy Rubin">
+  <meta property="og:title" content="BIP 119 · CheckTemplateVerify - Jeremy Rubin">
   <meta property="og:description" content="Covenants are restrictions on how a coin may be spent beyond key ownership. Covenants can be useful to construct smart contracts. As covenants are complex to...">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://rubin.io/projects/bip-119/">
@@ -71,37 +69,73 @@
         <a class="skip-link" href="#main">Skip to content</a>
         <header class="site-header">
     <div class="header-inner">
-        <div class="brand">
-            <a class="brand-mark" href="/">JR</a>
-            <div class="brand-text">
-                <a class="brand-name" href="/">Jeremy Rubin</a>
-                <span class="brand-tagline">Bitcoin research, smart contracts, and applied cryptography.</span>
+        <div class="masthead">
+            <span class="imprint">Bitcoin protocol<br> &amp; applied cryptography</span>
+            <a class="brand" href="/">Jeremy Rubin</a>
+            <div class="site-actions">
+                <a href="/public/pdfs/resume.pdf">Résumé ↗</a>
+                <a href="https://twitter.com/JeremyRubin">Twitter ↗</a>
             </div>
         </div>
-        <nav class="site-nav">
-            <a class="nav-link" href="/">Home</a>
-            <a class="nav-link" href="/blog/">Blog</a>
-            <a class="nav-link" href="/talks/">Talks</a>
-            <a class="nav-link" href="/projects/">Projects</a>
-            <a class="nav-link" href="/archive/">Site Index</a>
+        <nav class="site-nav" aria-label="Main">
+            
+            
+            
+                
+                
+                
+                <a class="nav-link" href="/">Home</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/blog/">Blog</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/publications/">Publications</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/talks/">Talks</a>
+            
+                
+                
+                
+                    
+                
+                <a class="nav-link" href="/projects/" aria-current="location">Projects</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/about/">About</a>
+            
+            <button hidden class="search-open" aria-label="Search site" aria-haspopup="dialog">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+                <span>Search</span><kbd>⌘ K</kbd>
+            </button>
         </nav>
-        <div class="site-actions">
-            <a class="icon-button" href="/public/pdfs/resume.pdf" aria-label="Resume">
-                <i class="fa fa-file-text-o" aria-hidden="true"></i>
-            </a>
-            <a class="icon-button" href="https://twitter.com/JeremyRubin" aria-label="Twitter">
-                <i class="fa fa-twitter" aria-hidden="true"></i>
-            </a>
-        </div>
     </div>
 </header>
+<dialog id="search" aria-label="Site search">
+    <div class="search-bar">
+        <input type="search" aria-label="Search the site" placeholder="Search articles, talks, projects…" autofocus>
+        <button type="button" aria-label="Close search">×</button>
+    </div>
+    <p role="status"></p>
+    <div class="search-results"></div>
+</dialog>
+<script defer src="/public/search.js"></script>
 
         <main id="main" class="content container">
             
 
 <article class="post">
   <header class="post-header">
-    <h1 class="post-title">BIP-119 CheckTemplateVerify</h1>
+    <h1 class="post-title">BIP 119 · CheckTemplateVerify</h1>
     <p class="post-subtitle">Simple covenants for Bitcoin</p>
     
     <span class="post-date">June 01, 2019</span>
@@ -110,18 +144,40 @@
     <p>Covenants are restrictions on how a coin may be spent beyond key ownership. Covenants can be useful to construct smart contracts. As covenants are complex to implement and risk of introducing fungibility discriminants they have not been seriously considered for inclusion in Bitcoin.</p>
 <p>This BIP introduces a simple covenant called a <em>template</em> which enables a limited set of highly valuable use cases without significant risk.</p>
 <p>The new opcode has applications for transaction congestion control and payment channel instantiation, among others.</p>
-<p><a href="https://utxos.org">Learn more</a>&hellip;</p>
+<p><a href="https://utxos.org">Learn more at UTXOS.org</a></p>
+<p>I began working on this proposal in 2019. It received BIP number 119 in January 2020. See the <a href="https://utxos.org/alternatives/">alternative designs</a>, <a href="https://github.com/JeremyRubin/bitcoin/tree/checktemplateverify-feb1-workshop">workshop branch</a>, and <a href="/projects/sapio/">Sapio project</a>.</p>
 
+    <p><a href="https://github.com/bitcoin/bips/blob/master/bip-0119.mediawiki">Read the draft specification ↗</a></p>
   </div>
   
+  
+  
+  
 </article>
+
+  
+  
+  
+    <aside class="related">
+      <h3>Further reading</h3>
+      <ul class="related-posts">
+        <li><a href="/talks/2025/04/21/opnext-opcodes/">CTV, CSFS and Bitcoin Opcodes</a> <small>2025</small></li><li><a href="/talks/2025/03/18/ctv-csfs/">CTV/CSFS: Is This Bitcoin’s Next Upgrade?</a> <small>2025</small></li><li><a href="/projects/bip-348/">BIP 348 · CHECKSIGFROMSTACK</a> <small>2024</small></li>
+      </ul>
+    </aside>
+  
+
 
 
         </main>
         <footer class="site-footer">
             <div class="footer-inner">
                 <p>&copy; 2011-2026 Jeremy Rubin. All rights reserved.</p>
-                <a href="/atom.xml">RSS</a>
+                <nav class="topics" aria-label="More links">
+                    <a href="/archive/">Site Index</a>
+                    <a href="/collections/">Collections</a>
+                    <a href="https://github.com/JeremyRubin">GitHub</a>
+                    <a href="/atom.xml">RSS</a>
+                </nav>
             </div>
         </footer>
     </body>

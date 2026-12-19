@@ -8,17 +8,15 @@
 
   
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#c08a3a">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#f8f5ed">
+  <meta name="color-scheme" content="light">
 
   
   <link rel="stylesheet" href="/public/css/syntax.css">
-  <link rel="stylesheet" href="/public/font-awesome-4.5.0/css/font-awesome.min.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="/public/css/jr-2026.css">
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  
 
   
   <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/public/apple-touch-icon-144-precomposed.png">
@@ -71,30 +69,68 @@
         <a class="skip-link" href="#main">Skip to content</a>
         <header class="site-header">
     <div class="header-inner">
-        <div class="brand">
-            <a class="brand-mark" href="/">JR</a>
-            <div class="brand-text">
-                <a class="brand-name" href="/">Jeremy Rubin</a>
-                <span class="brand-tagline">Bitcoin research, smart contracts, and applied cryptography.</span>
+        <div class="masthead">
+            <span class="imprint">Bitcoin protocol<br> &amp; applied cryptography</span>
+            <a class="brand" href="/">Jeremy Rubin</a>
+            <div class="site-actions">
+                <a href="/public/pdfs/resume.pdf">Résumé ↗</a>
+                <a href="https://twitter.com/JeremyRubin">Twitter ↗</a>
             </div>
         </div>
-        <nav class="site-nav">
-            <a class="nav-link" href="/">Home</a>
-            <a class="nav-link" href="/blog/">Blog</a>
-            <a class="nav-link" href="/talks/">Talks</a>
-            <a class="nav-link" href="/projects/">Projects</a>
-            <a class="nav-link" href="/archive/">Site Index</a>
+        <nav class="site-nav" aria-label="Main">
+            
+            
+                
+            
+            
+                
+                
+                
+                <a class="nav-link" href="/">Home</a>
+            
+                
+                
+                
+                    
+                
+                <a class="nav-link" href="/blog/" aria-current="location">Blog</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/publications/">Publications</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/talks/">Talks</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/projects/">Projects</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/about/">About</a>
+            
+            <button hidden class="search-open" aria-label="Search site" aria-haspopup="dialog">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+                <span>Search</span><kbd>⌘ K</kbd>
+            </button>
         </nav>
-        <div class="site-actions">
-            <a class="icon-button" href="/public/pdfs/resume.pdf" aria-label="Resume">
-                <i class="fa fa-file-text-o" aria-hidden="true"></i>
-            </a>
-            <a class="icon-button" href="https://twitter.com/JeremyRubin" aria-label="Twitter">
-                <i class="fa fa-twitter" aria-hidden="true"></i>
-            </a>
-        </div>
     </div>
 </header>
+<dialog id="search" aria-label="Site search">
+    <div class="search-bar">
+        <input type="search" aria-label="Search the site" placeholder="Search articles, talks, projects…" autofocus>
+        <button type="button" aria-label="Close search">×</button>
+    </div>
+    <p role="status"></p>
+    <div class="search-results"></div>
+</dialog>
+<script defer src="/public/search.js"></script>
 
         <main id="main" class="content container">
             
@@ -106,369 +142,204 @@
           <h2 class="section-title">Advent 2021</h2>
         
       </div>
-      <p>A daily series from 2021, collected here in order.</p>
+      <p><img src="/public/img/bitcoin/advent/holidaycard.png" alt="Rubin’s Bitcoin Advent Calendar holiday card with Jeremy in a star field"></p>
+<p>A daily series from 2021, collected here in order.</p>
 
       
-        
-        
-        
-          
-        
-        <div class="content-list">
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/11/28/advent-1/">Day 1: Rubin&#39;s Bitcoin Advent Calendar</a></h3>
-              
-                
-              
-              
-                <div class="meta">November 28, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/11/29/advent-2/">Pillars of Bitcoin: Scalability</a></h3>
-              
-                <div class="meta">Day 2: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">November 29, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/11/30/advent-3/">Pillars of Bitcoin: Self Custody</a></h3>
-              
-                <div class="meta">Day 3: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">November 30, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/01/advent-4/">Pillars of Bitcoin: Decentralization</a></h3>
-              
-                <div class="meta">Day 4: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 01, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/02/advent-5/">Pillars of Bitcoin: Privacy</a></h3>
-              
-                <div class="meta">Day 5: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 02, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/03/advent-6/">What&#39;s Smart about Smart Contracts: Bitcoin Maxi Edition</a></h3>
-              
-                <div class="meta">Day 6: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 03, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/04/advent-7/">Review of Smart Contract Concepts for Bitcoin</a></h3>
-              
-                <div class="meta">Day 7: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 04, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/05/advent-8/">Contracting Primitives and Upgrades to Bitcoin</a></h3>
-              
-                <div class="meta">Day 8: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 05, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/06/advent-9/">Sapio Primer</a></h3>
-              
-                <div class="meta">Day 9: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 06, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/07/advent-10/">Building Vaults on Bitcoin</a></h3>
-              
-                <div class="meta">Day 10: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 07, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/08/advent-11/">Inheritence Schemes for Bitcoin</a></h3>
-              
-                <div class="meta">Day 11: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 08, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/09/advent-12/">Congestion Control</a></h3>
-              
-                <div class="meta">Day 12: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 09, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/10/advent-13/">Payment Pools / Coin Pools</a></h3>
-              
-                <div class="meta">Day 13: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 10, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/11/advent-14/">Payment Channels in a CTV&#43;Sapio World</a></h3>
-              
-                <div class="meta">Day 14: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 11, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/12/advent-15/">Decentralized Coordination Free Mining Pools</a></h3>
-              
-                <div class="meta">Day 15: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 12, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/13/advent-16/">Composability in Sapio Contracts</a></h3>
-              
-                <div class="meta">Day 16: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 13, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/14/advent-17/">A Defense of Having Fun (and maybe staying poor)</a></h3>
-              
-                <div class="meta">Day 17: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 14, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/15/advent-18/">Sapio Studio Payment Pool Walkthrough</a></h3>
-              
-                <div class="meta">Day 18: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 15, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/16/advent-19/">Part One: Implementing NFTs in Sapio</a></h3>
-              
-                <div class="meta">Day 19: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 16, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/17/advent-20/">Oracles, Bonds, and Attestation Chains</a></h3>
-              
-                <div class="meta">Day 20: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 17, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/18/advent-21/">Packaging Sapio Applications</a></h3>
-              
-                <div class="meta">Day 21: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 18, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/19/advent-22/">NFTs Part Two: Auctions, Royalties, Mints, Generative, Game Items</a></h3>
-              
-                <div class="meta">Day 22: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 19, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/20/advent-23/">Derivatives and Options For Bitcoin</a></h3>
-              
-                <div class="meta">Day 23: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 20, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/21/advent-24/">POWSWAP: Oracle Free Bitcoin Hashrate Derivatives</a></h3>
-              
-                <div class="meta">Day 24: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 21, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/22/advent-25/">Decentralized Autonomous Organizations (DAOs) Will Save Bitcoin</a></h3>
-              
-                <div class="meta">Day 25: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 22, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/23/advent-26/">The History and Future of Sapio</a></h3>
-              
-                <div class="meta">Day 26: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 23, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-            <article class="content-item">
-              <h3><a href="/bitcoin/2021/12/24/advent-27/">RoadMap or Load o&#39; Crap?</a></h3>
-              
-                <div class="meta">Day 27: Rubin&#39;s Bitcoin Advent Calendar</div>
-              
-              
-                <div class="meta">December 24, 2021</div>
-                
-                  
-                
-              
-            </article>
-          
-        </div>
-        
+      
+        <ol class="chapters advent21">
+  
+    <li><a href="/bitcoin/2021/11/28/advent-1/">
+      
+        <span class="meta">Day 1</span>
+      
+      Rubin&#39;s Bitcoin Advent Calendar
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/11/29/advent-2/">
+      
+        <span class="meta">Day 2</span>
+      
+      Pillars of Bitcoin: Scalability
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/11/30/advent-3/">
+      
+        <span class="meta">Day 3</span>
+      
+      Pillars of Bitcoin: Self Custody
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/01/advent-4/">
+      
+        <span class="meta">Day 4</span>
+      
+      Pillars of Bitcoin: Decentralization
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/02/advent-5/">
+      
+        <span class="meta">Day 5</span>
+      
+      Pillars of Bitcoin: Privacy
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/03/advent-6/">
+      
+        <span class="meta">Day 6</span>
+      
+      What&#39;s Smart about Smart Contracts: Bitcoin Maxi Edition
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/04/advent-7/">
+      
+        <span class="meta">Day 7</span>
+      
+      Review of Smart Contract Concepts for Bitcoin
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/05/advent-8/">
+      
+        <span class="meta">Day 8</span>
+      
+      Contracting Primitives and Upgrades to Bitcoin
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/06/advent-9/">
+      
+        <span class="meta">Day 9</span>
+      
+      Sapio Primer
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/07/advent-10/">
+      
+        <span class="meta">Day 10</span>
+      
+      Building Vaults on Bitcoin
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/08/advent-11/">
+      
+        <span class="meta">Day 11</span>
+      
+      Inheritence Schemes for Bitcoin
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/09/advent-12/">
+      
+        <span class="meta">Day 12</span>
+      
+      Congestion Control
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/10/advent-13/">
+      
+        <span class="meta">Day 13</span>
+      
+      Payment Pools / Coin Pools
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/11/advent-14/">
+      
+        <span class="meta">Day 14</span>
+      
+      Payment Channels in a CTV&#43;Sapio World
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/12/advent-15/">
+      
+        <span class="meta">Day 15</span>
+      
+      Decentralized Coordination Free Mining Pools
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/13/advent-16/">
+      
+        <span class="meta">Day 16</span>
+      
+      Composability in Sapio Contracts
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/14/advent-17/">
+      
+        <span class="meta">Day 17</span>
+      
+      A Defense of Having Fun (and maybe staying poor)
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/15/advent-18/">
+      
+        <span class="meta">Day 18</span>
+      
+      Sapio Studio Payment Pool Walkthrough
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/16/advent-19/">
+      
+        <span class="meta">Day 19</span>
+      
+      Part One: Implementing NFTs in Sapio
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/17/advent-20/">
+      
+        <span class="meta">Day 20</span>
+      
+      Oracles, Bonds, and Attestation Chains
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/18/advent-21/">
+      
+        <span class="meta">Day 21</span>
+      
+      Packaging Sapio Applications
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/19/advent-22/">
+      
+        <span class="meta">Day 22</span>
+      
+      NFTs Part Two: Auctions, Royalties, Mints, Generative, Game Items
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/20/advent-23/">
+      
+        <span class="meta">Day 23</span>
+      
+      Derivatives and Options For Bitcoin
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/21/advent-24/">
+      
+        <span class="meta">Day 24</span>
+      
+      POWSWAP: Oracle Free Bitcoin Hashrate Derivatives
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/22/advent-25/">
+      
+        <span class="meta">Day 25</span>
+      
+      Decentralized Autonomous Organizations (DAOs) Will Save Bitcoin
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/23/advent-26/">
+      
+        <span class="meta">Day 26</span>
+      
+      The History and Future of Sapio
+    </a></li>
+  
+    <li><a href="/bitcoin/2021/12/24/advent-27/">
+      
+        <span class="meta">Day 27</span>
+      
+      RoadMap or Load o&#39; Crap?
+    </a></li>
+  
+</ol>
+
       
     </section>
   </div>
@@ -478,7 +349,12 @@
         <footer class="site-footer">
             <div class="footer-inner">
                 <p>&copy; 2011-2026 Jeremy Rubin. All rights reserved.</p>
-                <a href="/atom.xml">RSS</a>
+                <nav class="topics" aria-label="More links">
+                    <a href="/archive/">Site Index</a>
+                    <a href="/collections/">Collections</a>
+                    <a href="https://github.com/JeremyRubin">GitHub</a>
+                    <a href="/atom.xml">RSS</a>
+                </nav>
             </div>
         </footer>
     </body>

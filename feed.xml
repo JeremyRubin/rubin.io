@@ -10,20 +10,6 @@
   
   
   <entry>
-    <title type="html"></title>
-    <link href="https://rubin.io/talks/2026/12/18/2020-01-30-chaincode-3/" rel="alternate" type="text/html" title=""/>
-    <published>2026-12-18T20:38:06&#43;00:00</published>
-    <updated>2026-12-18T20:38:06&#43;00:00</updated>
-    <id>https://rubin.io/talks/2026/12/18/2020-01-30-chaincode-3</id>
-    <content type="html" xml:base="https://rubin.io/talks/2026/12/18/2020-01-30-chaincode-3/">&lt;iframe src=&#34;https://anchor.fm/chaincode/embed/episodes/Jeremy-Rubin-and-CHECKTEMPLATEVERIFY---Episode-3-eahnt3/a-a1cotkp&#34; height=&#34;102px&#34; width=&#34;400px&#34; frameborder=&#34;0&#34; scrolling=&#34;no&#34;&gt;&lt;/iframe&gt;
-</content>
-    <author><name>Jeremy Rubin</name></author>
-    <category term="talks"/>
-    
-  </entry>
-  
-  
-  <entry>
     <title type="html">SHRINCS, wallet behavior and block capacity</title>
     <link href="https://rubin.io/bitcoin/2026/12/18/shrincs-wallet-behavior/" rel="alternate" type="text/html" title="SHRINCS, wallet behavior and block capacity"/>
     <published>2026-12-18T00:00:00&#43;00:00</published>
@@ -811,6 +797,101 @@
   
   
   <entry>
+    <title type="html">Post-Quantum Signatures for Bitcoin</title>
+    <link href="https://rubin.io/talks/2026/07/07/optech-412/" rel="alternate" type="text/html" title="Post-Quantum Signatures for Bitcoin"/>
+    <published>2026-07-07T00:00:00&#43;00:00</published>
+    <updated>2026-07-07T00:00:00&#43;00:00</updated>
+    <id>https://rubin.io/talks/2026/07/07/optech-412</id>
+    <content type="html" xml:base="https://rubin.io/talks/2026/07/07/optech-412/"></content>
+    <author><name>Jeremy Rubin</name></author>
+    <category term="talks"/>
+    
+  </entry>
+  
+  
+  <entry>
+    <title type="html">Char: The Infrastructure Bet Underneath Every Bitcoin L2</title>
+    <link href="https://rubin.io/talks/2026/06/01/char-infrastructure/" rel="alternate" type="text/html" title="Char: The Infrastructure Bet Underneath Every Bitcoin L2"/>
+    <published>2026-06-01T00:00:00&#43;00:00</published>
+    <updated>2026-06-01T00:00:00&#43;00:00</updated>
+    <id>https://rubin.io/talks/2026/06/01/char-infrastructure</id>
+    <content type="html" xml:base="https://rubin.io/talks/2026/06/01/char-infrastructure/">&lt;iframe style=&#34;width:100%;aspect-ratio:16/9;border:0&#34; src=&#34;https://www.youtube-nocookie.com/embed/OygF8WKnMg8&#34; title=&#34;Char: The Infrastructure Bet Underneath Every Bitcoin L2&#34; loading=&#34;lazy&#34; allowfullscreen&gt;&lt;/iframe&gt;
+</content>
+    <author><name>Jeremy Rubin</name></author>
+    <category term="talks"/>
+    
+  </entry>
+  
+  
+  <entry>
+    <title type="html">WTF Is Char?</title>
+    <link href="https://rubin.io/talks/2026/05/19/wtf-is-char/" rel="alternate" type="text/html" title="WTF Is Char?"/>
+    <published>2026-05-19T00:00:00&#43;00:00</published>
+    <updated>2026-05-19T00:00:00&#43;00:00</updated>
+    <id>https://rubin.io/talks/2026/05/19/wtf-is-char</id>
+    <content type="html" xml:base="https://rubin.io/talks/2026/05/19/wtf-is-char/">&lt;iframe style=&#34;width:100%;aspect-ratio:16/9;border:0&#34; src=&#34;https://www.youtube-nocookie.com/embed/LMPRkPA-Cw0&#34; title=&#34;WTF Is Char?&#34; loading=&#34;lazy&#34; allowfullscreen&gt;&lt;/iframe&gt;
+</content>
+    <author><name>Jeremy Rubin</name></author>
+    <category term="talks"/>
+    
+  </entry>
+  
+  
+  <entry>
+    <title type="html">CTV, Char &amp;amp; Building on Bitcoin</title>
+    <link href="https://rubin.io/talks/2026/05/06/bitcoin-takeover/" rel="alternate" type="text/html" title="CTV, Char &amp; Building on Bitcoin"/>
+    <published>2026-05-06T00:00:00&#43;00:00</published>
+    <updated>2026-05-06T00:00:00&#43;00:00</updated>
+    <id>https://rubin.io/talks/2026/05/06/bitcoin-takeover</id>
+    <content type="html" xml:base="https://rubin.io/talks/2026/05/06/bitcoin-takeover/">&lt;iframe style=&#34;width:100%;aspect-ratio:16/9;border:0&#34; src=&#34;https://www.youtube-nocookie.com/embed/6iAEk34ojKg&#34; title=&#34;CTV, Char &amp;amp; Building on Bitcoin&#34; loading=&#34;lazy&#34; allowfullscreen&gt;&lt;/iframe&gt;
+</content>
+    <author><name>Jeremy Rubin</name></author>
+    <category term="talks"/>
+    
+  </entry>
+  
+  
+  <entry>
+    <title type="html">The Rubin Review: What Bitcoin Must Fix in 2026</title>
+    <link href="https://rubin.io/talks/2026/01/07/rubin-review/" rel="alternate" type="text/html" title="The Rubin Review: What Bitcoin Must Fix in 2026"/>
+    <published>2026-01-07T00:00:00&#43;00:00</published>
+    <updated>2026-01-07T00:00:00&#43;00:00</updated>
+    <id>https://rubin.io/talks/2026/01/07/rubin-review</id>
+    <content type="html" xml:base="https://rubin.io/talks/2026/01/07/rubin-review/">&lt;iframe style=&#34;width:100%;aspect-ratio:16/9;border:0&#34; src=&#34;https://www.youtube-nocookie.com/embed/IOAummgnSUE&#34; title=&#34;The Rubin Review: What Bitcoin Must Fix in 2026&#34; loading=&#34;lazy&#34; allowfullscreen&gt;&lt;/iframe&gt;
+</content>
+    <author><name>Jeremy Rubin</name></author>
+    <category term="talks"/>
+    
+  </entry>
+  
+  
+  <entry>
+    <title type="html">Tapscript, OP_TWEAKADD and Simplicity</title>
+    <link href="https://rubin.io/talks/2025/09/09/optech-370/" rel="alternate" type="text/html" title="Tapscript, OP_TWEAKADD and Simplicity"/>
+    <published>2025-09-09T00:00:00&#43;00:00</published>
+    <updated>2025-09-09T00:00:00&#43;00:00</updated>
+    <id>https://rubin.io/talks/2025/09/09/optech-370</id>
+    <content type="html" xml:base="https://rubin.io/talks/2025/09/09/optech-370/"></content>
+    <author><name>Jeremy Rubin</name></author>
+    <category term="talks"/>
+    
+  </entry>
+  
+  
+  <entry>
+    <title type="html">Bitcoin Has Stockholm Syndrome</title>
+    <link href="https://rubin.io/talks/2025/06/18/stockholm-syndrome/" rel="alternate" type="text/html" title="Bitcoin Has Stockholm Syndrome"/>
+    <published>2025-06-18T00:00:00&#43;00:00</published>
+    <updated>2025-06-18T00:00:00&#43;00:00</updated>
+    <id>https://rubin.io/talks/2025/06/18/stockholm-syndrome</id>
+    <content type="html" xml:base="https://rubin.io/talks/2025/06/18/stockholm-syndrome/"></content>
+    <author><name>Jeremy Rubin</name></author>
+    <category term="talks"/>
+    
+  </entry>
+  
+  
+  <entry>
     <title type="html">Grokking DelBrag: Out-of-Band On-Chain Fraud Proofs through Circuit Garbling @ Bitcoin&#43;&#43; Austin</title>
     <link href="https://rubin.io/bitcoin/2025/05/04/delbrag-talk/" rel="alternate" type="text/html" title="Grokking DelBrag: Out-of-Band On-Chain Fraud Proofs through Circuit Garbling @ Bitcoin&#43;&#43; Austin"/>
     <published>2025-05-04T00:00:00&#43;00:00</published>
@@ -823,518 +904,6 @@
     <author><name>Jeremy Rubin</name></author>
     <category term="bitcoin"/>
     <summary type="html">My talk at Bitcoin&#43;&#43; on how DelBrag protocols work, including detailed schematics and timing analysis.</summary>
-  </entry>
-  
-  
-  <entry>
-    <title type="html">Delbrag</title>
-    <link href="https://rubin.io/bitcoin/2025/04/04/delbrag/" rel="alternate" type="text/html" title="Delbrag"/>
-    <published>2025-04-04T00:00:00&#43;00:00</published>
-    <updated>2025-04-04T00:00:00&#43;00:00</updated>
-    <id>https://rubin.io/bitcoin/2025/04/04/delbrag</id>
-    <content type="html" xml:base="https://rubin.io/bitcoin/2025/04/04/delbrag/">&lt;p&gt;Delbrag is a paper explaining how garbled circuits can be applied to make BitVM style constructs fraud proofs substantially more efficient, at the cost of increased out-of-band information exchange.&lt;/p&gt;
-&lt;p&gt;Delbrag was originally authored in November, 2024, but wasn&amp;rsquo;t published sooner as the author procrastinated.&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;/public/pdfs/delbrag.pdf&#34;&gt;Read the full paper.&lt;/a&gt;&lt;/p&gt;
-</content>
-    <author><name>Jeremy Rubin</name></author>
-    <category term="bitcoin"/>
-    <summary type="html">Delbrag is a paper explaining how garbled circuits can be applied to make BitVM style constructs fraud proofs substantially more efficient, at the cost of increased out-of-band information exchange.</summary>
-  </entry>
-  
-  
-  <entry>
-    <title type="html">Taproot Denial of Service Bug</title>
-    <link href="https://rubin.io/bitcoin/2025/03/11/core-vuln-taproot-dos/" rel="alternate" type="text/html" title="Taproot Denial of Service Bug"/>
-    <published>2025-03-11T00:00:00&#43;00:00</published>
-    <updated>2025-03-11T00:00:00&#43;00:00</updated>
-    <id>https://rubin.io/bitcoin/2025/03/11/core-vuln-taproot-dos</id>
-    <content type="html" xml:base="https://rubin.io/bitcoin/2025/03/11/core-vuln-taproot-dos/">&lt;p&gt;TL;DR: Taproot&amp;rsquo;s sighash implementation could cause blocks to take 60s or more to validate with specially crafted standard transactions. The patch adds a new cache during validation.&lt;/p&gt;
-&lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th&gt;&lt;/th&gt;
-          &lt;th&gt;&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td&gt;patch:&lt;/td&gt;
-          &lt;td&gt;https://github.com/bitcoin/bitcoin/pull/24105&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;Patched:&lt;/td&gt;
-          &lt;td&gt;24.x, 23.x.&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;Unpatched:&lt;/td&gt;
-          &lt;td&gt;22.x&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;I discovered this vulnerability while addressing feedback on BIP-119 (CTV) regarding its denial of service risk mitigations.&lt;/p&gt;
-&lt;p&gt;During the comparison of BIPs&amp;rsquo; text on DoS mitigations, I identified this vulnerability in the core&amp;rsquo;s Taproot implementation, made a proof of concept exploit, and patched it.&lt;/p&gt;
-&lt;p&gt;Special thanks to the reviewers and security maintainers of Bitcoin Core for assisting in resolving this issue.&lt;/p&gt;
-&lt;h1 id=&#34;exploit-explanation--fix&#34;&gt;Exploit Explanation &amp;amp; Fix&lt;/h1&gt;
-&lt;p&gt;The below code fragment is the core of the fix.&lt;/p&gt;
-&lt;p&gt;Before the patch, the &lt;code&gt;sha_single_output&lt;/code&gt; is computed on the fly during script evaluation, potentially. Because it is not cached, it could potentially get re-hashed multiple times.&lt;/p&gt;
-&lt;p&gt;After the patch, it is cached after the first evaluation (Cache on First Use).&lt;/p&gt;
-&lt;div class=&#34;language-diff&#34;&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre class=&#34;highlight&#34; tabindex=&#34;0&#34;&gt;&lt;code&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;gh&#34;&gt;diff --git a/src/script/interpreter.cpp b/src/script/interpreter.cpp
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;gh&#34;&gt;index 95ffe40a74..07b44971b7 100644
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;gh&#34;&gt;&lt;/span&gt;&lt;span class=&#34;gd&#34;&gt;--- a/src/script/interpreter.cpp
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;gd&#34;&gt;&lt;/span&gt;&lt;span class=&#34;gi&#34;&gt;+++ b/src/script/interpreter.cpp
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;gi&#34;&gt;&lt;/span&gt;&lt;span class=&#34;gu&#34;&gt;@@ -1568,9 +1568,12 @@ bool SignatureHashSchnorr(uint256&amp;amp; hash_out, const ScriptExecutionData&amp;amp; execdata
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;gu&#34;&gt;&lt;/span&gt;     // Data about the output (if only one).
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;     if (output_type == SIGHASH_SINGLE) {
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;         if (in_pos &amp;gt;= tx_to.vout.size()) return false;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;gd&#34;&gt;-        CHashWriter sha_single_output(SER_GETHASH, 0);
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;gd&#34;&gt;-        sha_single_output &amp;lt;&amp;lt; tx_to.vout[in_pos];
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;gd&#34;&gt;-        ss &amp;lt;&amp;lt; sha_single_output.GetSHA256();
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;gd&#34;&gt;&lt;/span&gt;&lt;span class=&#34;gi&#34;&gt;+        if (!execdata.m_output_hash) {
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;gi&#34;&gt;+            CHashWriter sha_single_output(SER_GETHASH, 0);
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;gi&#34;&gt;+            sha_single_output &amp;lt;&amp;lt; tx_to.vout[in_pos];
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;gi&#34;&gt;+            execdata.m_output_hash = sha_single_output.GetSHA256();
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;gi&#34;&gt;+        }
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;gi&#34;&gt;+        ss &amp;lt;&amp;lt; execdata.m_output_hash.value();
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;gi&#34;&gt;&lt;/span&gt;     }
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;p&gt;What could go wrong? Well, suppose I have a transaction that calls CHECKSIG with SIGHASH_SINGLE N times, and the corresponding SIGHASH_SINGLE output is length M. We can trigger &lt;code&gt;O(M*N)&lt;/code&gt; quadratic hashing.&lt;/p&gt;
-&lt;p&gt;The below code can be put into the feature_taproot test, along with a few other tweaks, to test this behavior. It makes a script with &lt;code&gt;40000&lt;/code&gt; CHECKSIGS that each have to hash &lt;code&gt;230,000&lt;/code&gt; bytes. I think this was the largest size / repetition count I could figure out, and it took about 60s on an M1 Mac to validate.&lt;/p&gt;
-&lt;div class=&#34;language-python&#34;&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre class=&#34;highlight&#34; tabindex=&#34;0&#34;&gt;&lt;code&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;k&#34;&gt;def&lt;/span&gt; &lt;span class=&#34;nf&#34;&gt;spenders_taproot_active&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;():&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;s2&#34;&gt;&amp;#34;&amp;#34;&amp;#34;Return a list of Spenders for testing post-Taproot activation behavior.&amp;#34;&amp;#34;&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;n&#34;&gt;secs&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;generate_privkey&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;()&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;for&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;_&lt;/span&gt; &lt;span class=&#34;ow&#34;&gt;in&lt;/span&gt; &lt;span class=&#34;nb&#34;&gt;range&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;mi&#34;&gt;8&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)]&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;n&#34;&gt;pubs&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;compute_xonly_pubkey&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;sec&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)[&lt;/span&gt;&lt;span class=&#34;mi&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;]&lt;/span&gt; &lt;span class=&#34;k&#34;&gt;for&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;sec&lt;/span&gt; &lt;span class=&#34;ow&#34;&gt;in&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;secs&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;]&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;n&#34;&gt;spenders&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;[]&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;c1&#34;&gt;# Expensive -- Pile up N CHECKSIGs, minding WU for &lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;c1&#34;&gt;# sigops constraints&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;n&#34;&gt;N&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;40000&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;n&#34;&gt;scripts&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;[(&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;exp&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;CScript&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;([&lt;/span&gt;&lt;span class=&#34;sa&#34;&gt;b&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;0&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;*&lt;/span&gt;&lt;span class=&#34;mi&#34;&gt;8&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;OP_DROP&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;]&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;+&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;sa&#34;&gt;b&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;0&amp;#34;&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;*&lt;/span&gt;&lt;span class=&#34;mi&#34;&gt;13&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;OP_DROP&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;]&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;*&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;N&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;-&lt;/span&gt;&lt;span class=&#34;mi&#34;&gt;11&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;+&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;OP_DUP&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;pubs&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;mi&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;],&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;OP_CHECKSIGVERIFY&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;]&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;*&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;N&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;-&lt;/span&gt;&lt;span class=&#34;mi&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;+&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;pubs&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;mi&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;],&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;OP_CHECKSIG&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;]))]&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;n&#34;&gt;tap&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;taproot_construct&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;pubs&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;mi&#34;&gt;0&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;],&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;scripts&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;n&#34;&gt;add_spender&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;spenders&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;exp&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;tap&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;tap&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;leaf&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;exp&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;standard&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;kc&#34;&gt;False&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;hashtype&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;SIGHASH_SINGLE&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;key&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;secs&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;mi&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;],&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;**&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;SINGLE_SIG&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;failure&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;kc&#34;&gt;None&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;k&#34;&gt;return&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;spenders&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;k&#34;&gt;def&lt;/span&gt; &lt;span class=&#34;nf&#34;&gt;big_output&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;tx&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;):&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;c1&#34;&gt;# Add 1 Big Output with 0 bytes&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;n&#34;&gt;tx&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;vout&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;append&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;CTxOut&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;())&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;n&#34;&gt;tx&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;vout&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;-&lt;/span&gt;&lt;span class=&#34;mi&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;]&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;nValue&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;in_value&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;n&#34;&gt;in_value&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;-=&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;tx&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;vout&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;-&lt;/span&gt;&lt;span class=&#34;mi&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;]&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;nValue&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;n&#34;&gt;tx&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;vout&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;[&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;-&lt;/span&gt;&lt;span class=&#34;mi&#34;&gt;1&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;]&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;scriptPubKey&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;CScript&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;([&lt;/span&gt;&lt;span class=&#34;sa&#34;&gt;b&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;0&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;]&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;*&lt;/span&gt;&lt;span class=&#34;mi&#34;&gt;230000&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;k&#34;&gt;return&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;tx&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;/span&gt;&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;p&gt;There are variants of this attack that can rely on standard transactions as well, but the caching should eliminate all potential concern with SIGHASH_SINGLE.&lt;/p&gt;
-</content>
-    <author><name>Jeremy Rubin</name></author>
-    <category term="bitcoin"/>
-    <summary type="html">TL;DR: Taproot’s sighash implementation could cause blocks to take 60s or more to validate with specially crafted standard transactions. The patch adds a new cache during validation.</summary>
-  </entry>
-  
-  
-  <entry>
-    <title type="html">Fun with CSFS I</title>
-    <link href="https://rubin.io/bitcoin/2025/03/05/csfs-fun/" rel="alternate" type="text/html" title="Fun with CSFS I"/>
-    <published>2025-03-05T00:00:00&#43;00:00</published>
-    <updated>2025-03-05T00:00:00&#43;00:00</updated>
-    <id>https://rubin.io/bitcoin/2025/03/05/csfs-fun</id>
-    <content type="html" xml:base="https://rubin.io/bitcoin/2025/03/05/csfs-fun/">&lt;p&gt;In this blog series, I&amp;rsquo;ll write up some fun uses for CSFS I&amp;rsquo;m aware of.&lt;/p&gt;
-&lt;p&gt;The purpose is to document things that others might not know about.&lt;/p&gt;
-&lt;p&gt;Did I invent these? Maybe. Maybe not. Citations to prior work welcome!&lt;/p&gt;
-&lt;h1 id=&#34;irreplacable-irreusable-addresses&#34;&gt;Irreplacable Irreusable Addresses&lt;/h1&gt;
-&lt;p&gt;You create a taproot that is a NUMS keypath (the NUMS keypath and single tapleaf is so that you learn all the spending info always), and a tapleaf that says either a &lt;code&gt;&amp;lt;PK&amp;gt; CHECKSIG&lt;/code&gt;, or a proof that there were &amp;gt;1 signatures produced by that key of any data that are distinct from one another and then either:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;with CTV it can be sent to OP_RETURN, or;&lt;/li&gt;
-&lt;li&gt;without CTV it is anyonecanspend&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;This means that as soon as you see a signature of a txn with this address, you know that there is no other txn that can be issued without harming the sender by making their funds burnable.&lt;/p&gt;
-&lt;p&gt;for extra fun:&lt;/p&gt;
-&lt;p&gt;The &amp;ldquo;equivocation bond&amp;rdquo; can be also in a different output, different address, to secure addresses with fresh collateral, even &lt;em&gt;retroactively&lt;/em&gt;.&lt;/p&gt;
-&lt;h1 id=&#34;function-lookup-table-precompiles&#34;&gt;Function Lookup Table Precompiles&lt;/h1&gt;
-&lt;p&gt;Suppose we want to add an opcode to Bitcoin that evaluates &lt;code&gt;f(x)&lt;/code&gt;.&lt;/p&gt;
-&lt;div class=&#34;language-plaintext&#34;&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre class=&#34;highlight&#34; tabindex=&#34;0&#34;&gt;&lt;code&gt;let X = musig(big one time setup federation).
-
-let CSFS(key, sig, data) = ...
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;p&gt;Recall &lt;a href=&#34;/bitcoin/2024/12/02/csfs-ctv-rekey-symmetry/&#34;&gt;key laddering&lt;/a&gt;&amp;hellip;
-make a script with the following logic, via laddering:&lt;/p&gt;
-&lt;div class=&#34;language-plaintext&#34;&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre class=&#34;highlight&#34; tabindex=&#34;0&#34;&gt;&lt;code&gt;CSFS(X, sig_x, sig_arg)
-CSFS(Tweaked(X, arg), sig_arg, arg)
-CSFS(Tweaked(X, arg), sig_f, f(arg)))
-sig_f != sig_arg
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;p&gt;now run (in signing committee) f(arg) over all values of arg.&lt;/p&gt;
-&lt;p&gt;you now get a lookup table that can be used in any script for an arbitrary sized tree for a constant cost of 3 sigs and 2 keys ==&amp;gt; 256 bytes, which is cheaper than using taproot pre-generated trees in many cases.&lt;/p&gt;
-&lt;p&gt;This technique can be modified to also work for multiple arguments, as long as the result can be precomputed. That rules out &amp;ldquo;big output spaces&amp;rdquo; like OP_CAT, but rules in lookup tables like e.g. merkle trees.&lt;/p&gt;
-&lt;p&gt;And for use cases where, e.g., a merkle tree would be signed by a key anyways, this is trust wise equivalent. E.g., a tree of user balances can be done in this fashion, and any user can &amp;ldquo;look up&amp;rdquo; their balance from the signature set.&lt;/p&gt;
-&lt;p&gt;For &amp;ldquo;standard library&amp;rdquo; type uses, big federations can be used for a one-time-trusted-setup.&lt;/p&gt;
-&lt;h1 id=&#34;sighash-flag-detection&#34;&gt;SIGHASH Flag Detection&lt;/h1&gt;
-&lt;p&gt;Presently, bitcoin scripts cannot restrict which sighash flags are used. CSFS enables a limited version of this in Taproot outoputs. Here&amp;rsquo;s how:&lt;/p&gt;
-&lt;p&gt;You can use CSFS to get the tx digest onto the stack from a signature.&lt;/p&gt;
-&lt;p&gt;without op_cat, this is of limited use&amp;hellip;&lt;/p&gt;
-&lt;p&gt;however, we have the following formula:&lt;/p&gt;
-&lt;p&gt;^ What is the output length of SigMsg()? The total length of SigMsg() can be computed using the following formula: 174 - is_anyonecanpay * 49 - is_none * 32 + has_annex * 32&lt;/p&gt;
-&lt;p&gt;which is at most 206 bytes (when has_annex is set).&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;N.B. This number ends up being + 1 byte sighash epoch, + 64 bytes for the tag in taggedhash.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;this means that using CSFS, you can restrict a signature to use some particular sighash flags, by using OP_SIZE.&lt;/p&gt;
-&lt;p&gt;is_anyonecanpay=0, is_none=0, has_annex=0, size=174+65
-is_anyonecanpay=0, is_none=0, has_annex=1, size=206+65
-is_anyonecanpay=0, is_none=1, has_annex=0, size=142+65
-is_anyonecanpay=0, is_none=1, has_annex=1, size=174+65
-is_anyonecanpay=1, is_none=0, has_annex=0, size=125+65
-is_anyonecanpay=1, is_none=0, has_annex=1, size=157+65
-is_anyonecanpay=1, is_none=1, has_annex=0, size=93+65
-is_anyonecanpay=1, is_none=1, has_annex=1, size=125+65&lt;/p&gt;
-&lt;p&gt;this means you can use CSFS to differentiate flag combos with anyonecanpay and none and annex, except for when is_none + has_annex are both set or unset.&lt;/p&gt;
-&lt;p&gt;alas, this means you should probably only be interested in the following ability:&lt;/p&gt;
-&lt;p&gt;is_anyonecanpay=0, is_none=1, has_annex=0, size=142+65
-is_anyonecanpay=1, is_none=1, has_annex=0, size=93+65&lt;/p&gt;
-&lt;p&gt;and less interested but still interested in these, given the annex isn&amp;rsquo;t standard:&lt;/p&gt;
-&lt;p&gt;is_anyonecanpay=0, is_none=0, has_annex=1, size=206+65
-is_anyonecanpay=1, is_none=0, has_annex=1, size=157+65&lt;/p&gt;
-&lt;p&gt;note: the other flags can still be set given these ones!&lt;/p&gt;
-</content>
-    <author><name>Jeremy Rubin</name></author>
-    <category term="bitcoin"/>
-    <summary type="html">In this blog series, I’ll write up some fun uses for CSFS I’m aware of.</summary>
-  </entry>
-  
-  
-  <entry>
-    <title type="html">CSFS Re-Keying and Laddering, Deterministic Update Rekeying, &amp;amp; Applications to LN-Symmetry</title>
-    <link href="https://rubin.io/bitcoin/2024/12/02/csfs-ctv-rekey-symmetry/" rel="alternate" type="text/html" title="CSFS Re-Keying and Laddering, Deterministic Update Rekeying, &amp; Applications to LN-Symmetry"/>
-    <published>2024-12-02T00:00:00&#43;00:00</published>
-    <updated>2024-12-02T00:00:00&#43;00:00</updated>
-    <id>https://rubin.io/bitcoin/2024/12/02/csfs-ctv-rekey-symmetry</id>
-    <content type="html" xml:base="https://rubin.io/bitcoin/2024/12/02/csfs-ctv-rekey-symmetry/">&lt;p&gt;&lt;em&gt;This is a collab post with &lt;a href=&#34;https://twitter.com/reardencode&#34;&gt;Rearden&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;At Bitcoin++ in Austin this year Rearden showed that there are many ways
-to realize Lightning Symmetry using various bitcoin upgrade proposals. All of
-these methods require either an extra signing round-trip for each channel
-update, or the ability to force the hash of the settlement transaction to be
-visible with its corresponding update transaction. This can be generalized as
-the requirement that the signature authorizing a given channel be both
-rebindable (i.e. not commit to a specific prior UTXO) and commit to some
-additional data being visible for that signature to be valid.&lt;/p&gt;
-&lt;p&gt;We&amp;rsquo;ll start by exploring why Lightning Symmetry requires this data visibility
-commitment, then dive into previously known solutions, and present a new
-generalized technique for using CSFS to two or more variables. Finally, we will
-present an optimized solution based on the principles we&amp;rsquo;ve developed to enable
-Lightning Symmetry using one extra signature, but no extra signing round-trip
-and without the need for concatenation or other explicit multi-commitments.&lt;/p&gt;
-&lt;h2 id=&#34;less-common-definitions&#34;&gt;Less Common Definitions&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;APO&lt;/code&gt;: &lt;code&gt;SIGHASH_ANYPREVOUT&lt;/code&gt; as defined in &lt;a href=&#34;https://github.com/bitcoin/bips/blob/master/bip-0118.mediawiki&#34;&gt;BIP118&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;IKEY&lt;/code&gt;: &lt;code&gt;OP_INTERNALKEY&lt;/code&gt; as defined in &lt;a href=&#34;https://github.com/bitcoin/bips/blob/master/bip-0349.md&#34;&gt;BIP349&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;CSFS&lt;/code&gt;: &lt;code&gt;OP_CHECKSIGFROMSTACK&lt;/code&gt; as defined in &lt;a href=&#34;https://github.com/bitcoin/bips/pull/1535&#34;&gt;BIP348&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;S&lt;/code&gt;: &lt;code&gt;500,000,000&lt;/code&gt; the lock time threshold &lt;a href=&#34;https://github.com/bitcoin/bitcoin/blob/master/src/script/script.h#L47&#34;&gt;defined in bitcoin&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&#34;naive-ctv-csfs-lightning-symmetry-transactions&#34;&gt;Naive CTV-CSFS Lightning Symmetry transactions&lt;/h2&gt;
-&lt;p&gt;The scripts for a naive Taproot Lightning Symmetry channel are:&lt;/p&gt;
-&lt;div class=&#34;language-plaintext&#34;&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre class=&#34;highlight&#34; tabindex=&#34;0&#34;&gt;&lt;code&gt;channel:
-tr(musig(keyA, keyB), raw(CTV IKEY CSFS VERIFY &amp;lt;S&amp;#43;1&amp;gt; CLTV))
-update(n):
-tr(musig(keyA, keyB), raw(DEPTH NOTIF &amp;lt;settlement-n-hash&amp;gt; CTV ELSE CTV IKEY CSFS VERIFY &amp;lt;S&amp;#43;n&amp;#43;1&amp;gt; CLTV ENDIF))
-update-stack:
-&amp;lt;update-n-sig&amp;gt; &amp;lt;update-n-hash&amp;gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;p&gt;If a channel enters force close, an update outpoint will be placed on chain by
-A, and B will have a CSV delay encoded in the &lt;code&gt;settlement-n-hash&lt;/code&gt; before it
-can be settled within which to respond with a later state. One of the stated
-goals of Lightning Symmetry is to eliminate the need for each partner to store
-&lt;code&gt;O(n)&lt;/code&gt; state for each channel, but now we hit the problem. Because the update
-script is not visible on chain, while B can find the update, they cannot
-reconstruct the script without the &lt;code&gt;settlement-n-hash&lt;/code&gt; and only A knows that
-hash unless B stores it for every state.&lt;/p&gt;
-&lt;h2 id=&#34;apo-annex-solution&#34;&gt;APO-annex solution&lt;/h2&gt;
-&lt;p&gt;In @instagibbs&amp;rsquo; &lt;a href=&#34;https://delvingbitcoin.org/t/ln-symmetry-project-recap/359&#34;&gt;Lightning Symmetry
-work&lt;/a&gt;, he used APO
-and the Taproot Annex where both parties to a channel will only sign an update
-transaction if their signatures commit to an annex containing the
-corresponding settlement hash needed to reconstruct the update spend script.&lt;/p&gt;
-&lt;p&gt;The scripts for this are (roughly):&lt;/p&gt;
-&lt;div class=&#34;language-plaintext&#34;&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre class=&#34;highlight&#34; tabindex=&#34;0&#34;&gt;&lt;code&gt;channel:
-tr(musig(keyA, keyB), raw(&amp;lt;1&amp;gt; CHECKSIGVERIFY &amp;lt;S&amp;#43;1&amp;gt; CLTV))
-update(n):
-tr(musig(keyA, keyB), raw(DEPTH NOTIF &amp;lt;sig&amp;gt; &amp;lt;01||G&amp;gt; CHECKSIG ELSE &amp;lt;1&amp;gt; CHECKSIGVERIFY &amp;lt;S&amp;#43;n&amp;#43;1&amp;gt; CLTV ENDIF))
-update-stack:
-&amp;lt;update-n-sig&amp;gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;p&gt;Here we see the use of APO as a covenant by precomputing a signature for the
-secret key &lt;code&gt;1&lt;/code&gt; and public key &lt;code&gt;G&lt;/code&gt;. Because CHECKSIG operations commit to the
-Taproot Annex, these scripts require no special handling for the channel
-parties to require each other to place the settlement transaction hash in the
-annex and therefore make it possible for either party to later reconstruct any
-prior state&amp;rsquo;s script for spending. Without the annex, an APO-based
-implementation would either fall back to the additional signing round-trip, or
-using an &lt;code&gt;OP_RETURN&lt;/code&gt; to force this data to be visible.&lt;/p&gt;
-&lt;h2 id=&#34;naive-ctv-csfs-solution&#34;&gt;Naive CTV-CSFS solution&lt;/h2&gt;
-&lt;p&gt;Can we just commit to an additional hash using an additional signature?&lt;/p&gt;
-&lt;div class=&#34;language-plaintext&#34;&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre class=&#34;highlight&#34; tabindex=&#34;0&#34;&gt;&lt;code&gt;channel:
-tr(musig(keyA, keyB), raw(CTV IKEY CSFS VERIFY IKEY CSFS VERIFY &amp;lt;S&amp;#43;1&amp;gt; CLTV))
-update(n):
-tr(musig(keyA, keyB), raw(DEPTH NOTIF &amp;lt;settlement-n-hash&amp;gt; CTV ELSE CTV IKEY CSFS VERIFY IKEY CSFS VERIFY &amp;lt;S&amp;#43;n&amp;#43;1&amp;gt; CLTV ENDIF))
-update-stack:
-&amp;lt;settlement-n-sig&amp;gt; &amp;lt;settlement-n-hash&amp;gt; &amp;lt;update-n-sig&amp;gt; &amp;lt;update-n-hash&amp;gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;p&gt;This method is broken because the two signatures are not linked in any way. A
-malicious channel partner can place a mismatched settlement hash, and update
-transaction on chain, preventing their partner who has a valid later update
-from reconstructing the scripts and updating the channel state.&lt;/p&gt;
-&lt;p&gt;One obvious solution would be to combine the update hash and the settlement
-hash, but since bitcoin lacks a concatenation operator, we cannot do that.
-Recently &lt;a href=&#34;https://x.com/4moonsettler&#34;&gt;@4moonsettler&lt;/a&gt; proposed
-&lt;a href=&#34;https://github.com/bitcoin/bips/pull/1699&#34;&gt;&lt;code&gt;OP_PAIRCOMMIT&lt;/code&gt;&lt;/a&gt; as an alternative
-for this purpose.&lt;/p&gt;
-&lt;h2 id=&#34;ctv-csfs-delegation-solution&#34;&gt;CTV-CSFS delegation solution&lt;/h2&gt;
-&lt;p&gt;Now we come to the new solution that we&amp;rsquo;ve developed, which ties the update
-and settlement hashes together by the keys which have signed them. CSFS is
-known to be useful for delegation, so we initially delegate to a rekey:&lt;/p&gt;
-&lt;div class=&#34;language-plaintext&#34;&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre class=&#34;highlight&#34; tabindex=&#34;0&#34;&gt;&lt;code&gt;script(n):
-    DUP TOALT DUP TOALT
-    IKEY CSFS VERIFY
-    OP_SIZE &amp;lt;32&amp;gt; EQUALVERIFY CTV
-    2DUP EQUAL NOT VERIFY
-    ROT SWAP FROMALT CSFS VERIFY
-    FROMALT CSFS VERIFY &amp;lt;S&amp;#43;n&amp;#43;1&amp;gt; CLTV
-channel:
-    tr(musig(keyA, keyB), raw(&amp;lt;script(0)&amp;gt;))
-update(n):
-    tr(musig(keyA, keyB),
-        raw(DEPTH NOTIF &amp;lt;settlement-n-hash&amp;gt; CTV ELSE &amp;lt;script(n)&amp;gt; ENDIF))
-stack(n):
-    &amp;lt;settlement-n-sig&amp;gt;
-    &amp;lt;update-n-sig&amp;gt;
-    &amp;lt;settlement-extradata&amp;gt;
-    &amp;lt;update-n-ctv&amp;gt;
-    &amp;lt;rekey-sig&amp;gt;
-    &amp;lt;rekey&amp;gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;p&gt;Here the &lt;code&gt;rekey&lt;/code&gt; is an ephemeral key either randomly generated or derived
-for each state using something like BIP32 and based on the channel key. What
-matters is that the &lt;code&gt;rekey&lt;/code&gt; is never used to sign anything other than the two
-messages corresponding to the update and settlement hashes for its state. In
-this way they are only valid together and the correct settlement hash must be
-available for a channel partner to reconstruct the scripts and update the
-channel settlement. One quirk of this solution is that if the two signed items
-are allowed to be equal, a malicious partner can simply place the same update
-hash on the stack with its signature twice, so they must be checked for
-inequality by the script.&lt;/p&gt;
-&lt;p&gt;This scheme is secure  because of the length check for the arg &lt;code&gt;update-n-ctv&lt;/code&gt;,
-it should be ensured that the other &lt;code&gt;&amp;lt;settlement-extradata&amp;gt;&lt;/code&gt; is either not a
-valid CTV hash or is not length 32.&lt;/p&gt;
-&lt;h2 id=&#34;csfs-key-laddering&#34;&gt;CSFS Key Laddering&lt;/h2&gt;
-&lt;p&gt;Key Laddering extends the rekeying approach shown above to allow recursively
-rekeying to an arbitrary number of variables. This allows CSFS to be used without
-OP_CAT to sign over collections of variables to be plugged into a script.&lt;/p&gt;
-&lt;p&gt;For example, for 5 variables (not optimized, written for clarity):&lt;/p&gt;
-&lt;div class=&#34;language-plaintext&#34;&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre class=&#34;highlight&#34; tabindex=&#34;0&#34;&gt;&lt;code&gt;DATASIGS: &amp;lt;sd1&amp;gt; &amp;lt;d1&amp;gt; &amp;lt;sd2&amp;gt; &amp;lt;d2&amp;gt; &amp;lt;sd3&amp;gt; &amp;lt;d3&amp;gt; &amp;lt;sd4&amp;gt; &amp;lt;d4&amp;gt; &amp;lt;sd5&amp;gt; &amp;lt;d5&amp;gt;
-stack: DATASIGS &amp;#43; &amp;lt;k5&amp;gt; &amp;lt;s5&amp;gt; &amp;lt;k4&amp;gt; &amp;lt;s4&amp;gt; &amp;lt;k3&amp;gt; &amp;lt;s3&amp;gt; &amp;lt;k2&amp;gt; &amp;lt;s2&amp;gt; &amp;lt;k1&amp;gt; &amp;lt;s1&amp;gt;
-
-program:
-
-\\ First, check that k1 is signed by IKEY
-    OVER IKEY CSFSV
-    DUP TOALT
-
-// Next, Check that k_i signs k_{i&amp;#43;1}
-    // stack: DATASIGS &amp;#43; &amp;lt;k5&amp;gt; &amp;lt;s5&amp;gt; &amp;lt;k4&amp;gt; &amp;lt;s4&amp;gt; &amp;lt;k3&amp;gt; &amp;lt;s3&amp;gt; &amp;lt;k2&amp;gt; &amp;lt;s2&amp;gt; &amp;lt;k1&amp;gt;
-    // altstack: &amp;lt;k1&amp;gt;
-
-        3DUP ROT SWAP CSFSV 2DROP DUP TOALT
-
-    // stack: DATASIGS &amp;#43; &amp;lt;k5&amp;gt; &amp;lt;s5&amp;gt; &amp;lt;k4&amp;gt; &amp;lt;s4&amp;gt; &amp;lt;k3&amp;gt; &amp;lt;s3&amp;gt; &amp;lt;k2&amp;gt;
-    // altstack: &amp;lt;k1&amp;gt; &amp;lt;k2&amp;gt;
-
-        3DUP ROT SWAP CSFSV 2DROP DUP TOALT
-
-    // stack: DATASIGS &amp;#43; &amp;lt;k5&amp;gt; &amp;lt;s5&amp;gt; &amp;lt;k4&amp;gt; &amp;lt;s4&amp;gt; &amp;lt;k3&amp;gt;
-    // altstack: &amp;lt;k1&amp;gt; &amp;lt;k2&amp;gt; &amp;lt;k3&amp;gt;
-
-        3DUP ROT SWAP CSFSV 2DROP DUP TOALT
-
-    // stack: DATASIGS &amp;#43; &amp;lt;k5&amp;gt; &amp;lt;s5&amp;gt; &amp;lt;k4&amp;gt;
-    // altstack: &amp;lt;k1&amp;gt; &amp;lt;k2&amp;gt; &amp;lt;k3&amp;gt; &amp;lt;k4&amp;gt;
-
-        3DUP ROT SWAP CSFSV 2DROP
-
-    // stack: &amp;lt;sd1&amp;gt; &amp;lt;d1&amp;gt; &amp;lt;sd2&amp;gt; &amp;lt;d2&amp;gt; &amp;lt;sd3&amp;gt; &amp;lt;d3&amp;gt; &amp;lt;sd4&amp;gt; &amp;lt;d4&amp;gt; &amp;lt;sd5&amp;gt; &amp;lt;d5&amp;gt; &amp;lt;k5&amp;gt;
-    // altstack: &amp;lt;k1&amp;gt; &amp;lt;k2&amp;gt; &amp;lt;k3&amp;gt; &amp;lt;k4&amp;gt;
-
-
-        FROMALT FROMALT FROMALT FROMALT
-
-    // stack: &amp;lt;sd1&amp;gt; &amp;lt;d1&amp;gt; &amp;lt;sd2&amp;gt; &amp;lt;d2&amp;gt; &amp;lt;sd3&amp;gt; &amp;lt;d3&amp;gt; &amp;lt;sd4&amp;gt; &amp;lt;d4&amp;gt; &amp;lt;sd5&amp;gt; &amp;lt;d5&amp;gt; &amp;lt;k5&amp;gt; &amp;lt;k4&amp;gt; &amp;lt;k3&amp;gt; &amp;lt;k2&amp;gt; &amp;lt;k1&amp;gt;
-    // altstack:
-
-// Now, check each signature of the data
-
-    &amp;lt;6&amp;gt; PICK // sd5
-    &amp;lt;6&amp;gt; PICK // d5
-    &amp;lt;6&amp;gt; PICK // k5
-    CSFSV
-
-    &amp;lt;8&amp;gt; PICK // sd4
-    &amp;lt;8&amp;gt; PICK // d4
-    &amp;lt;5&amp;gt; PICK // k4
-    CSFSV
-
-    &amp;lt;10&amp;gt; PICK // sd3
-    &amp;lt;10&amp;gt; PICK // d3
-    &amp;lt;4&amp;gt; PICK // k3
-    CSFSV
-
-    &amp;lt;12&amp;gt; PICK // sd2
-    &amp;lt;12&amp;gt; PICK // d2
-    &amp;lt;3&amp;gt; PICK // k2
-    CSFSV
-
-    &amp;lt;14&amp;gt; PICK // sd1
-    &amp;lt;14&amp;gt; PICK // d1
-    &amp;lt;2&amp;gt; PICK // k1
-    CSFSV
-
-// Now, Check the inequalities that no key is used as data:
-    // stack: &amp;lt;sd1&amp;gt; &amp;lt;d1&amp;gt; &amp;lt;sd2&amp;gt; &amp;lt;d2&amp;gt; &amp;lt;sd3&amp;gt; &amp;lt;d3&amp;gt; &amp;lt;sd4&amp;gt; &amp;lt;d4&amp;gt; &amp;lt;sd5&amp;gt; &amp;lt;d5&amp;gt; &amp;lt;k5&amp;gt; &amp;lt;k4&amp;gt; &amp;lt;k3&amp;gt; &amp;lt;k2&amp;gt; &amp;lt;k1&amp;gt;
-    // altstack:
-
-    // No need to check k1 != d0 since no d0
-
-    // Check that k2 != d1
-    &amp;lt;1&amp;gt; PICK
-    &amp;lt;14&amp;gt; PICK
-    NOT EQUAL VERIFY
-
-    // Check that k3 != d2
-    &amp;lt;2&amp;gt; PICK
-    &amp;lt;12&amp;gt; PICK
-    NOT EQUAL VERIFY
-
-
-    // Check that k4 != d3
-    &amp;lt;3&amp;gt; PICK
-    &amp;lt;8&amp;gt; PICK
-    NOT EQUAL VERIFY
-
-    // check that k5 != d4
-    &amp;lt;4&amp;gt; PICK
-    &amp;lt;6&amp;gt; PICK
-    NOT EQUAL VERIFY
-
-
-// stack: &amp;lt;sd1&amp;gt; &amp;lt;d1&amp;gt; &amp;lt;sd2&amp;gt; &amp;lt;d2&amp;gt; &amp;lt;sd3&amp;gt; &amp;lt;d3&amp;gt; &amp;lt;sd4&amp;gt; &amp;lt;d4&amp;gt; &amp;lt;sd5&amp;gt; &amp;lt;d5&amp;gt; &amp;lt;k5&amp;gt; &amp;lt;k4&amp;gt; &amp;lt;k3&amp;gt; &amp;lt;k2&amp;gt; &amp;lt;k1&amp;gt;
-// altstack:
-
-2DROP 2DROP DROP
-TOALT DROP
-TOALT DROP
-TOALT DROP
-TOALT DROP
-TOALT DROP
-
-// stack:
-// altstack: &amp;lt;d5&amp;gt; &amp;lt;d4&amp;gt; &amp;lt;d3&amp;gt; &amp;lt;d2&amp;gt; &amp;lt;d1&amp;gt;
-
-// Whatever else
-
-
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;p&gt;This lets you sign an arbitrary number of variables in a sequence.&lt;/p&gt;
-&lt;p&gt;One &amp;ldquo;gotcha&amp;rdquo; not shown in the above script is there is a need to ensure the signature over data and signatures over keys are not exchangable at each hop.
-Care should be taken to ensure this.&lt;/p&gt;
-&lt;p&gt;One alternative scheme is to do &amp;ldquo;signature laddering&amp;rdquo;. That is, instead of signing a key at each step, sign instead the next signature.&lt;/p&gt;
-&lt;p&gt;E.g., re-key by signing with IKEY the first signature. Then verify it against any key / message pair it will validate against. The key can be used with a different signature for the value, and the message signed is the next signature. E.g.:&lt;/p&gt;
-&lt;div class=&#34;language-plaintext&#34;&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre class=&#34;highlight&#34; tabindex=&#34;0&#34;&gt;&lt;code&gt;stack:
-&amp;lt;sig B&amp;gt;
-&amp;lt;key A&amp;gt;
-&amp;lt;sig^IKEY(sig A)&amp;gt;
-&amp;lt;sig^A(sig B)&amp;gt;
-
-DUP TOALT
-IKEY CSFS VERIFY
-FROMALT
-
-stack:
-&amp;lt;sig B&amp;gt;
-&amp;lt;key A&amp;gt;
-&amp;lt;sig^A(sig B)&amp;gt;
-
-ROT ROT CSFS VERIFY
-
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;p&gt;This laddering is convenient, because the first IKEY sig commits to the roles of
-all the other data (key v.s. sig v.s. argument).&lt;/p&gt;
-&lt;h2 id=&#34;ctv-csfs-with-derived-internal-keys-solution&#34;&gt;CTV-CSFS with derived internal keys solution&lt;/h2&gt;
-&lt;p&gt;For Lightning Symmetry, each update transaction is signed with a specific
-monotonically increasing locktime, and nothing requires the internal key to be
-exactly the same for each update, so we can replace the internal key with a
-key deterministically derived from the channel key and the locktime, and then
-almost use the naive CTV-CSFS scripts:&lt;/p&gt;
-&lt;div class=&#34;language-plaintext&#34;&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;pre class=&#34;highlight&#34; tabindex=&#34;0&#34;&gt;&lt;code&gt;internalkey(n):
-bip32_derive(musig(keyA, keyB), /&amp;lt;S&amp;#43;n&amp;#43;1&amp;gt;)
-script(n):
-CTV 2DUP EQUAL NOT VERIFY ROT SWAP IKEY CSFS VERIFY IKEY CSFS VERIFY &amp;lt;S&amp;#43;n&amp;#43;1&amp;gt; CLTV
-channel:
-tr(musig(keyA, keyB), raw(&amp;lt;script(0)&amp;gt;))
-update:
-tr(internalkey(n), raw(DEPTH NOTIF &amp;lt;settlement-n-hash&amp;gt; CTV ELSE &amp;lt;script(n)&amp;gt; ENDIF))
-update-stack:
-&amp;lt;settlement-n-sig&amp;gt; &amp;lt;update-n-sig&amp;gt; &amp;lt;settlement-n-hash&amp;gt; &amp;lt;update-n-hash&amp;gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;p&gt;Either channel partner can deterministicaly derive the correct internal key
-needed to reconstruct the spend stack from any update from the locktime of the
-update transaction itself. These derived internal keys are only used to sign
-one pair of update and settlement hash, and the script checks that the two
-signatures are for different data.&lt;/p&gt;
-&lt;h2 id=&#34;conclusion&#34;&gt;Conclusion&lt;/h2&gt;
-&lt;p&gt;These techniques remove the need for bitcoin upgrade proposals which enable
-Lightning Symmetry to include a specific function for committing to multiple
-items with a single signature. Of course if a more efficient method for
-combining items into a single commitment is available Lightning developers
-will be able to take advantage of it and reduce the witness space required for
-Lightning Symmetry.&lt;/p&gt;
-</content>
-    <author><name>Jeremy Rubin</name></author>
-    <category term="bitcoin"/>
-    <summary type="html">This is a collab post with Rearden.</summary>
-  </entry>
-  
-  
-  <entry>
-    <title type="html">Un-FE’d Covenants</title>
-    <link href="https://rubin.io/bitcoin/2024/11/26/unfed-covenants/" rel="alternate" type="text/html" title="Un-FE’d Covenants"/>
-    <published>2024-11-26T00:00:00&#43;00:00</published>
-    <updated>2024-11-26T00:00:00&#43;00:00</updated>
-    <id>https://rubin.io/bitcoin/2024/11/26/unfed-covenants</id>
-    <content type="html" xml:base="https://rubin.io/bitcoin/2024/11/26/unfed-covenants/">&lt;p&gt;Covenants in Bitcoin represent a method to restrict how and where coins can
-move. Functional Encryption (FE) offers an exciting avenue to implement
-covenants without native protocol changes. However, FE remains impractical with
-current cryptographic tools. In this work, we propose a practical
-implementation using an oracle-assisted model that combines off-chain
-computation, key management, and a BitVM-style economic incentive structure
-to enforce covenants without requiring a Bitcoin soft fork.&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;/public/pdfs/unfedcovenants.pdf&#34;&gt;Read the full paper.&lt;/a&gt;&lt;/p&gt;</content>
-    <author><name>Jeremy Rubin</name></author>
-    <category term="bitcoin"/>
-    <summary type="html">Covenants in Bitcoin represent a method to restrict how and where coins can move. Functional Encryption (FE) offers an exciting avenue to implement covenants without native protocol changes. However, FE remains impractical with current cryptographic tools. In this work, we propose a practical implementation using an oracle-assisted model that combines off-chain computation, key management, and a BitVM-style economic incentive structure to enforce covenants without requiring a Bitcoin soft fork. Read the full paper.</summary>
-  </entry>
-  
-  
-  <entry>
-    <title type="html">FE’d Up Covenants</title>
-    <link href="https://rubin.io/bitcoin/2024/05/29/fed-up-covenants/" rel="alternate" type="text/html" title="FE’d Up Covenants"/>
-    <published>2024-05-29T00:00:00&#43;00:00</published>
-    <updated>2024-05-29T00:00:00&#43;00:00</updated>
-    <id>https://rubin.io/bitcoin/2024/05/29/fed-up-covenants</id>
-    <content type="html" xml:base="https://rubin.io/bitcoin/2024/05/29/fed-up-covenants/">&lt;p&gt;Covenants are a way of expressing restrictions on Bitcoin. Covenants, while
-possible to implement as an extension to Bitcoin, do not exist natively. To
-enable them requires the Bitcoin community to agree upon upgrades such as CTV,
-CAT, CSFS, and more.  This paper serves to demonstrate at a high level how
-covenants could be introduced to Bitcoin without a soft fork using Functional
-Encryption and Zero Knowledge Proofs.
-&lt;a href=&#34;/public/pdfs/fedcov.pdf&#34;&gt;Read the full paper.&lt;/a&gt;&lt;/p&gt;
-</content>
-    <author><name>Jeremy Rubin</name></author>
-    <category term="bitcoin"/>
-    <summary type="html">Covenants are a way of expressing restrictions on Bitcoin. Covenants, while possible to implement as an extension to Bitcoin, do not exist natively. To enable them requires the Bitcoin community to agree upon upgrades such as CTV, CAT, CSFS, and more. This paper serves to demonstrate at a high level how covenants could be introduced to Bitcoin without a soft fork using Functional Encryption and Zero Knowledge Proofs. Read the full paper.</summary>
   </entry>
   
 </feed>

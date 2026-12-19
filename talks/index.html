@@ -8,17 +8,15 @@
 
   
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#c08a3a">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#f8f5ed">
+  <meta name="color-scheme" content="light">
 
   
   <link rel="stylesheet" href="/public/css/syntax.css">
-  <link rel="stylesheet" href="/public/font-awesome-4.5.0/css/font-awesome.min.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="/public/css/jr-2026.css">
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  
 
   
   <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/public/apple-touch-icon-144-precomposed.png">
@@ -71,30 +69,66 @@
         <a class="skip-link" href="#main">Skip to content</a>
         <header class="site-header">
     <div class="header-inner">
-        <div class="brand">
-            <a class="brand-mark" href="/">JR</a>
-            <div class="brand-text">
-                <a class="brand-name" href="/">Jeremy Rubin</a>
-                <span class="brand-tagline">Bitcoin research, smart contracts, and applied cryptography.</span>
+        <div class="masthead">
+            <span class="imprint">Bitcoin protocol<br> &amp; applied cryptography</span>
+            <a class="brand" href="/">Jeremy Rubin</a>
+            <div class="site-actions">
+                <a href="/public/pdfs/resume.pdf">Résumé ↗</a>
+                <a href="https://twitter.com/JeremyRubin">Twitter ↗</a>
             </div>
         </div>
-        <nav class="site-nav">
-            <a class="nav-link" href="/">Home</a>
-            <a class="nav-link" href="/blog/">Blog</a>
-            <a class="nav-link" href="/talks/">Talks</a>
-            <a class="nav-link" href="/projects/">Projects</a>
-            <a class="nav-link" href="/archive/">Site Index</a>
+        <nav class="site-nav" aria-label="Main">
+            
+            
+            
+                
+                
+                
+                <a class="nav-link" href="/">Home</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/blog/">Blog</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/publications/">Publications</a>
+            
+                
+                
+                
+                    
+                
+                <a class="nav-link" href="/talks/" aria-current="page">Talks</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/projects/">Projects</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/about/">About</a>
+            
+            <button hidden class="search-open" aria-label="Search site" aria-haspopup="dialog">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+                <span>Search</span><kbd>⌘ K</kbd>
+            </button>
         </nav>
-        <div class="site-actions">
-            <a class="icon-button" href="/public/pdfs/resume.pdf" aria-label="Resume">
-                <i class="fa fa-file-text-o" aria-hidden="true"></i>
-            </a>
-            <a class="icon-button" href="https://twitter.com/JeremyRubin" aria-label="Twitter">
-                <i class="fa fa-twitter" aria-hidden="true"></i>
-            </a>
-        </div>
     </div>
 </header>
+<dialog id="search" aria-label="Site search">
+    <div class="search-bar">
+        <input type="search" aria-label="Search the site" placeholder="Search articles, talks, projects…" autofocus>
+        <button type="button" aria-label="Close search">×</button>
+    </div>
+    <p role="status"></p>
+    <div class="search-results"></div>
+</dialog>
+<script defer src="/public/search.js"></script>
 
         <main id="main" class="content container">
             
@@ -109,20 +143,310 @@
       <p>Talks I have given, plus related materials such as slides or notes.</p>
 
       
+      
         
         
+        
+          
+          
         
         <div class="content-list">
           
             <article class="content-item">
-              <h3><a href="/talks/2026/12/18/2020-01-30-chaincode-3/"></a></h3>
+              <h3><a href="/talks/2026/07/07/optech-412/">Post-Quantum Signatures for Bitcoin</a></h3>
+              
+                <div class="meta">@ Bitcoin Optech · 412</div>
+              
+              
+                <div class="meta">July 07, 2026</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2026/06/01/char-infrastructure/">Char: The Infrastructure Bet Underneath Every Bitcoin L2</a></h3>
+              
+                <div class="meta">@ Bitcoin Magazine Podcast · MIT Bitcoin Expo 2026</div>
+              
+              
+                <div class="meta">June 01, 2026</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2026/05/19/wtf-is-char/">WTF Is Char?</a></h3>
+              
+                <div class="meta">@ Bitcoin 2026</div>
+              
+              
+                <div class="meta">May 19, 2026</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2026/05/06/bitcoin-takeover/">CTV, Char &amp; Building on Bitcoin</a></h3>
+              
+                <div class="meta">@ Bitcoin Takeover · S17 E22</div>
+              
+              
+                <div class="meta">May 06, 2026</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2026/01/07/rubin-review/">The Rubin Review: What Bitcoin Must Fix in 2026</a></h3>
+              
+                <div class="meta">@ Hell Money</div>
+              
+              
+                <div class="meta">January 07, 2026</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2025/09/09/optech-370/">Tapscript, OP_TWEAKADD and Simplicity</a></h3>
+              
+                <div class="meta">@ Bitcoin Optech · 370</div>
+              
+              
+                <div class="meta">September 09, 2025</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2025/06/18/stockholm-syndrome/">Bitcoin Has Stockholm Syndrome</a></h3>
+              
+                <div class="meta">@ Bitcoin Season 2</div>
+              
+              
+                <div class="meta">June 18, 2025</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/bitcoin/2025/05/04/delbrag-talk/">Grokking DelBrag: Out-of-Band On-Chain Fraud Proofs through Circuit Garbling @ Bitcoin&#43;&#43; Austin</a></h3>
               
                 
               
               
-                <div class="meta">December 18, 2026</div>
+                <div class="meta">May 04, 2025</div>
                 
                   
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2025/04/21/opnext-opcodes/">CTV, CSFS and Bitcoin Opcodes</a></h3>
+              
+                <div class="meta">@ OPNEXT 2025</div>
+              
+              
+                <div class="meta">April 21, 2025</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2025/04/09/building-char/">Building Char Network</a></h3>
+              
+                <div class="meta">@ MIT Bitcoin Expo 2025</div>
+              
+              
+                <div class="meta">April 09, 2025</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2025/03/18/ctv-csfs/">CTV/CSFS: Is This Bitcoin’s Next Upgrade?</a></h3>
+              
+                <div class="meta">@ Supply Shock</div>
+              
+              
+                <div class="meta">March 18, 2025</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2025/01/08/hell-money/">Bitcoin Soft Fork in 2025?</a></h3>
+              
+                <div class="meta">@ Hell Money</div>
+              
+              
+                <div class="meta">January 08, 2025</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2025/01/07/optech-335/">CTV Enhancement Opcodes</a></h3>
+              
+                <div class="meta">@ Bitcoin Optech · 335</div>
+              
+              
+                <div class="meta">January 07, 2025</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2024/11/11/opnext-ctv/">OP_CTV Revisited</a></h3>
+              
+                <div class="meta">@ OPNEXT 2024</div>
+              
+              
+                <div class="meta">November 11, 2024</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2024/08/28/bitvm-panel/">BitVM: Innovation Without a Soft Fork</a></h3>
+              
+                <div class="meta">@ Bitcoin 2024</div>
+              
+              
+                <div class="meta">August 28, 2024</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2024/08/28/jeremy-season/">Jeremy Season</a></h3>
+              
+                <div class="meta">@ Bitcoin Magazine</div>
+              
+              
+                <div class="meta">August 28, 2024</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2023/05/20/evolving-bitcoin/">Evolving Bitcoin’s Code</a></h3>
+              
+                <div class="meta">@ Bitcoin 2023 · Miami Beach</div>
+              
+              
+                <div class="meta">May 20, 2023</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2022/09/22/optech-218/">Drivechains with ANYPREVOUT and a Trusted Setup</a></h3>
+              
+                <div class="meta">@ Bitcoin Optech · 218</div>
+              
+              
+                <div class="meta">September 22, 2022</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2022/07/06/why/">Why</a></h3>
+              
+                <div class="meta">@ MIT Bitcoin Expo 2022</div>
+              
+              
+                <div class="meta">July 06, 2022</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2022/01/17/ctv-livera/">What Is Check Template Verify?</a></h3>
+              
+                <div class="meta">@ Stephan Livera Podcast · 339</div>
+              
+              
+                <div class="meta">January 17, 2022</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2022/01/07/compass/">Smart Contracts for Bitcoin?</a></h3>
+              
+                <div class="meta">@ Compass Podcast · 70</div>
+              
+              
+                <div class="meta">January 07, 2022</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2021/11/05/tabconf-covenants/">Covenants with Andrew Poelstra</a></h3>
+              
+                <div class="meta">@ TABConf 2021</div>
+              
+              
+                <div class="meta">November 05, 2021</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2021/07/11/wasabi-sapio/">Sapio, Next Generation Bitcoin Smart Contracts</a></h3>
+              
+                <div class="meta">@ Wasabi Wallet</div>
+              
+              
+                <div class="meta">July 11, 2021</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
                 
               
             </article>
@@ -219,12 +543,51 @@
             </article>
           
             <article class="content-item">
+              <h3><a href="/talks/2020/05/08/swan-signal/">Jeremy Rubin and Rockstar Developer</a></h3>
+              
+                <div class="meta">@ Swan Signal Live · 9</div>
+              
+              
+                <div class="meta">May 08, 2020</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
               <h3><a href="/talks/2020/04/06/mit-expo-2020/">BIP-119</a></h3>
               
                 <div class="meta">@ MIT Bitcoin Expo 2020</div>
               
               
                 <div class="meta">April 06, 2020</div>
+                
+                  <div class="meta">Tags: bitcoin</div>
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2026/12/18/2020-01-30-chaincode-3/">CHECKTEMPLATEVERIFY on the Chaincode Podcast</a></h3>
+              
+                
+              
+              
+                <div class="meta">January 30, 2020</div>
+                
+                  
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2019/09/11/securethebag/">BIP: OP_SECURETHEBAG</a></h3>
+              
+                <div class="meta">@ Scaling Bitcoin · Tel Aviv</div>
+              
+              
+                <div class="meta">September 11, 2019</div>
                 
                   <div class="meta">Tags: bitcoin</div>
                 
@@ -323,7 +686,20 @@
             </article>
           
             <article class="content-item">
-              <h3><a href="/talks/2017/02/01/matsuo-interview/">Interview by Shin&#39;ichiro Matsuo on Bitcoin Development</a></h3>
+              <h3><a href="/talks/2017/04/20/asicboost-interview/">What is Asicboost?</a></h3>
+              
+                <div class="meta">@ Bitcoin.com · Interview</div>
+              
+              
+                <div class="meta">April 20, 2017</div>
+                
+                  
+                
+              
+            </article>
+          
+            <article class="content-item">
+              <h3><a href="/talks/2017/02/01/intro-bitcoin-dev-jp/">Introduction to Bitcoin Development</a></h3>
               
                 <div class="meta">@ DG BC-2 Tokyo W&#39;17</div>
               
@@ -336,7 +712,7 @@
             </article>
           
             <article class="content-item">
-              <h3><a href="/talks/2017/02/01/intro-bitcoin-dev-jp/">Introduction to Bitcoin Development</a></h3>
+              <h3><a href="/talks/2017/02/01/matsuo-interview/">Interview by Shin&#39;ichiro Matsuo on Bitcoin Development</a></h3>
               
                 <div class="meta">@ DG BC-2 Tokyo W&#39;17</div>
               
@@ -411,7 +787,12 @@
         <footer class="site-footer">
             <div class="footer-inner">
                 <p>&copy; 2011-2026 Jeremy Rubin. All rights reserved.</p>
-                <a href="/atom.xml">RSS</a>
+                <nav class="topics" aria-label="More links">
+                    <a href="/archive/">Site Index</a>
+                    <a href="/collections/">Collections</a>
+                    <a href="https://github.com/JeremyRubin">GitHub</a>
+                    <a href="/atom.xml">RSS</a>
+                </nav>
             </div>
         </footer>
     </body>

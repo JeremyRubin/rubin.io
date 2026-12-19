@@ -8,17 +8,15 @@
 
   
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#c08a3a">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#f8f5ed">
+  <meta name="color-scheme" content="light">
 
   
   <link rel="stylesheet" href="/public/css/syntax.css">
-  <link rel="stylesheet" href="/public/font-awesome-4.5.0/css/font-awesome.min.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="/public/css/jr-2026.css">
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  
 
   
   <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/public/apple-touch-icon-144-precomposed.png">
@@ -71,30 +69,68 @@
         <a class="skip-link" href="#main">Skip to content</a>
         <header class="site-header">
     <div class="header-inner">
-        <div class="brand">
-            <a class="brand-mark" href="/">JR</a>
-            <div class="brand-text">
-                <a class="brand-name" href="/">Jeremy Rubin</a>
-                <span class="brand-tagline">Bitcoin research, smart contracts, and applied cryptography.</span>
+        <div class="masthead">
+            <span class="imprint">Bitcoin protocol<br> &amp; applied cryptography</span>
+            <a class="brand" href="/">Jeremy Rubin</a>
+            <div class="site-actions">
+                <a href="/public/pdfs/resume.pdf">Résumé ↗</a>
+                <a href="https://twitter.com/JeremyRubin">Twitter ↗</a>
             </div>
         </div>
-        <nav class="site-nav">
-            <a class="nav-link" href="/">Home</a>
-            <a class="nav-link" href="/blog/">Blog</a>
-            <a class="nav-link" href="/talks/">Talks</a>
-            <a class="nav-link" href="/projects/">Projects</a>
-            <a class="nav-link" href="/archive/">Site Index</a>
+        <nav class="site-nav" aria-label="Main">
+            
+            
+                
+            
+            
+                
+                
+                
+                <a class="nav-link" href="/">Home</a>
+            
+                
+                
+                
+                    
+                
+                <a class="nav-link" href="/blog/" aria-current="location">Blog</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/publications/">Publications</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/talks/">Talks</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/projects/">Projects</a>
+            
+                
+                
+                
+                <a class="nav-link" href="/about/">About</a>
+            
+            <button hidden class="search-open" aria-label="Search site" aria-haspopup="dialog">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+                <span>Search</span><kbd>⌘ K</kbd>
+            </button>
         </nav>
-        <div class="site-actions">
-            <a class="icon-button" href="/public/pdfs/resume.pdf" aria-label="Resume">
-                <i class="fa fa-file-text-o" aria-hidden="true"></i>
-            </a>
-            <a class="icon-button" href="https://twitter.com/JeremyRubin" aria-label="Twitter">
-                <i class="fa fa-twitter" aria-hidden="true"></i>
-            </a>
-        </div>
     </div>
 </header>
+<dialog id="search" aria-label="Site search">
+    <div class="search-bar">
+        <input type="search" aria-label="Search the site" placeholder="Search articles, talks, projects…" autofocus>
+        <button type="button" aria-label="Close search">×</button>
+    </div>
+    <p role="status"></p>
+    <div class="search-results"></div>
+</dialog>
+<script defer src="/public/search.js"></script>
 
         <main id="main" class="content container">
             
@@ -114,60 +150,65 @@ finished spools of zipper material and zips come out.</p>
 <h2 id="filament-making">Filament Making</h2>
 <p>Filaments are used to make the plastic zipping ribs.</p>
 <p>They start out as raw plastic pelts.</p>
-<p><img src="https://www.dropbox.com/s/n8br4vzqq44xze7/raw_pelts.JPG?raw=1" alt="" class="center-image" /></p>
+<p><img loading="lazy" src="/public/img/shenzhen/raw_pelts.jpg" alt="" class="center-image" /></p>
 <p>If a black color is desired, a small amount of dye pellets are added.</p>
-<p><img src="https://www.dropbox.com/s/7l965n0n6di2wt4/dyed_pelts.JPG?raw=1" alt="" class="center-image" /></p>
+<p><img loading="lazy" src="/public/img/shenzhen/dyed_pelts.jpg" alt="" class="center-image" /></p>
 <p>The pellets go into the hopper (far left) to be melted down/mixed and then extruded.</p>
-<p><img src="https://www.dropbox.com/s/jp0i21hx2k4ehkh/filament_pano.JPG?raw=1" alt="" class="center-image" /></p>
+<p><img loading="lazy" src="/public/img/shenzhen/filament_pano.jpg" alt="" class="center-image" /></p>
 <p>Unfortunately, I didn&rsquo;t get great pictures of this part, but the filaments are
 pulled through, cooled, and then spooled.</p>
 <p>Maybe this picture will help you, but I can&rsquo;t really make sense of it.</p>
-<p><img src="https://www.dropbox.com/s/749pvs877ijxpfc/extruded.JPG?raw=1" alt="" class="center-image" /></p>
+<p><img loading="lazy" src="/public/img/shenzhen/extruded.jpg" alt="" class="center-image" /></p>
 <h2 id="tape-weaving">Tape Weaving</h2>
 <p>Tapes are woven from some nylon/cotton thread. I&rsquo;m not sure if this is made on
 site or not, but I think if I recall it is a separate factory.</p>
 <p>The thread goes into weaving machines.</p>
-<p class="caption"><img src="https://www.dropbox.com/s/ewpefmt4c3hfgoi/weaver3.gif?raw=1" alt="" class="center-image" />
+<p class="caption"><video class="center-image" style="max-width:100%" src="/public/img/shenzhen/weaver3.mp4" muted autoplay loop playsinline controls></video>
 Weaving machine, slowed down many times.</p>
-<p class="caption"><img src="https://www.dropbox.com/s/xqmq8galwcy6w2o/weaverarray.JPG?raw=1" alt="" class="center-image" />
+<p class="caption"><img loading="lazy" src="/public/img/shenzhen/weaverarray.jpg" alt="" class="center-image" />
 Many arrays of weaving machines. Each machine weaves several tapes at once.</p>
 <h1 id="zip-integrating">Zip Integrating</h1>
 <p>These machines knit in the filaments into a plastic zipper. This is either onto a woven tape, or standalone (both are pictured below).</p>
-<p><img src="https://www.dropbox.com/s/tf9ije2g7k0wku9/knit-tape.JPG?raw=1" alt="" class="center-image" /></p>
-<p><img src="https://www.dropbox.com/s/sde4tpradlqmrmz/standalone.JPG?raw=1" alt="" class="center-image" /></p>
+<p><img loading="lazy" src="/public/img/shenzhen/knit-tape.jpg" alt="" class="center-image" /></p>
+<p><img loading="lazy" src="/public/img/shenzhen/standalone.jpg" alt="" class="center-image" /></p>
 <h2 id="slider-making">Slider Making</h2>
 <p>A Zipper Slider starts out
 looking like this:</p>
-<p class="caption"><img src="https://www.dropbox.com/s/30yzyuzpifdwl8e/IMG_0404.JPG?raw=1" alt="" class="center-image" />
+<p class="caption"><img loading="lazy" src="/public/img/shenzhen/img_0404.jpg" alt="" class="center-image" />
 Raw metal.</p>
 <p>The metal is melted down and sent to die casting molds.</p>
-<p class="caption"><img src="https://www.dropbox.com/s/lqd42depoi45sb4/IMG_0408.JPG?raw=1" alt="" class="center-image" />
+<p class="caption"><img loading="lazy" src="/public/img/shenzhen/img_0408.jpg" alt="" class="center-image" />
 Die casting machines cranking out zips.</p>
-<p class="caption"><img src="https://www.dropbox.com/s/03ie51qj76bhl2e/diecast.gif?raw=1" alt="" class="center-image" />
+<p class="caption"><video class="center-image" style="max-width:100%" src="/public/img/shenzhen/diecast.mp4" muted autoplay loop playsinline controls></video>
 Live die casting, metal refil pouring in the background.</p>
-<p class="caption"><img src="https://www.dropbox.com/s/7dc639ray9w58j0/diecastscale.JPG?raw=1" alt="" class="center-image" />
+<p class="caption"><img loading="lazy" src="/public/img/shenzhen/diecastscale.jpg" alt="" class="center-image" />
 They make a lot of sliders!</p>
-<p class="caption"><img src="https://www.dropbox.com/s/jnowflshwct6sqc/IMG_0403.JPG?raw=1" alt="" class="center-image" />
+<p class="caption"><img loading="lazy" src="/public/img/shenzhen/img_0403.jpg" alt="" class="center-image" />
 Die cast pieces coming out of the mold.</p>
 <p>Then the pieces go through multiple polishing phases.</p>
-<p class="caption"><img src="https://www.dropbox.com/s/heoqlh1027reqgn/IMG_0418.JPG?raw=1" alt="" class="center-image" />
+<p class="caption"><img loading="lazy" src="/public/img/shenzhen/img_0418.jpg" alt="" class="center-image" />
 Separated pieces going into the polisher. One of ~5 polish phases.</p>
 <p>Lastly, some assembly of the flap and the zip.</p>
-<p class="caption"><img src="https://www.dropbox.com/s/vp2jjp6y839a0w6/zip_assemble.gif?raw=1" alt="" class="center-image" />
+<p class="caption"><video class="center-image" style="max-width:100%" src="/public/img/shenzhen/zip_assemble.mp4" muted autoplay loop playsinline controls></video>
 Putting together the zipper metal components by hand.</p>
-<p class="caption"><img src="https://www.dropbox.com/s/7n41t42b6q8mcfv/auto_assemble.gif?raw=1" alt="" class="center-image" />
+<p class="caption"><video class="center-image" style="max-width:100%" src="/public/img/shenzhen/auto_assemble.mp4" muted autoplay loop playsinline controls></video>
 Less specialized zipper assemblies are automated.</p>
-<p class="caption"><img src="https://www.dropbox.com/s/cv1pqe54yijs3fl/auto_assemble2.gif?raw=1" alt="" class="center-image" />
+<p class="caption"><video class="center-image" style="max-width:100%" src="/public/img/shenzhen/auto_assemble2.mp4" muted autoplay loop playsinline controls></video>
 The alignment process involves a properly shaped “needle” and a vibrating, spinning bowl.</p>
 <h2 id="packaging">Packaging</h2>
-<p class="caption"><img src="https://www.dropbox.com/s/t64pz1vw0gthzk5/spindle2.gif?raw=1" alt="" class="center-image" />
+<p class="caption"><video class="center-image" style="max-width:100%" src="/public/img/shenzhen/spindle2.mp4" muted autoplay loop playsinline controls></video>
 Chord spindling machine. Back and forth makes it tidy for sale!</p>
-<p class="caption"><img src="https://www.dropbox.com/s/194k2isakds9mq9/spindle.gif?raw=1" alt="" class="center-image" />
+<p class="caption"><video class="center-image" style="max-width:100%" src="/public/img/shenzhen/spindle.mp4" muted autoplay loop playsinline controls></video>
 Chord spindling machine release.</p>
 
+    
   </div>
   
+  
     
+  
+  
+  
     <div class="post-footer">
       <h3>Share this post</h3>
       <div class="post-share">
@@ -185,42 +226,28 @@ Chord spindling machine release.</p>
   
 </article>
 
-  <aside class="related">
-    <h3>You might also enjoy...</h3>
+  
+  
+  <nav class="related" aria-label="Series">
+    <a class="section-link" href="/shenzhen/">Shenzhen Journey</a>
     <ul class="related-posts">
-      
-        
-          <li>
-            <a href="/talks/2026/12/18/2020-01-30-chaincode-3/">
-              
-              <small><time datetime="2026-12-18T20:38:06&#43;00:00">18 Dec 2026</time></small>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/bitcoin/2026/12/18/shrincs-wallet-behavior/">
-              SHRINCS, wallet behavior and block capacity
-              <small><time datetime="2026-12-18T00:00:00&#43;00:00">18 Dec 2026</time></small>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/bitcoin/2026/12/18/shrincs-pk-seed/">
-              SHRINCS: How to &#39;Splain your RandGen
-              <small><time datetime="2026-12-18T00:00:00&#43;00:00">18 Dec 2026</time></small>
-            </a>
-          </li>
-        
-      
+      <li>← Previous &nbsp; <a href="/shenzhen/2015/06/23/sz-adventure-17/">Leather Factory Tour</a></li>
+      <li>Next → &nbsp; <a href="/shenzhen/2015/06/26/sz-adventure-20.1/">Mannequin Factory Tour</a></li>
     </ul>
-  </aside>
+  </nav>
+
 
 
         </main>
         <footer class="site-footer">
             <div class="footer-inner">
                 <p>&copy; 2011-2026 Jeremy Rubin. All rights reserved.</p>
-                <a href="/atom.xml">RSS</a>
+                <nav class="topics" aria-label="More links">
+                    <a href="/archive/">Site Index</a>
+                    <a href="/collections/">Collections</a>
+                    <a href="https://github.com/JeremyRubin">GitHub</a>
+                    <a href="/atom.xml">RSS</a>
+                </nav>
             </div>
         </footer>
     </body>
