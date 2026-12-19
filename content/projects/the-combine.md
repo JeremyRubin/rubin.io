@@ -1,4 +1,11 @@
 ---
+publication:
+  issued: "2015-05-13"
+  kind: "Project proposal"
+  topic: "Interfaces"
+  title: "CMS.360 Project Proposal: The Combine"
+pdf_url: "/public/pdfs/cms360report.pdf"
+abstract: "A civic media proposal for MIT’s CMS.360, advised by Erhardt Graffe and Ethan Zuckerman."
 weight: 2
 card_order: 2
 title: The Combine

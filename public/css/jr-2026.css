@@ -468,3 +468,9 @@ pre code { background: transparent; padding: 0; font: inherit; }
 @media (max-width: 52rem), (pointer: coarse) {
   .search-open kbd { display: none; }
 }
+
+.citation { border-block: 1px solid var(--line); padding-block: 1.25rem; margin-top: 1.5rem; }
+.citation p { margin: 0 0 .65rem; }
+.citation summary { cursor: pointer; color: var(--accent); text-decoration: underline; }
+.citation details { margin-top: .4rem; }
+.citation pre { white-space: pre-wrap; overflow-wrap: anywhere; user-select: all; }

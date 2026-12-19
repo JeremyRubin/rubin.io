@@ -1,4 +1,11 @@
 ---
+publication:
+  issued: "2014"
+  kind: "Technical report"
+  topic: "Covenants"
+  authors: ["Jeremy Rubin", "Manali Naik", "Nitya Subramanian"]
+pdf_url: "/public/pdfs/858report.pdf"
+abstract: "A joint report with Manali Naik and Nitya Subramanian on representing contract branches in a Merkle tree."
 card_order: 1
 weight: 3
 subtitle: Final Project for 6.858 Computer Systems Security 

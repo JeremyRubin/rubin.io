@@ -10,8 +10,9 @@
   <div class="post-body">
     {{ .Content }}
   </div>
+  {{ if .Params.publication }}{{ partial "citation.html" . }}{{ end }}
   {{ if not $project }}
-    {{ if or .Params.external_url .Params.pdf_url }}{{ partial "reference.html" . }}{{ end }}
+    {{ if and (not .Params.publication) (or .Params.external_url .Params.pdf_url) }}{{ partial "reference.html" . }}{{ end }}
     <div class="post-footer">
       <h3>Share this post</h3>
       <div class="post-share">{{ partial "share.html" . }}</div>

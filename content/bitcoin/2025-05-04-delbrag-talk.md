@@ -1,4 +1,8 @@
 ---
+publication:
+  issued: "2025-05-04"
+  kind: "Slides"
+  topic: "Scaling"
 category: talks
 title: "Grokking DelBrag: Out-of-Band On-Chain Fraud Proofs through Circuit Garbling @ Bitcoin++ Austin"
 pdf_url: "/public/pdfs/delbrag-talk-btcpp-austin-2025.pdf"

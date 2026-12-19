@@ -1,4 +1,11 @@
 ---
+publication:
+  issued: "2015"
+  kind: "Project report"
+  topic: "Systems"
+  title: "VerifiedDSP: Verifying Digital Signal Processing Designs in Coq"
+pdf_url: "/public/pdfs/888report.pdf"
+abstract: "An MIT certified systems software project on specifying digital signal processing designs in Coq."
 weight: 1
 card_order: 3
 title: Verified DSP in Coq

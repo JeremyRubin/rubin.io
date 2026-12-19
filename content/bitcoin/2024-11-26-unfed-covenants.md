@@ -1,4 +1,9 @@
 ---
+publication:
+  issued: "2024-11-26"
+  kind: "Working paper"
+  topic: "Covenants"
+  title: "Un-FE’d Covenants: Char-ting a new path to Emulated Covenants via BitVM Integrity Checks"
 title: Un-FE’d Covenants
 pdf_url: "/public/pdfs/unfedcovenants.pdf"
 abstract: "Proposes a practical, oracle-assisted covenant system using off-chain computation, key management, and BitVM-style incentives to enforce covenant logic without protocol changes."

@@ -1,4 +1,14 @@
 ---
+publication:
+  issued: "2014-10-05"
+  kind: "UIST 2014"
+  topic: "Interfaces"
+  authors: ["Kent Lyons", "Seung Wook Kim", "Shigeyuki Seko", "David Nguyen", "Audrey Desjardins", "Mélodie Vidal", "David Dobbelstein", "Jeremy Rubin"]
+  doi: "10.1145/2642918.2647361"
+  pages: "351--354"
+  booktitle: "Proceedings of the 27th Annual ACM Symposium on User Interface Software and Technology"
+pdf_url: "/public/pdfs/loupe.pdf"
+abstract: "A handheld near-eye display that uses position, focal depth and a circular field of view to navigate information feeds."
 title: "Loupe: a handheld near-eye display"
 shorttitle: Loupe
 pic: /public/img/loupe.png

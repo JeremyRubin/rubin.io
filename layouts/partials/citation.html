@@ -1,0 +1,26 @@
+{{- $work := .Params.publication -}}
+{{- $title := $work.title | default .Title -}}
+{{- $authors := $work.authors | default (slice site.Title) -}}
+{{- $year := substr $work.issued 0 4 -}}
+{{- $key := path.BaseName .Params.pdf_url -}}
+{{- $type := cond (isset $work "school") "mastersthesis" (cond (isset $work "doi") "inproceedings" "misc") -}}
+<div class="citation">
+  <p class="meta">{{ $work.kind }} · {{ $work.issued }}{{ with $work.edition }} · PDF edition {{ . }}{{ end }}</p>
+  <p>{{ delimit $authors ", " " and " }}. <cite>{{ $title }}</cite>. {{ $year }}.{{ with $work.doi }} <a href="https://doi.org/{{ . }}">DOI {{ . }}</a>{{ end }}</p>
+  <a href="{{ .Params.pdf_url }}">Read PDF ↗</a>
+  <details>
+    <summary>BibTeX</summary>
+    <pre>@{{ $type }}{rubin-{{ $year }}-{{ $key }},
+  title = {{ printf "{{%s}}" $title }},
+  author = {{ "{" }}{{ delimit $authors " and " }}},
+  year = {{ "{" }}{{ $year }}},
+{{ with $work.booktitle }}  booktitle = {{ "{" }}{{ . }}},
+  pages = {{ "{" }}{{ $work.pages }}},
+  doi = {{ "{" }}{{ $work.doi }}},
+{{ else with $work.school }}  school = {{ "{" }}{{ . }}},
+  type = {MEng thesis},
+{{ else }}  note = {{ "{" }}{{ $work.kind }}{{ with $work.edition }}, PDF edition {{ . }}{{ end }}},
+{{ end }}  url = {{ "{" }}{{ .Permalink }}}
+}</pre>
+  </details>
+</div>

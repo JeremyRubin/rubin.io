@@ -1,4 +1,10 @@
 ---
+publication:
+  issued: "2015-12-09"
+  kind: "Project report"
+  topic: "Distributed systems"
+pdf_url: "/public/pdfs/federation.pdf"
+abstract: "What makes a service federated? This report examines the effects of interoperable providers on fault tolerance, privacy and user choice."
 card_order: 3
 weight: 3
 subtitle: Final Project for CMS.S62 The Internet as Social Artifact

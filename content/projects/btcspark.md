@@ -1,4 +1,10 @@
 ---
+publication:
+  issued: "2015-12-16"
+  kind: "Project report"
+  topic: "Distributed systems"
+pdf_url: "/public/pdfs/s897report.pdf"
+abstract: "A toolkit for querying the Bitcoin blockchain with Apache Spark."
 subtitle: Final Project for 6.s897 Large Scale Systems Engineering
 title: "BTCSpark: Scalable Analysis of the Bitcoin Blockchain using Spark"
 shorttitle: BTCSpark

@@ -1,4 +1,12 @@
 ---
+publication:
+  issued: "2015-05-08"
+  kind: "Project report"
+  topic: "Distributed systems"
+  title: "Oort: Stellar Consensus Protocol Implementation"
+  authors: ["Jeremy Rubin", "John Holliman"]
+pdf_url: "/public/pdfs/oort.pdf"
+abstract: "John Holliman and I implemented the Stellar Consensus Protocol for MIT’s distributed systems course."
 weight: 3
 card_order: 1
 subtitle: Final Project for 6.824 Distributed Systems
