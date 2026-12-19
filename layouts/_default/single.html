@@ -22,8 +22,8 @@
         {{ range . }}
           <li>
             <a href="{{ .url }}">{{ .title }}</a>
-            <div class="meta">{{ .source }} · {{ .year }}</div>
-            {{ if .quote }}<blockquote cite="{{ .url }}">{{ .quote }}</blockquote>{{ end }}
+            <div class="meta">{{ .source }} · {{ .year }}{{ with .transcript }} · <a href="{{ . }}">Transcript</a>{{ end }}</div>
+            {{ if .quote }}<blockquote cite="{{ .transcript | default .url }}">{{ .quote }}</blockquote>{{ end }}
           </li>
         {{ end }}
       </ul>
