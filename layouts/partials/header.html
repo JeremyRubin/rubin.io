@@ -1,18 +1,26 @@
 <header class="site-header">
     <div class="header-inner">
-        <div class="brand">
-            <a class="brand-mark" href="/">JR</a>
-            <div class="brand-text">
-                <a class="brand-name" href="/">{{ site.Title }}</a>
-                <span class="brand-tagline">{{ site.Params.description }}</span>
-            </div>
-        </div>
-        <nav class="site-nav">
-            <a class="nav-link" href="/">Home</a>
-            <a class="nav-link" href="/blog/">Blog</a>
-            <a class="nav-link" href="/talks/">Talks</a>
-            <a class="nav-link" href="/projects/">Projects</a>
-            <a class="nav-link" href="/archive/">Site Index</a>
+        <a class="brand" href="/">
+            <span class="brand-mark" aria-hidden="true">JR</span>
+            {{ site.Title }}
+        </a>
+        <nav class="site-nav" aria-label="Main">
+            {{ $active := .Section }}
+            {{ if in (slice "bitcoin" "shenzhen" "advent21") $active }}
+                {{ $active = "blog" }}
+            {{ end }}
+            {{ range slice "/" "/blog/" "/talks/" "/projects/" "/archive/" }}
+                {{ $page := site.GetPage . }}
+                {{ $current := "" }}
+                {{ if eq $page $ }}
+                    {{ $current = "page" }}
+                {{ else if and $active (eq $active $page.Section) }}
+                    {{ $current = "location" }}
+                {{ end }}
+                <a class="nav-link" href="{{ . }}"{{ with $current }} aria-current="{{ . }}"{{ end }}>
+                    {{- if eq . "/archive/" }}Site Index{{ else }}{{ $page.Title }}{{ end -}}
+                </a>
+            {{ end }}
         </nav>
         <div class="site-actions">
             <a class="icon-button" href="/public/pdfs/resume.pdf" aria-label="Resume">
