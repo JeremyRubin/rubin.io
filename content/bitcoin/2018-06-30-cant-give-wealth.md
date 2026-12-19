@@ -6,7 +6,7 @@ draft: false
 author: Jeremy Rubin
 tweet: "It's hard to give money -- here's why:"
 ---
-_a version of this originally appeared on [tokendaily.co](https://www.tokendaily.co/blog/giving-money-away), I still need to verify all edits match._
+_a version of this originally appeared on tokendaily.co, I still need to verify all edits match._
 
 *Give a Man a Bitcoin, and You Feed Him for a Day. Teach a Man To Mine Bitcoin, and You
 Feed Him for a Lifetime. -- Ancient Proverb*

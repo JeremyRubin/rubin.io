@@ -42,7 +42,7 @@ diligent study and effort. This is an intimidating prospect for almost anyone,
 and many capable developers drop out for lack of good support. Initiatives like
 [Chaincode](http://chaincode.com)'s [Hacker
 Residency](http://bluematt.bitcoin.ninja/2016/08/08/chaincode/) and
-[DGLAB](https://www.dglab.com/en/)'s [BC2](https://bc-2.jp/) workshop have been
+[DGLAB](https://www.dglab.com/en/)'s [BC2](https://media.dglab.com/2017/03/10-workshop-bc2/) workshop have been
 wildly successful in nurturing talented Bitcoin Core Developers. Scaling
 Bitcoin is simply doing our part to onboard more talent. Explicitly seeking to
 onboard talent from diverse backgrounds is a critical for engineering Bitcoin

@@ -6,7 +6,7 @@ date: 2014-02-14
 ---
 
 ![Tidbit logo](/public/img/tidbit.png)
-I developed Tidbit for the [Node Knockout Hackathon](//nodeknockout.com/) in
+I developed Tidbit for the Node Knockout Hackathon in
 November 2013 with some classmates. Tidbit uses a client's computer to mine for
 Bitcoins as an alternative to website advertising. 
 

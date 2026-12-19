@@ -4,11 +4,10 @@ title: Introduction to Bitcoin Development
 subtitle: DG BC-2 Tokyo W'17
 tags: [bitcoin]
 external_url: "https://vimeo.com/215140673"
-pdf_url: "https://bc-2.jp/archive/season1/materials/0104_performace.pdf"
 abstract: "Introduction to Bitcoin Core development covering the contribution process, BIP lifecycle, and performance considerations."
 ---
 
-Here's an introduction to Bitcoin Core Development I gave at the [BC-2 Workshop](https://bc-2.jp/season1/).
+Here's an introduction to Bitcoin Core Development I gave at the [BC-2 Workshop](https://media.dglab.com/2017/03/10-workshop-bc2/).
 
 - Bitcoin Development process
 - Bitcoin Improvement Proposals (BIP) Process
@@ -16,6 +15,4 @@ Here's an introduction to Bitcoin Core Development I gave at the [BC-2 Workshop]
 
 <iframe webkitallowfullscreen mozallowfullscreen allowfullscreen src="https://player.vimeo.com/video/215140673" height="360" frameborder="0" width="640"></iframe>
 
-
-[PDF of slides here](https://bc-2.jp/archive/season1/materials/0104_performace.pdf)
-
+<!-- Original slides: https://bc-2.jp/archive/season1/materials/0104_performace.pdf -->

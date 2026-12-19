@@ -50,7 +50,7 @@ Because they are managing a federally owned property, I beleive they are
 obligated to follow the First Amendment with respect to registered names.
 Otherwise, I do not think the FCC may legally continue to use them as a
 contractor. To quote
-[ICANNWatch](http://www.icannwatch.org/article.pl?sid=02/04/25/082532):
+ICANNWatch:
 
 > [W]hile a private entity like Neustar is under no intrinsic obligation to
 > respect the First Amendment, the fact that they did this under government

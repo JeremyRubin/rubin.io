@@ -4,7 +4,7 @@ pic: /public/img/junkyard.jpg
 date: 2011-08-01
 ---
 
-[The Junkyard Jumbotron](http://jumbotron.media.mit.edu/)
+[The Junkyard Jumbotron](https://civic.mit.edu/blog/csik/junkyard-jumbotron)
  lets you take a bunch of random 
 displays and instantly stitch them together into a large, 
 virtual display, simply by taking a photograph of them. It 

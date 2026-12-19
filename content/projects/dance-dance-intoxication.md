@@ -11,7 +11,7 @@ with the other Nokia interns. It
 was a 6 ingredient Barbot which 
 delivered drinks in exchange for 
 dancing. The 500SW went to the 
-[SF BarBot 2013](//www.barbot.us/)
+SF BarBot 2013
  competition, and it 
 caught some good press (Hackaday, 
 Popular Science, etc). More info 
