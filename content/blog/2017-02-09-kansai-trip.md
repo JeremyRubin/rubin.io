@@ -23,9 +23,6 @@ past midnight (these are all problems I've heard higher-end Manga Kissaten do
 not suffer). Blearly eyed, I made my way to the train station and purchased a
 ticket, and boarded the first train to Osaka.
 
-![Shinkansen! Shinkansen!]()
-
-
 ### Osaka
 
 Upon arriving in Osaka I made my way down to a place called Spa World in an area
@@ -34,16 +31,12 @@ elsewhere nearby. After comparing the offerings across the street, I found a
 really nice backpacker's hostel where I was able to secure a private room
 (Japanese style) for about $13 USD a night.
 
-![Selfie in the hostel]()
-
 From the hostel I decided to just walk the length of the city, starting from the
 hostel all the way to Umeda. As a straight shot, this is about 4 miles, but I
 wandered around so it was longer.
 
 For lunch I ate okonomiyaki (a Japanese "pizza" that's a little closer to a
 omelette). It is served on a hot griddle, yum!
-
-![]()
 
 Later that night I went to the Don Quixote. DQ is like a wacky Walmart/Spencer's
 Gifts hybrid. It has everything from groceries to a sex shop. A few floors up
@@ -54,9 +47,6 @@ for _anything_. I asked some other players if they could help me exchange, and
 they agreed because they thought you could cash out too. When they found out
 they couldn't, they seemed to be a little off put, but I gave them my tokens so
 they were happy. What was weird is they even had a bank for the tokens...
-
-![Token bank]()
-
 
 ### Nara
 

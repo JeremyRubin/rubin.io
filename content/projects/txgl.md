@@ -9,7 +9,7 @@ date: 2017-01-28
 TXGL is a graphical framework, loosely based on circuit diagrams, for describing
 multi-transaction Bitcoin Contracts.
 
-_You can download the TXGL SVG template [here](/public/img/txgl/txgl.svg)._
+_You can download the TXGL SVG template [here](/public/img/txgl/TXGL.svg)._
 
 _This work is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)._
 
@@ -269,4 +269,4 @@ working list of things I'll hopefully add in the coming weeks.
 1. SIGHASH\_ANYONECANPAY
 
 
-_You can download the TXGL SVG template [here](/public/img/txgl/txgl.svg)._
+_You can download the TXGL SVG template [here](/public/img/txgl/TXGL.svg)._
