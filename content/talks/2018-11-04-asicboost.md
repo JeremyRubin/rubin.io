@@ -1,4 +1,5 @@
 ---
+keywords: [ASICBoost]
 title: The Problem with ASICBOOST
 subtitle: BC2 Tokyo
 tags: [bitcoin]

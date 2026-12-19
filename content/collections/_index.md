@@ -10,7 +10,7 @@ A few routes through the archive, in the order I’d read them.
 1. Start with [Merkelized Abstract Syntax Trees](/projects/MAST/), a 2014 MIT report with Manali Naik and Nitya Subramanian.
 2. Read [Templates, Eltoo, and Covenants, Oh My!](/blog/2021/07/02/covenants/) for the debate seven years later.
 3. Compare [BIP 119](/projects/bip-119/) with [Sapio](/projects/sapio/), a language for writing contracts.
-4. Hear [Andrew Poelstra and me discuss covenants](/talks/2021/11/05/tabconf-covenants/) or follow the [27-day Bitcoin Advent Calendar](/advent21/).
+4. Read [my discussion with Andrew Poelstra](/talks/2021/11/05/tabconf-covenants/) or follow the [27-day Bitcoin Advent Calendar](/advent21/).
 
 ## Scaling Bitcoin
 
@@ -32,3 +32,16 @@ In 2015 I went to Shenzhen. Start with [the flight in](/shenzhen/2015/06/07/sz-a
 - [TinyCoin](/projects/tinycoin/) · A cryptocurrency small enough to teach in one sitting.
 - [Graffiti Codes](/projects/graffiti-codes/) · An experiment in drawing machine-readable gestures.
 - [Loupe](/projects/nokia-loupe/) · A handheld display you hold up to your eye.
+
+## Ideas revisited
+
+- **Bitcoin Script.** [CheckSigFromStack for 5 Byte Values](/blog/2021/07/02/signing-5-bytes/) appeared in 2021. Blockstream’s [Script State from Lamport Signatures](https://blog.blockstream.com/script-state-from-lamport-signatures) revisits the observation in the context of BitVM.
+- **Connector outputs.** My [2021 mailing-list explainer](/bitcoin/2021/03/10/coin-delegates/) credits others who knew the technique. The updated text discusses its use in Ark and BitVM.
+- **Fee sponsorship.** Compare my [Transaction Sponsors draft and implementation](/projects/transaction-sponsors/) with [the later discussion on Delving Bitcoin](https://delvingbitcoin.org/t/improving-transaction-sponsor-blockspace-efficiency/696).
+- **Stellar.** [Oort](/projects/oort-consensus/) was a student implementation of the consensus protocol. Three years later I worked on [Lightning on Stellar](/projects/lightning-on-stellar/).
+
+## Public debate
+
+- [ASICBoost interview](/talks/2017/04/20/asicboost-interview/) and [the Tokyo talk](/talks/2018/11/04/asicboost/).
+- [My 2018 TechCrunch essay on ETH](/blog/2018/09/02/collapse-of-eth/).
+- [The virtual lapel pin and government censorship](/blog/2017/09/01/usg-censorship-fuck-nazis/).
