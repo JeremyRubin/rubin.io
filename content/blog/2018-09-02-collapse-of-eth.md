@@ -23,10 +23,10 @@ forward_links:
       “So I think Bitcoin, some bitcoiners, who saw that were like, okay, well, now, this is an investable asset, because people there are at least committed to this being an asset, as opposed to something other than an asset, because they were quite vocal people that said ETH is not an asset. Like to make it an asset would be to harm Ethereum's goal, right. That was actually very popular view in 2018.”
 title: The collapse of ETH is inevitable
 subtitle: TechCrunch · Opinion
-abstract: "What if Ethereum takes off, but nobody needs to buy ETH to use it?"
+abstract: "On September 2, 2018, I published an essay in TechCrunch asking how Ethereum’s planned move to proof of stake would work if Ethereum took off but the value of ETH collapsed."
 ---
 
-[Read the original essay in TechCrunch](https://techcrunch.com/2018/09/02/the-collapse-of-eth-is-inevitable/).
+[Read the original essay](https://techcrunch.com/2018/09/02/the-collapse-of-eth-is-inevitable/).
 
 ## Looking back
 
@@ -35,3 +35,5 @@ In 2018, if you told someone Ethereum could succeed even if ETH went to zero, yo
 What I find interesting in [Su Zhu’s account](#as-seen-in) is what convinced some bitcoiners to take ETH seriously as an investment. They saw people in Ethereum rally around making sure the scenario I’d laid out couldn’t happen.
 
 [Vitalik’s reply](https://www.reddit.com/r/ethtrader/comments/9ch5ls/comment/e5av470/) gives a concrete example. You could pay a third party in any token you liked, but somebody would still have to pay the protocol in ETH. He linked to an [August 2018 proposal](https://ethresear.ch/t/draft-position-paper-on-resource-pricing/2838) that predated the essay. [EIP-1559](https://eips.ethereum.org/EIPS/eip-1559) later made that base fee payable in ETH and burned it.
+
+Since then, the Ethereum ecosystem has fragmented across a growing number of chains. Even Uniswap Labs [launched its own Ethereum L2, Unichain](https://blog.uniswap.org/unichain-mainnet-is-here). How much of the value created on those chains ends up accruing to ETH?
