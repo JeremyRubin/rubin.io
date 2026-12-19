@@ -13,7 +13,7 @@
             {{ if in (slice "bitcoin" "shenzhen" "advent21") $active }}
                 {{ $active = "blog" }}
             {{ end }}
-            {{ range slice "/" "/blog/" "/talks/" "/projects/" "/archive/" }}
+            {{ range slice "/" "/blog/" "/publications/" "/talks/" "/projects/" "/about/" }}
                 {{ $page := site.GetPage . }}
                 {{ $current := "" }}
                 {{ if eq $page $ }}
@@ -22,7 +22,7 @@
                     {{ $current = "location" }}
                 {{ end }}
                 <a class="nav-link" href="{{ . }}"{{ with $current }} aria-current="{{ . }}"{{ end }}>
-                    {{- if eq . "/archive/" }}Site Index{{ else }}{{ $page.Title }}{{ end -}}
+                    {{- $page.Title -}}
                 </a>
             {{ end }}
             <button hidden class="search-open" aria-label="Search site" aria-haspopup="dialog">

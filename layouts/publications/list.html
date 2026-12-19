@@ -1,0 +1,33 @@
+{{ define "main" }}
+<article class="reader">
+  <h1 class="post-title">{{ .Title }}</h1>
+  {{ .Content }}
+  {{ $works := where site.RegularPages "Params.publication" "ne" nil }}
+  <nav aria-label="Publication topics" class="topics">
+    {{ range $works.GroupByParam "publication.topic" }}
+      <a href="#{{ .Key | anchorize }}">{{ .Key }}</a>
+    {{ end }}
+  </nav>
+  {{ range $works.GroupByParam "publication.topic" }}
+    <section id="{{ .Key | anchorize }}" class="work-group">
+      <h2>{{ .Key }}</h2>
+      {{ range .Pages.ByDate.Reverse }}
+        {{ $work := .Params.publication }}
+        <article class="work">
+          <p class="meta">{{ substr $work.issued 0 4 }} · {{ $work.kind }}</p>
+          <h3><a href="{{ .RelPermalink }}">{{ $work.title | default .Title }}</a></h3>
+          {{ with $work.authors }}<p>{{ delimit . ", " " and " }}</p>{{ end }}
+          <p>{{ .Params.abstract }}</p>
+          <a href="{{ .Params.pdf_url }}">PDF ↗</a> &nbsp; <a href="{{ .RelPermalink }}#cite">Cite</a>
+          {{ with $work.doi }} &nbsp; <a href="https://doi.org/{{ . }}">DOI ↗</a>{{ end }}
+        </article>
+      {{ end }}
+    </section>
+  {{ end }}
+  <section class="work-group">
+    <h2>Specifications and code</h2>
+    <p><a href="https://github.com/bitcoin/bips/blob/master/bip-0119.mediawiki">BIP 119 · CHECKTEMPLATEVERIFY</a> · <a href="/projects/bip-119/">Background</a> · <a href="https://utxos.org/alternatives/">Alternative designs</a></p>
+    <p><a href="https://github.com/JeremyRubin/bitcoin/tree/checktemplateverify-feb1-workshop">CheckTemplateVerify workshop branch</a> · <a href="/projects/sapio/">Sapio</a></p>
+  </section>
+</article>
+{{ end }}

@@ -7,13 +7,13 @@
         </div>
         <div class="hero-text">
             <p class="eyebrow">From the desk of Jeremy Rubin</p>
-            <h1>Building <em>Char Network</em></h1>
+            <h1>Building <em><a href="/projects/char-network/">Char Network</a></em></h1>
             <p class="lead">A decentralized shared sequencer for Bitcoin Layer 2s.</p>
             <p>Available for talks, workshops, special projects, and strategic advisory.
                I also angel invest in startups (crypto and non-crypto).</p>
             <div class="hero-actions">
                 <a href="mailto:jr@mit.edu">Email me ↗</a>
-                <a href="/projects/">View projects →</a>
+                <a href="/about/">About me →</a>
             </div>
         </div>
     </section>
@@ -25,7 +25,7 @@
             <a class="section-link" href="/blog/">See all posts</a>
         </div>
         <ul class="dispatches">
-            {{ range first 3 $posts }}
+            {{ range first 3 (where $posts "Section" "in" (slice "blog" "bitcoin" "shenzhen")) }}
             <li>
                 <div class="meta">{{ .Date.Format "January 02, 2006" }}</div>
                 <strong><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></strong>
@@ -36,33 +36,29 @@
 
     <section class="section">
         <div class="section-head">
-            <h2 class="section-title">Highlights</h2>
+            <h2 class="section-title">Selected work</h2>
+            <a class="section-link" href="/publications/">Publications</a>
         </div>
-        <ul class="highlight-list">
-            <li>
-                <a href="/projects/tidbit">Tidbit:</a>
-                NJ's AG tried to jail me for saving the free web.
-            </li>
-            <li>
-                <a href="/projects/mit-bitcoin-project">MIT Bitcoin Project:</a>
-                Gave every MIT undergrad $100 of bitcoin.
-            </li>
-            <li>
-                Co-Founded the <a href="https://github.com/mit-dci">MIT Digital Currency Initiative</a>.
-            </li>
-            <li>
-                Co-Founded <a href="https://scalingbitcoin.org">Scaling Bitcoin</a>.
-            </li>
-            <li>
-                MIT '16 MEng EECS + SB CSE.
-            </li>
-            <li>
-                Thesis supervised by <a href="http://people.csail.mit.edu/rivest/">Professor Ronald L. Rivest</a>.
-            </li>
-            <li>
-                Censored by the US Government for saying <a href="https://fucknazis.us">Fuck Nazis</a>.
-            </li>
+        <ul class="dispatches">
+            <li><div class="meta">2014 · Campus experiment</div><a href="/projects/mit-bitcoin-project/">Giving MIT undergraduates $100 in bitcoin</a></li>
+            <li><div class="meta">Bitcoin contracts</div><a href="/projects/bip-119/">BIP 119 and CheckTemplateVerify</a></li>
+            <li><div class="meta">2025 · Research</div><a href="/bitcoin/2025/04/04/delbrag/">Delbrag and the cost of fraud proofs</a></li>
         </ul>
+    </section>
+    <section class="section">
+        <div class="section-head">
+            <h2 class="section-title">From the archives</h2>
+            <a class="section-link" href="/collections/">All collections</a>
+        </div>
+        <div class="archive-feature">
+            <img loading="lazy" src="/public/img/shenzhen/img_0015.jpg" alt="">
+            <div>
+                <p class="eyebrow">Shenzhen · June 2015</p>
+                <h3><a href="/shenzhen/2015/06/10/sz-adventure-4.2/">Inside an injection molding factory</a></h3>
+                <p>On my fourth day in Shenzhen I visited the shops where toys go from a prototype to a production line.</p>
+                <a href="/shenzhen/">See the photo journal →</a>
+            </div>
+        </div>
     </section>
 
     <section class="section">
