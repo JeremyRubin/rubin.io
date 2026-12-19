@@ -20,7 +20,7 @@ forward_links:
     quote: |-
       “But I think the bear market, what it brought out was sort of a, like a renewed kind of schelling point […] kind of a repudiation of Jeremy Rubin's idea that you could economically abstract ether out of Ethereum. So if people kind of heard that, and then we're like, well, definitely, that's not going to happen. And here's why it's not going to happen.
 
-      “[…] there were quite vocal people that said ETH is not an asset. Like to make it an asset would be to harm Ethereum's goal, right. That was actually very popular view in 2018.”
+      “So I think Bitcoin, some bitcoiners, who saw that were like, okay, well, now, this is an investable asset, because people there are at least committed to this being an asset, as opposed to something other than an asset, because they were quite vocal people that said ETH is not an asset. Like to make it an asset would be to harm Ethereum's goal, right. That was actually very popular view in 2018.”
 title: The collapse of ETH is inevitable
 subtitle: TechCrunch · Opinion
 abstract: "What if Ethereum takes off, but nobody needs to buy ETH to use it?"
@@ -30,8 +30,8 @@ abstract: "What if Ethereum takes off, but nobody needs to buy ETH to use it?"
 
 ## Looking back
 
-Suppose you could use Ethereum without anyone having to buy ETH. Would that be a bug? In 2018 you could get a pretty good argument going that it would be a feature.
+In 2018, if you told someone Ethereum could succeed even if ETH went to zero, you might get two very different responses. One was that making ETH an investment would get in the way of what Ethereum was for. The other was that Ethereum had better change.
 
-That’s the part of [Su Zhu’s account](#as-seen-in) that sticks with me. My read is that the essay gave people who disagreed with me a Schelling point. They read it and decided to make sure I was wrong.
+What I find interesting in [Su Zhu’s account](#as-seen-in) is what convinced some bitcoiners to take ETH seriously as an investment. They saw people in Ethereum rally around making sure the scenario I’d laid out couldn’t happen.
 
-Vitalik already had a [fee market proposal](https://ethresear.ch/t/draft-position-paper-on-resource-pricing/2838) when I wrote the piece. He linked it in [his reply](https://www.reddit.com/r/ethtrader/comments/9ch5ls/comment/e5av470/). What I find interesting is how much the politics changed. [EIP-1559](https://eips.ethereum.org/EIPS/eip-1559) made the protocol burn ETH every time someone paid the base fee. How did we get from “making ETH an investable asset might hurt Ethereum” to celebrating the burn as the thing that made ETH *ultra sound money*?
+[Vitalik’s reply](https://www.reddit.com/r/ethtrader/comments/9ch5ls/comment/e5av470/) gives a concrete example. You could pay a third party in any token you liked, but somebody would still have to pay the protocol in ETH. He linked to an [August 2018 proposal](https://ethresear.ch/t/draft-position-paper-on-resource-pricing/2838) that predated the essay. [EIP-1559](https://eips.ethereum.org/EIPS/eip-1559) later made that base fee payable in ETH and burned it.
