@@ -83,3 +83,9 @@ cardinalityThreshold = 10
 name = "tags"
 weight = 80
 cardinalityThreshold = 10
+
+# Match GitHub Pages' extensionless TIMEPieces URL during local preview.
+[[server.redirects]]
+from = "/poap/timepieces"
+to = "/poap/timepieces.html"
+status = 200
