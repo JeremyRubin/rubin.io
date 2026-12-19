@@ -25,5 +25,5 @@ These ones really hurt! Actually, come to think of it most of the massage
 hurt... Anyways, after cupping the remainder of the massage was fairly normal.
 My feet felt pretty fucking awesome afterwards, not bad for 65 RMB.
 
-<p><img src="https://shenzhenadventure.files.wordpress.com/2015/06/img_0077.jpg?w=225" alt="" class="center-image" /></p>
+<!-- Private WordPress image: https://shenzhenadventure.files.wordpress.com/2015/06/img_0077.jpg?w=225 -->
 
