@@ -528,3 +528,15 @@ pre code { background: transparent; padding: 0; font: inherit; }
 .chapters a:hover, .chapters .meta { color: var(--accent); }
 .chapters .meta { display: block; margin-bottom: .4rem; }
 .chapters img { width: 100%; aspect-ratio: 4/3; object-fit: cover; margin-bottom: .45rem; }
+
+.about-portrait {
+  display: block;
+  width: min(34%, 15rem);
+  float: right;
+  margin: .25rem 0 1rem 1.75rem;
+  filter: grayscale(1) sepia(.16);
+}
+.about-portrait ~ h2 { clear: both; }
+@media (max-width: 36rem) {
+  .about-portrait { float: none; width: min(72%, 15rem); margin: 0 auto 1.5rem; }
+}

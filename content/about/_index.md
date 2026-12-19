@@ -3,6 +3,8 @@ title: About
 type: editorial
 weight: 11
 ---
+<img class="about-portrait" src="/public/img/jeremy-rubin-headshot.jpg" width="1360" height="1360" alt="Jeremy Rubin in a tuxedo and bow tie">
+
 I’m Jeremy Rubin. I work on Bitcoin, write software, and sometimes build things that have nothing to do with money. One of them is a [clock that marks time with scents](/projects/smell-clock/).
 
 I’m building [Char Network](/projects/char-network/), a way for independent Bitcoin layer twos to agree on the order of transactions. For the short version, watch [my introduction at Bitcoin 2026](/talks/2026/05/19/wtf-is-char/).
@@ -25,7 +27,7 @@ I’m building [Char Network](/projects/char-network/), a way for independent Bi
 
 I give talks and workshops, advise on special projects, and invest in startups inside and outside Bitcoin. [Email me](mailto:jr@mit.edu) with the topic, audience, and dates.
 
-[GitHub](https://github.com/JeremyRubin) · [Google Scholar](https://scholar.google.com/citations?user=_jbWfpwAAAAJ&hl=en) · [Talk archive](/talks/) · [Download portrait](/public/img/jeremy.jpg)
+[GitHub](https://github.com/JeremyRubin) · [Google Scholar](https://scholar.google.com/citations?user=_jbWfpwAAAAJ&hl=en) · [Talk archive](/talks/) · <a href="/public/img/jeremy-rubin-headshot.jpg" download>Download color headshot</a>
 
 ### Short speaker bio
 
