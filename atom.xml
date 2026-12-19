@@ -837,6 +837,15 @@
   </entry>
   
   <entry>
+    <title>Garbled Circuits</title>
+    <link href="/talks/2025/06/26/garbled-circuits/"/>
+    <updated>2025-06-26T00:00:00&#43;00:00</updated>
+    <id>/talks/2025/06/26/garbled-circuits</id>
+    <content type="html">&lt;p&gt;&lt;a href=&#34;https://luma.com/uonsuvwl&#34;&gt;Event program&lt;/a&gt; · &lt;a href=&#34;/bitcoin/2025/04/04/delbrag/&#34;&gt;Delbrag paper&lt;/a&gt;&lt;/p&gt;
+</content>
+  </entry>
+  
+  <entry>
     <title>Bitcoin Has Stockholm Syndrome</title>
     <link href="/talks/2025/06/18/stockholm-syndrome/"/>
     <updated>2025-06-18T00:00:00&#43;00:00</updated>
@@ -851,7 +860,8 @@
     <id>/bitcoin/2025/05/04/delbrag-talk</id>
     <content type="html">&lt;p&gt;My talk at Bitcoin++ on how DelBrag protocols work, including detailed schematics and timing analysis.&lt;/p&gt;
 &lt;p&gt;Also introduces new concepts of optimistic circuit consistency checks.&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;/public/pdfs/delbrag-talk-btcpp-austin-2025.pdf&#34;&gt;Get the Slides Here&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;/public/pdfs/delbrag-talk-btcpp-austin-2025.pdf&#34;&gt;Slides&lt;/a&gt; · &lt;a href=&#34;https://btcpp.dev/atx25/agenda&#34;&gt;Conference program&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;/bitcoin/2025/04/04/delbrag/&#34;&gt;Original paper&lt;/a&gt; · &lt;a href=&#34;/bitcoin/2025/04/04/delbrag/#cited-by&#34;&gt;Citations and discussion&lt;/a&gt;&lt;/p&gt;
 </content>
   </entry>
   
@@ -881,6 +891,7 @@
     <content type="html">&lt;p&gt;Delbrag is a paper explaining how garbled circuits can be applied to make BitVM style constructs fraud proofs substantially more efficient, at the cost of increased out-of-band information exchange.&lt;/p&gt;
 &lt;p&gt;Delbrag was originally authored in November, 2024, but wasn&amp;rsquo;t published sooner as the author procrastinated.&lt;/p&gt;
 &lt;p&gt;&lt;a href=&#34;/public/pdfs/delbrag.pdf&#34;&gt;Read the full paper.&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Delbrag kicked off a public effort to bring garbled circuits and conditional disclosure of secrets to BitVM and related designs. It also inspired new research into garbled circuits themselves.&lt;/p&gt;
 </content>
   </entry>
   
@@ -10535,7 +10546,7 @@ probably missing some of the fun stuff &amp;ndash; please riff on this!&lt;/p&gt
     <content type="html">&lt;p&gt;&lt;a href=&#34;https://techcrunch.com/2018/09/02/the-collapse-of-eth-is-inevitable/&#34;&gt;Read the original essay&lt;/a&gt;.&lt;/p&gt;
 &lt;h2 id=&#34;looking-back&#34;&gt;Looking back&lt;/h2&gt;
 &lt;p&gt;In 2018, if you told someone Ethereum could succeed even if ETH went to zero, you might get two very different responses. One was that making ETH an investment would get in the way of what Ethereum was for. The other was that Ethereum had better change.&lt;/p&gt;
-&lt;p&gt;What I find interesting in &lt;a href=&#34;#as-seen-in&#34;&gt;Su Zhu’s account&lt;/a&gt; is what convinced some bitcoiners to take ETH seriously as an investment. They saw people in Ethereum rally around making sure the scenario I’d laid out couldn’t happen.&lt;/p&gt;
+&lt;p&gt;What I find interesting in &lt;a href=&#34;#discussion&#34;&gt;Su Zhu’s account&lt;/a&gt; is what convinced some bitcoiners to take ETH seriously as an investment. They saw people in Ethereum rally around making sure the scenario I’d laid out couldn’t happen.&lt;/p&gt;
 &lt;p&gt;&lt;a href=&#34;https://www.reddit.com/r/ethtrader/comments/9ch5ls/comment/e5av470/&#34;&gt;Vitalik’s reply&lt;/a&gt; gives a concrete example. You could pay a third party in any token you liked, but somebody would still have to pay the protocol in ETH. He linked to an &lt;a href=&#34;https://ethresear.ch/t/draft-position-paper-on-resource-pricing/2838&#34;&gt;August 2018 proposal&lt;/a&gt; that predated the essay. &lt;a href=&#34;https://eips.ethereum.org/EIPS/eip-1559&#34;&gt;EIP-1559&lt;/a&gt; later made that base fee payable in ETH and burned it.&lt;/p&gt;
 &lt;p&gt;Since then, the Ethereum ecosystem has fragmented. Take Uniswap. The smart contract for trading tokens got &lt;a href=&#34;https://blog.uniswap.org/uni&#34;&gt;its own token, UNI&lt;/a&gt;. Then it got &lt;a href=&#34;https://blog.uniswap.org/unichain-mainnet-is-here&#34;&gt;its own chain, Unichain&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Had we gone down the economic abstraction and heterogeneous deposit route, what would the ecosystem look like today?&lt;/p&gt;

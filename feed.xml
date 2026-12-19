@@ -879,6 +879,20 @@
   
   
   <entry>
+    <title type="html">Garbled Circuits</title>
+    <link href="https://rubin.io/talks/2025/06/26/garbled-circuits/" rel="alternate" type="text/html" title="Garbled Circuits"/>
+    <published>2025-06-26T00:00:00&#43;00:00</published>
+    <updated>2025-06-26T00:00:00&#43;00:00</updated>
+    <id>https://rubin.io/talks/2025/06/26/garbled-circuits</id>
+    <content type="html" xml:base="https://rubin.io/talks/2025/06/26/garbled-circuits/">&lt;p&gt;&lt;a href=&#34;https://luma.com/uonsuvwl&#34;&gt;Event program&lt;/a&gt; · &lt;a href=&#34;/bitcoin/2025/04/04/delbrag/&#34;&gt;Delbrag paper&lt;/a&gt;&lt;/p&gt;
+</content>
+    <author><name>Jeremy Rubin</name></author>
+    <category term="talks"/>
+    <summary type="html">Event program · Delbrag paper</summary>
+  </entry>
+  
+  
+  <entry>
     <title type="html">Bitcoin Has Stockholm Syndrome</title>
     <link href="https://rubin.io/talks/2025/06/18/stockholm-syndrome/" rel="alternate" type="text/html" title="Bitcoin Has Stockholm Syndrome"/>
     <published>2025-06-18T00:00:00&#43;00:00</published>
@@ -888,22 +902,6 @@
     <author><name>Jeremy Rubin</name></author>
     <category term="talks"/>
     
-  </entry>
-  
-  
-  <entry>
-    <title type="html">Grokking DelBrag: Out-of-Band On-Chain Fraud Proofs through Circuit Garbling @ Bitcoin&#43;&#43; Austin</title>
-    <link href="https://rubin.io/bitcoin/2025/05/04/delbrag-talk/" rel="alternate" type="text/html" title="Grokking DelBrag: Out-of-Band On-Chain Fraud Proofs through Circuit Garbling @ Bitcoin&#43;&#43; Austin"/>
-    <published>2025-05-04T00:00:00&#43;00:00</published>
-    <updated>2025-05-04T00:00:00&#43;00:00</updated>
-    <id>https://rubin.io/bitcoin/2025/05/04/delbrag-talk</id>
-    <content type="html" xml:base="https://rubin.io/bitcoin/2025/05/04/delbrag-talk/">&lt;p&gt;My talk at Bitcoin++ on how DelBrag protocols work, including detailed schematics and timing analysis.&lt;/p&gt;
-&lt;p&gt;Also introduces new concepts of optimistic circuit consistency checks.&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;/public/pdfs/delbrag-talk-btcpp-austin-2025.pdf&#34;&gt;Get the Slides Here&lt;/a&gt;&lt;/p&gt;
-</content>
-    <author><name>Jeremy Rubin</name></author>
-    <category term="bitcoin"/>
-    <summary type="html">My talk at Bitcoin&#43;&#43; on how DelBrag protocols work, including detailed schematics and timing analysis.</summary>
   </entry>
   
 </feed>
