@@ -1,0 +1,7 @@
+{{/* Order chapters by date and published path, including same-day factory visits. */}}
+{{ $posts := partialCached "posts.html" . }}
+{{ $series := where $posts "Params.hashtags" "intersect" (slice "AdventCalendar") }}
+{{ if eq .Section "shenzhen" }}
+  {{ $series = where $posts "Section" "shenzhen" }}
+{{ end }}
+{{ return $series.Reverse }}

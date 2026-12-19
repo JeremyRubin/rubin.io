@@ -11,7 +11,14 @@
         {{ end }}
       </div>
       {{ .Content }}
-      {{ if eq .Section "projects" }}
+      {{ if eq .Section "shenzhen" }}
+        <details class="journal"><summary>Photo journal · Read from day one</summary>
+          {{ partial "chapters.html" . }}
+        </details>
+      {{ end }}
+      {{ if eq .Section "advent21" }}
+        {{ partial "chapters.html" . }}
+      {{ else if eq .Section "projects" }}
         {{ partial "cards.html" (sort (sort .RegularPages "Params.card_order") "Date" "desc") }}
       {{ else }}
         {{ $posts := partialCached "posts.html" . }}
@@ -20,8 +27,6 @@
           {{ $pages = (partial "paginate.html" .).Pages }}
         {{ else if eq .Section "archive" }}
           {{ $pages = sort (where site.RegularPages "Section" "ne" "") "Date" "desc" }}
-        {{ else if eq .Section "advent21" }}
-          {{ $pages = (where $posts "Params.hashtags" "intersect" (slice "AdventCalendar")).Reverse }}
         {{ else if in (slice "musings" "talks") .Section }}
           {{ $pages = union $pages (where $posts "Params.category" .Section) }}
           {{ $pages = $pages.ByDate.Reverse }}

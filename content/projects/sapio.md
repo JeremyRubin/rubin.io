@@ -1,4 +1,5 @@
 ---
+keywords: [Sapio, CheckTemplateVerify]
 title: Sapio
 subtitle: A framework for creating composable multi-transaction Bitcoin Smart Contracts.
 pic: /public/img/sapio.png

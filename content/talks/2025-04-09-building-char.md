@@ -1,4 +1,5 @@
 ---
+keywords: [Char Network]
 title: "Building Char Network"
 subtitle: MIT Bitcoin Expo 2025
 tags: [bitcoin]

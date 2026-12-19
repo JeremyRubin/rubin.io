@@ -506,3 +506,25 @@ pre code { background: transparent; padding: 0; font: inherit; }
   .nav-link { padding: .35rem 0; text-align: center; }
   .search-open { grid-area: 1 / 4 / 3 / 5; padding-inline: .4rem; }
 }
+
+.journal { margin: 1.5rem 0; }
+.journal summary { cursor: pointer; color: var(--accent); }
+.chapters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(13rem, 100%), 1fr));
+  gap: 1.25rem;
+  padding: 0;
+  list-style: none;
+}
+.chapters a {
+  display: block;
+  height: 100%;
+  padding-top: .8rem;
+  border-top: 1px solid var(--line);
+  font: 1.25rem/1.18 var(--serif);
+  text-decoration: none;
+  color: var(--heading);
+}
+.chapters a:hover, .chapters .meta { color: var(--accent); }
+.chapters .meta { display: block; margin-bottom: .4rem; }
+.chapters img { width: 100%; aspect-ratio: 4/3; object-fit: cover; margin-bottom: .45rem; }

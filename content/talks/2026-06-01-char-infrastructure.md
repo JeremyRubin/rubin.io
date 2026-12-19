@@ -1,4 +1,5 @@
 ---
+keywords: [Char Network]
 title: "Char: The Infrastructure Bet Underneath Every Bitcoin L2"
 subtitle: Bitcoin Magazine Podcast · MIT Bitcoin Expo 2026
 tags: [bitcoin]

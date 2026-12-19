@@ -1,4 +1,5 @@
 ---
+keywords: [Char Network]
 title: "CTV, Char & Building on Bitcoin"
 subtitle: Bitcoin Takeover · S17 E22
 tags: [bitcoin]

@@ -1,4 +1,5 @@
 ---
+keywords: [Shenzhen]
 weight: 1
 title: Smell Clock
 pic: /public/img/smell-demo3.gif

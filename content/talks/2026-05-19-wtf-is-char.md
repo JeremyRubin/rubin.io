@@ -1,4 +1,5 @@
 ---
+keywords: [Char Network]
 title: "WTF Is Char?"
 subtitle: Bitcoin 2026
 tags: [bitcoin]

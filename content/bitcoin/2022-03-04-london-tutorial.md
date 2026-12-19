@@ -1,4 +1,5 @@
 ---
+keywords: [Sapio]
 title: London Advancing Bitcoin Tutorial
 subtitle: "Content for Following Along!"
 hashtags: [Bitcoin, Covenants, Sapio]

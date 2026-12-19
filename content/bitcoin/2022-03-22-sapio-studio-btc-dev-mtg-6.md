@@ -1,4 +1,5 @@
 ---
+keywords: [Sapio]
 title: Sapio Studio Tutorial for CTV Meeting #6
 subtitle: "On Your Mark Get Set GOOOOOO"
 hashtags: [Bitcoin, Covenants, Sapio]

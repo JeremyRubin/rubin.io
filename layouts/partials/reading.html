@@ -1,0 +1,25 @@
+{{ if or (eq .Section "shenzhen") (in (.Params.hashtags | default slice) "AdventCalendar") }}
+  {{ $section := cond (eq .Section "shenzhen") "shenzhen" "advent21" }}
+  {{ $series := partialCached "series.html" . $section }}
+  <nav class="related" aria-label="Series">
+    {{ with site.GetPage (printf "/%s" $section) }}<a class="section-link" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+    <ul class="related-posts">
+      {{ with $series.Next . }}<li>← Previous &nbsp; <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}
+      {{ with $series.Prev . }}<li>Next → &nbsp; <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}
+    </ul>
+  </nav>
+{{ else }}
+  {{ $related := site.RegularPages.Related . }}
+  {{ with .Params.publication }}
+    {{ $same := where site.RegularPages "Params.publication.topic" .topic }}
+    {{ $related = union (where $same "RelPermalink" "ne" $.RelPermalink) $related }}
+  {{ end }}
+  {{ with first 3 $related }}
+    <aside class="related">
+      <h3>Further reading</h3>
+      <ul class="related-posts">
+        {{ range . }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a> <small>{{ .Date.Year }}</small></li>{{ end }}
+      </ul>
+    </aside>
+  {{ end }}
+{{ end }}

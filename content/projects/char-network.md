@@ -1,4 +1,5 @@
 ---
+keywords: [Char Network]
 title: Char Network
 subtitle: A shared sequencer for Bitcoin layer twos
 date: 2026-03-17

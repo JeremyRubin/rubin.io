@@ -1,0 +1,15 @@
+<ol class="chapters {{ .Section }}">
+  {{ range $i, $page := partialCached "series.html" . .Section }}
+    <li><a href="{{ .RelPermalink }}">
+      {{ if eq $.Section "shenzhen" }}
+        {{ with index (findRESubmatch `<img[^>]+src="(/public/img/shenzhen/[^"]+)"` .Content 1) 0 }}
+          <img src="{{ index . 1 }}" loading="lazy" alt="">
+        {{ end }}
+        <span class="meta">{{ .Date.Format "02 Jan" }}</span>
+      {{ else }}
+        <span class="meta">Day {{ add $i 1 }}</span>
+      {{ end }}
+      {{ .LinkTitle | replaceRE "^Day [0-9]+: " "" }}
+    </a></li>
+  {{ end }}
+</ol>

@@ -1,4 +1,5 @@
 ---
+keywords: [Delbrag]
 title: "BitVM: Innovation Without a Soft Fork"
 subtitle: Bitcoin 2024
 tags: [bitcoin]

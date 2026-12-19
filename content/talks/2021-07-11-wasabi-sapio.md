@@ -1,4 +1,5 @@
 ---
+keywords: [Sapio]
 title: "Sapio, Next Generation Bitcoin Smart Contracts"
 subtitle: Wasabi Wallet
 tags: [bitcoin]

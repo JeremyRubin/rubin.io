@@ -19,21 +19,5 @@
     </div>
   {{ end }}
 </article>
-{{ if not $project }}
-  <aside class="related">
-    <h3>You might also enjoy...</h3>
-    <ul class="related-posts">
-      {{ if .Section }}
-        {{ range first 3 (where (partialCached "posts.html" .) "RelPermalink" "ne" .RelPermalink) }}
-          <li>
-            <a href="{{ .RelPermalink }}">
-              {{ .LinkTitle }}
-              <small><time datetime="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">{{ .Date.Format "02 Jan 2006" }}</time></small>
-            </a>
-          </li>
-        {{ end }}
-      {{ end }}
-    </ul>
-  </aside>
-{{ end }}
+{{ partial "reading.html" . }}
 {{ end }}

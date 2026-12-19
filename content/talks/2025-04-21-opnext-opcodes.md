@@ -1,4 +1,5 @@
 ---
+keywords: [CheckTemplateVerify]
 title: "CTV, CSFS and Bitcoin Opcodes"
 subtitle: OPNEXT 2025
 tags: [bitcoin]

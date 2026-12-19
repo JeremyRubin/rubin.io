@@ -1,4 +1,5 @@
 ---
+keywords: [CheckTemplateVerify]
 title: "What Is Check Template Verify?"
 subtitle: Stephan Livera Podcast · 339
 tags: [bitcoin]

@@ -1,4 +1,5 @@
 ---
+keywords: [CheckTemplateVerify]
 title: "OP_CTV Revisited"
 subtitle: OPNEXT 2024
 tags: [bitcoin]
