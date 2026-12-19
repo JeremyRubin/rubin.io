@@ -2,25 +2,36 @@
 <div class="page page-full">
   <div class="page-body">
     <section class="hero">
-        <div class="hero-text">
-            <p class="hero-eyebrow">Bitcoin Protocol / Smart Contracts / Applied Cryptography</p>
-            <h1>Jeremy Rubin</h1>
-            <p class="lead">
-                Building Char Network, a decentralized shared sequencer for Bitcoin Layer 2s.
-            </p>
-            <p>
-                Available for talks, workshops, special projects, and strategic advisory.
-                I also angel invest in startups (crypto and non-crypto).
-                To get in touch, <a href="mailto:jr@mit.edu">email me</a>.
-            </p>
-            <div class="hero-actions">
-                <a class="button primary" href="mailto:jr@mit.edu">Email me</a>
-                <a class="button secondary" href="/projects/">View projects</a>
-            </div>
-        </div>
         <div class="hero-media">
             <img src="/public/img/jeremy.jpg" alt="Jeremy Rubin">
         </div>
+        <div class="hero-text">
+            <p class="eyebrow">From the desk of Jeremy Rubin</p>
+            <h1>Building <em>Char Network</em></h1>
+            <p class="lead">A decentralized shared sequencer for Bitcoin Layer 2s.</p>
+            <p>Available for talks, workshops, special projects, and strategic advisory.
+               I also angel invest in startups (crypto and non-crypto).</p>
+            <div class="hero-actions">
+                <a href="mailto:jr@mit.edu">Email me ↗</a>
+                <a href="/projects/">View projects →</a>
+            </div>
+        </div>
+    </section>
+
+    {{ $posts := partialCached "posts.html" . }}
+    <section class="section">
+        <div class="section-head">
+            <h2 class="section-title">Latest writing</h2>
+            <a class="section-link" href="/blog/">See all posts</a>
+        </div>
+        <ul class="dispatches">
+            {{ range first 3 $posts }}
+            <li>
+                <div class="meta">{{ .Date.Format "January 02, 2006" }}</div>
+                <strong><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></strong>
+            </li>
+            {{ end }}
+        </ul>
     </section>
 
     <section class="section">
@@ -60,22 +71,6 @@
             <a class="section-link" href="/projects/">See more projects</a>
         </div>
         {{ partial "cards.html" (first 3 (site.GetPage "/projects").RegularPages.ByDate.Reverse) }}
-    </section>
-
-    {{ $posts := partialCached "posts.html" . }}
-    <section class="section">
-        <div class="section-head">
-            <h2 class="section-title">Recent Posts</h2>
-            <a class="section-link" href="/blog/">See all posts</a>
-        </div>
-        <ul class="simple-list">
-            {{ range first 3 $posts }}
-            <li>
-                <div class="meta">{{ .Date.Format "January 02, 2006" }}</div>
-                <strong><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></strong>
-            </li>
-            {{ end }}
-        </ul>
     </section>
 
     <section class="section">
