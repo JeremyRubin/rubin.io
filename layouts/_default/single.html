@@ -9,6 +9,7 @@
   </header>
   <div class="post-body">
     {{ .Content }}
+    {{ with .Params.proposal }}<p><a href="{{ . }}">Read the draft specification ↗</a></p>{{ end }}
   </div>
   {{ if .Params.publication }}{{ partial "citation.html" . }}{{ end }}
   {{ if not $project }}

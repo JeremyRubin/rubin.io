@@ -4,10 +4,23 @@
   {{ .Content }}
   {{ $works := where site.RegularPages "Params.publication" "ne" nil }}
   <nav aria-label="Publication topics" class="topics">
+    <a href="#proposals">Protocol proposals</a>
     {{ range $works.GroupByParam "publication.topic" }}
       <a href="#{{ .Key | anchorize }}">{{ .Key }}</a>
     {{ end }}
   </nav>
+  <section id="proposals" class="work-group">
+    <h2>Protocol proposals</h2>
+    {{ range where site.RegularPages.ByDate.Reverse "Params.proposal" "ne" nil }}
+      <article class="work">
+        <p class="meta">{{ delimit (.Params.authors | default (slice site.Title)) " and " }}</p>
+        <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        <p>{{ .Params.subtitle }}</p>
+        <a href="{{ .Params.proposal }}">Draft ↗</a>
+        {{ with .Params.implementation }} · <a href="{{ . }}">Code ↗</a>{{ end }}
+      </article>
+    {{ end }}
+  </section>
   {{ range $works.GroupByParam "publication.topic" }}
     <section id="{{ .Key | anchorize }}" class="work-group">
       <h2>{{ .Key }}</h2>
@@ -24,10 +37,5 @@
       {{ end }}
     </section>
   {{ end }}
-  <section class="work-group">
-    <h2>Specifications and code</h2>
-    <p><a href="https://github.com/bitcoin/bips/blob/master/bip-0119.mediawiki">BIP 119 · CHECKTEMPLATEVERIFY</a> · <a href="/projects/bip-119/">Background</a> · <a href="https://utxos.org/alternatives/">Alternative designs</a></p>
-    <p><a href="https://github.com/JeremyRubin/bitcoin/tree/checktemplateverify-feb1-workshop">CheckTemplateVerify workshop branch</a> · <a href="/projects/sapio/">Sapio</a></p>
-  </section>
 </article>
 {{ end }}

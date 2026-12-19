@@ -540,3 +540,4 @@ pre code { background: transparent; padding: 0; font: inherit; }
 @media (max-width: 36rem) {
   .about-portrait { float: none; width: min(72%, 15rem); margin: 0 auto 1.5rem; }
 }
+.proposal-label { font: 1.9rem var(--serif); color: var(--accent); text-align: center; }

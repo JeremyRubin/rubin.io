@@ -2,7 +2,9 @@
   {{ range . }}
     <a class="card" href="{{ .RelPermalink }}">
       <div class="card-media">
-        {{ if .Params.pic }}
+        {{ if and .Params.proposal (not .Params.pic) }}
+          <span class="proposal-label">{{ index (split .Title " · ") 0 }}</span>
+        {{ else if .Params.pic }}
           <img src="{{ .Params.pic }}" alt="{{ .Title }}">
         {{ else }}
           <div class="card-placeholder">{{ .Title }}</div>

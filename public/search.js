@@ -8,7 +8,7 @@
 
   function search() {
     if (!pages) return;
-    const query = input.value.trim().toLowerCase();
+    const query = input.value.trim().toLowerCase().replace(/\bbip[- ]?(\d+)\b/g, 'bip $1');
     results.replaceChildren();
     if (!query) {
       status.textContent = 'Search by title, topic or year.';
