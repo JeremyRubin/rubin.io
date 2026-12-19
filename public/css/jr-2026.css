@@ -226,7 +226,7 @@ span.pagination-item { color: var(--muted); }
 .post-subtitle, .post-abstract { font-size: 1.2rem; color: var(--muted); margin: 1rem 0; }
 .post-date { display: block; margin-top: 1rem; }
 .post-body { font: clamp(1.12rem, 1rem + .35vw, 1.3rem)/1.6 Georgia, serif; }
-.post-body > p:first-child::first-letter {
+.post-body > p:first-child:not(:has(> a:first-child))::first-letter {
   float: left;
   color: var(--accent);
   font: 4.3em/.82 var(--serif);
