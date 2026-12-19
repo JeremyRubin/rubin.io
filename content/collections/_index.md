@@ -33,13 +33,6 @@ In 2015 I went to Shenzhen. Start with [the flight in](/shenzhen/2015/06/07/sz-a
 - [Graffiti Codes](/projects/graffiti-codes/) · An experiment in drawing machine-readable gestures.
 - [Loupe](/projects/nokia-loupe/) · A handheld display you hold up to your eye.
 
-## Ideas revisited
-
-- **Bitcoin Script.** [CheckSigFromStack for 5 Byte Values](/blog/2021/07/02/signing-5-bytes/) appeared in 2021. Blockstream’s [Script State from Lamport Signatures](https://blog.blockstream.com/script-state-from-lamport-signatures) revisits the observation in the context of BitVM.
-- **Connector outputs.** My [2021 mailing-list explainer](/bitcoin/2021/03/10/coin-delegates/) credits others who knew the technique. The updated text discusses its use in Ark and BitVM.
-- **Fee sponsorship.** Compare my [Transaction Sponsors draft and implementation](/projects/transaction-sponsors/) with [the later discussion on Delving Bitcoin](https://delvingbitcoin.org/t/improving-transaction-sponsor-blockspace-efficiency/696).
-- **Stellar.** [Oort](/projects/oort-consensus/) was a student implementation of the consensus protocol. Three years later I worked on [Lightning on Stellar](/projects/lightning-on-stellar/).
-
 ## Public debate
 
 - [ASICBoost interview](/talks/2017/04/20/asicboost-interview/) and [the Tokyo talk](/talks/2018/11/04/asicboost/).

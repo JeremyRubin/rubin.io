@@ -1,4 +1,9 @@
 ---
+forward_links:
+  - title: Script State From Lamport Signatures
+    source: Andrew Poelstra · Blockstream
+    year: 2024
+    url: https://blog.blockstream.com/script-state-from-lamport-signatures
 publication:
   issued: "2021-07-02"
   kind: "Essay"
