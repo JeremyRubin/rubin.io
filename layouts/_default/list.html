@@ -29,7 +29,7 @@
         <div class="content-list">
           {{ range $pages }}
             <article class="content-item">
-              <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+              <h3><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h3>
               {{ if ne $.Section "shenzhen" }}
                 {{ with .Params.subtitle }}<div class="meta">{{ if eq $.Section "talks" }}@ {{ end }}{{ . }}</div>{{ end }}
               {{ end }}
