@@ -22,8 +22,8 @@
           {{ $pages = sort (where site.RegularPages "Section" "ne" "") "Date" "desc" }}
         {{ else if eq .Section "advent21" }}
           {{ $pages = (where $posts "Params.hashtags" "intersect" (slice "AdventCalendar")).Reverse }}
-        {{ else if eq .Section "musings" }}
-          {{ $pages = union $pages (where $posts "Params.category" "musings") }}
+        {{ else if in (slice "musings" "talks") .Section }}
+          {{ $pages = union $pages (where $posts "Params.category" .Section) }}
           {{ $pages = $pages.ByDate.Reverse }}
         {{ end }}
         <div class="content-list">

@@ -1,4 +1,5 @@
 ---
+category: talks
 title: "Grokking DelBrag: Out-of-Band On-Chain Fraud Proofs through Circuit Garbling @ Bitcoin++ Austin"
 pdf_url: "/public/pdfs/delbrag-talk-btcpp-austin-2025.pdf"
 abstract: "Talk version of Delbrag, explaining the protocol, circuit-garbling approach, and the performance implications for BitVM-style fraud proofs."
