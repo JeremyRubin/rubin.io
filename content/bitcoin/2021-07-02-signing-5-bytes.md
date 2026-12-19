@@ -1,4 +1,11 @@
 ---
+publication:
+  issued: "2021-07-02"
+  kind: "Essay"
+  topic: "Covenants"
+  edition: "2026-12-18"
+pdf_url: "/public/pdfs/signing-5-bytes.pdf"
+abstract: "A follow-up to my July 2021 essay on Bitcoin covenants, addressing a question raised by readers."
 weight: 1
 title: CheckSigFromStack for 5 Byte Values
 url: /blog/2021/07/02/signing-5-bytes/

@@ -1,4 +1,11 @@
 ---
+publication:
+  issued: "2021-07-02"
+  kind: "Essay"
+  topic: "Covenants"
+  edition: "2026-12-18"
+pdf_url: "/public/pdfs/templates-eltoo-covenants.pdf"
+abstract: "A look at the competing proposals for Bitcoin contracts as Taproot approached activation in 2021."
 weight: 2
 title: Templates, Eltoo, and Covenants, Oh My!
 url: /blog/2021/07/02/covenants/

@@ -1,4 +1,11 @@
 ---
+publication:
+  issued: "2021-03-10"
+  kind: "Essay"
+  topic: "Payments"
+  edition: "2026-12-18"
+pdf_url: "/public/pdfs/connector-outputs.pdf"
+abstract: "An early description of connector outputs, adapted from my Bitcoin development mailing list post. The text includes the 2025 edits."
 title: "Delegated signatures in Bitcoin within existing rules, no fork required (Connector Outputs)"
 ---
 

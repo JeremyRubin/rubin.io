@@ -1,0 +1,18 @@
+@page {
+  size: letter;
+  margin: .85in 1in;
+  @bottom-left { content: "JEREMY RUBIN     /     RUBIN.IO"; font: 8pt monospace; }
+  @bottom-right { content: counter(page); font: 10pt Georgia; }
+}
+body { font: 12pt/1.44 Georgia, serif; color: #211f1a; margin: 0; overflow-wrap: anywhere; }
+header { font: bold 10pt monospace; letter-spacing: .14em; border-top: 3pt double; padding-top: 9pt; color: #923120; }
+h1 { font: 29pt/1.05 Georgia; letter-spacing: -.03em; margin: 18pt 0 12pt; }
+footer { margin: 5pt 0 18pt; padding-bottom: 12pt; border-bottom: 1px solid; font: 9pt/1.5 Arial; }
+a { color: #923120; }
+p, li { widows: 3; orphans: 3; }
+h1, h2, h3, h4 { break-after: avoid; }
+img { display: block; margin: auto; max-width: 100%; max-height: 2.6in; }
+pre { white-space: pre-wrap; border-left: 2pt solid #aaa; padding-left: 9pt; break-inside: avoid; }
+code { font: 9pt/1.35 monospace; }
+table { font-size: 10pt; border-collapse: collapse; }
+td, th { padding: 4pt; border: 1px solid #aaa; }

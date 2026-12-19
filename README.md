@@ -47,3 +47,19 @@ Write the article here.
 A push to `master` builds the site, checks it against the current
 `gh-pages` sitemap and publishes to the same branch used by GitHub Pages.
 `CNAME` and the empty `static/.nojekyll` file must be present in the output.
+
+### Publications and PDF editions
+
+Add a publication mapping to the original page alongside pdf_url and
+abstract. Use the date printed on the work for issued, with only the known
+precision. The optional authors list follows the title page order.
+See content/projects/nokia-loupe.md for a conference paper.
+
+To issue a text essay, follow content/bitcoin/2021-03-10-coin-delegates.md.
+Set edition to the PDF release date and give it a unique PDF filename.
+Run Hugo, then run `python3 scripts/print_essays.py` with Chrome installed
+(or CHROME pointing to a Chromium executable). This reprints all marked
+essays from the production build. Review pagination, links, and local
+figures before committing the intended PDFs. External media, MathJax
+and interactive embeds are unsupported. Keep the original publication
+date and URL when issuing an edition. Run `make build` after printing.

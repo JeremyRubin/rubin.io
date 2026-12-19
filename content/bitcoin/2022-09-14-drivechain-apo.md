@@ -1,4 +1,11 @@
 ---
+publication:
+  issued: "2022-09-14"
+  kind: "Essay"
+  topic: "Scaling"
+  edition: "2026-12-18"
+pdf_url: "/public/pdfs/spookchains.pdf"
+abstract: "An exploration of drivechain-like behavior using ANYPREVOUT and a one-time trusted setup."
 title: "Spookchains: Drivechain Analog with Trusted Setup & APO"
 hashtags: [Bitcoin]
 ---
