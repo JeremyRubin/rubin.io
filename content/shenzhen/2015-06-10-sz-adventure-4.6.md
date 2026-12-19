@@ -25,7 +25,7 @@ bottlenecks and keep throughput high. It takes multiple revisions to get it
 right. Apparently setting up such a line, from end to end, is 3-6 months. Each
 printer is also fully tested.
 
-<p><img src="https://www.dropbox.com/s/h6z1g7u1eqbzhgh/IMG_0053.JPG?raw=1" alt="" class="center-image" /></p>
+<p><img loading="lazy" src="/public/img/shenzhen/img_0053.jpg" alt="" class="center-image" /></p>
 
-<p><img src="https://www.dropbox.com/s/vi28mwp1lxy8buv/IMG_0055.JPG?raw=1" alt="" class="center-image" /></p>
+<p><img loading="lazy" src="/public/img/shenzhen/img_0055.jpg" alt="" class="center-image" /></p>
 

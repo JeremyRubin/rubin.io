@@ -21,7 +21,7 @@ A precision mold starts with precision materials. The materials they make use
 of here are void free, meaning that there are no microscopic pockets or bubbles
 in the material which would make it hard to machine precisely.
 
-<p class="caption"><img src="https://www.dropbox.com/s/megdqy2lxlnd3fm/voidfree.JPG?raw=1" alt="" class="center-image" />
+<p class="caption"><img loading="lazy" src="/public/img/shenzhen/voidfree.jpg" alt="" class="center-image" />
 Pretty sure this specific piece is tungsten.</p>
 
 
@@ -30,29 +30,29 @@ grinder where a worker uses a device to trim all edges. The device scales all
 of the workers movements by a large factor, and greatly magnifies the part. A
 bouncing rotary tool allows the worker to grind away slowly.
 
-<p class="caption"><img src="https://www.dropbox.com/s/4x2b05ds2o0eux2/cut.gif?raw=1" alt="" class="center-image" /></p>
+<p class="caption"><video class="center-image" style="max-width:100%" src="/public/img/shenzhen/cut.mp4" muted autoplay loop playsinline controls></video></p>
 
 The next step is an ablation process which uses a super high current arc to
 blast off material bit by bit and polish the mold and give it a mirror finish
 (if I recall correctly).
 
-<p class="caption"><img src="https://www.dropbox.com/s/oyag7ev874vohmm/ablate.JPG?raw=1" alt="" class="center-image" /></p>
+<p class="caption"><img loading="lazy" src="/public/img/shenzhen/ablate.jpg" alt="" class="center-image" /></p>
 
 The polished mold pieces are very pretty!
 
-<p class="caption"><img src="https://www.dropbox.com/s/e2sq59sqpj393j7/moldpieces.JPG?raw=1" alt="" class="center-image" /></p>
+<p class="caption"><img loading="lazy" src="/public/img/shenzhen/moldpieces.jpg" alt="" class="center-image" /></p>
 
 
 The finished pieces are then assembled into a mold housing.
 
-<p class="caption"><img src="https://www.dropbox.com/s/3hu5hvlzusjqsal/moldassemble.JPG?raw=1" alt="" class="center-image" /></p>
+<p class="caption"><img loading="lazy" src="/public/img/shenzhen/moldassemble.jpg" alt="" class="center-image" /></p>
 
 The parts are made by injection molding a metal powder into the mold. These are
 very delicately held together, you could easily snap them with your bare hands.
 
 They are then forged at high heat, which bonds the metal, making it very strong.
 
-<p class="caption"><img src="https://www.dropbox.com/s/84glx83udxsefoo/part.JPG?raw=1" alt="" class="center-image" />
+<p class="caption"><img loading="lazy" src="/public/img/shenzhen/part.jpg" alt="" class="center-image" />
 Hmm… where have I seen this part in the wild ;)</p>
 
 Overall, this is a process you could hope-to-afford one day when either prices

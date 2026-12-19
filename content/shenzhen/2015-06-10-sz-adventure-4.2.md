@@ -11,12 +11,12 @@ tags:
 
 This was fun! At the injection molder they had a massive pile of not being run molds
 
-<p><img src="https://www.dropbox.com/s/hj1nb7x8d7s7ugo/IMG_0015.JPG?raw=1" alt="" class="center-image" /></p>
+<p><img loading="lazy" src="/public/img/shenzhen/img_0015.jpg" alt="" class="center-image" /></p>
 
 and about 20 machines which were cranking out parts. We got to see our mold for the class pried apart which was cool.
 
 
-<p><img src="https://www.dropbox.com/s/llkyy6q9898izvm/IMG_0017.JPG?raw=1" alt="" class="center-image" /></p>
+<p><img loading="lazy" src="/public/img/shenzhen/img_0017.jpg" alt="" class="center-image" /></p>
 
 Molds are super complicated; I didn't have an appreciation for how hard they are to make before.
 
@@ -25,7 +25,7 @@ Here's a run down:
 - Tolerances are ridiculous. They need to be airtight metal with no gaskets so that the plastics don't leak
 - For nice looking parts, the molds need to be basically mirror finish.
 
-![](https://www.dropbox.com/s/ciab2zcmuppm1vx/IMG_0018.JPG?raw=1)
+![](/public/img/shenzhen/img_0018.jpg)
 
 - Molds can be made from Aluminium for lower cost but they basically don't do it in China because Steel is cheap enough there.
 - A mold will run about $5000-$10000 USD for a reasonably sized design, and can do about 500,000 casts. This is mostly the price of the steel

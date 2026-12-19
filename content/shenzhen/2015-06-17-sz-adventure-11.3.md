@@ -8,7 +8,7 @@ tags:
   - lifestyle
 ---
 
-<p><img src="https://www.dropbox.com/s/uku47k5rpa0yndd/tea.JPG?raw=1" alt="" class="center-image" /></p>
+<p><img loading="lazy" src="/public/img/shenzhen/tea.jpg" alt="" class="center-image" /></p>
 
 The printing press guys were really the best -- so good, they get three posts
 for one day!

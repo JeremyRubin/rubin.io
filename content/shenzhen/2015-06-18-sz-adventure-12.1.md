@@ -21,34 +21,34 @@ The process is pretty different from traditional PCB etching.
 You start with a big roll of copper foil.
 
 
-<p class="caption"><img src="https://www.dropbox.com/s/bblzqgz89ygqe25/foil.JPG?raw=1" alt="" class="center-image" /></p>
+<p class="caption"><img loading="lazy" src="/public/img/shenzhen/foil.jpg" alt="" class="center-image" /></p>
 
 Punch out a pattern using a big press.
 
 
-<p class="caption"><img src="https://www.dropbox.com/s/vm0nhnl0zgvgifu/cut.JPG?raw=1" alt="" class="center-image" /></p>
+<p class="caption"><img loading="lazy" src="/public/img/shenzhen/cut.jpg" alt="" class="center-image" /></p>
 
 The die looks like this:
 
 
-<p class="caption"><img src="https://www.dropbox.com/s/mair9oscbir97ch/die.JPG?raw=1" alt="" class="center-image" /></p>
+<p class="caption"><img loading="lazy" src="/public/img/shenzhen/die.jpg" alt="" class="center-image" /></p>
 
 
 Then you laminate it. The laminate sheet has also been punch cut appropriately.
 
-<p class="caption"><img src="https://www.dropbox.com/s/huupl28achi91lm/laminate.JPG?raw=1" alt="" class="center-image" />
+<p class="caption"><img loading="lazy" src="/public/img/shenzhen/laminate.jpg" alt="" class="center-image" />
 An iron is used to bond the plastic laminate to the copper/backing laminate.</p>
 
 Then you (optionally) silkscreen print on
 
 
-<p class="caption"><img src="https://www.dropbox.com/s/s7dzg4g17f1qba1/silk.JPG?raw=1" alt="" class="center-image" />
+<p class="caption"><img loading="lazy" src="/public/img/shenzhen/silk.jpg" alt="" class="center-image" />
 Alignment is not critical here.</p>
 
 
 Finished product:
 
-<p class="caption"><img src="https://www.dropbox.com/s/b8jp50qy9ksxxxf/finished.JPG?raw=1" alt="" class="center-image" />
+<p class="caption"><img loading="lazy" src="/public/img/shenzhen/finished.jpg" alt="" class="center-image" />
 This flexpcb has a stiff copper trace inside of it as well for rigidity on that axis</p>
 
 Later on, these will need to be cut out/depanelized.

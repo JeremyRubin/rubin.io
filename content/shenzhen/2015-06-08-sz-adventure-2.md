@@ -61,10 +61,10 @@ each floor is filled with vendors hawking components. The scale is enormous,
 and the prices are dirt cheap.
 
 
-<p class="caption"><img src="https://www.dropbox.com/s/y0jymdoq4mrgyfa/IMG_0010.JPG?raw=1" alt="" class="center-image" />
+<p class="caption"><img loading="lazy" src="/public/img/shenzhen/img_0010.jpg" alt="" class="center-image" />
 One floor…</p>
 
-<p class="caption"><img src="https://www.dropbox.com/s/6zeg8yehru2yxaz/IMG_0011.JPG?raw=1" alt="" class="center-image" />
+<p class="caption"><img loading="lazy" src="/public/img/shenzhen/img_0011.jpg" alt="" class="center-image" />
 Two floor, red floor, blue floor…</p>
 
 Reels of 10,000 components can be had for less than it would cost to buy 5 of
@@ -82,7 +82,7 @@ several of the other students) the miniature iPhone which runs full android,
 has 3g, and works quite well except for the fact that it is tiny as hell but
 locals were just as amused as we all were at them.
 
-<p class="caption"><img src="https://www.dropbox.com/s/ke4j5zen5dafzdb/IMG_0014.JPG?raw=1" alt="" class="center-image" />
+<p class="caption"><img loading="lazy" src="/public/img/shenzhen/img_0014.jpg" alt="" class="center-image" />
 Tiny phone, but runs full android and has 3g!</p>
 
 Following the tour of the markets, we went back to the hackerspace, did our

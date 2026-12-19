@@ -16,7 +16,7 @@ we had a challenge to build a prototype on a tight budget. The assignment was to
 that could denote the passage of time.
 
 I decided, while walking around the market, that these little bottle top humidifiers were really cool:
-<img src="https://www.dropbox.com/s/js3k86kf9574e89/IMG_0293.JPG?raw=1" alt="" class="center-image" />
+<img loading="lazy" src="/public/img/shenzhen/img_0293.jpg" alt="" class="center-image" />
 
 
 So I knew I had to incorporate them. I walked around the market scoping out
@@ -24,17 +24,17 @@ prices and couldn't find them for a good deal.  Just when I was about to give
 up, I found them at a price I could afford -- if I recall it was a few dollars
 a piece, but I needed a lot.
 
-<p><img src="https://www.dropbox.com/s/gtpkrgtlxk4hjtg/IMG_0294.JPG?raw=1" alt="" class="center-image" /></p>
+<p><img loading="lazy" src="/public/img/shenzhen/img_0294.jpg" alt="" class="center-image" /></p>
 
 
 I laser cut a case for each humidifier out of acrylic and opened up each humidifier and attached a wire
 to trigger the toggle switch.
 
-<p><img src="https://www.dropbox.com/s/3y5zyd1433yddp2/IMG_0296.JPG?raw=1" alt="" class="center-image" /></p>
+<p><img loading="lazy" src="/public/img/shenzhen/img_0296.jpg" alt="" class="center-image" /></p>
 
 In order for it to look nice, I needed some good looking bottles, so I hit the grocery store, where I found:
 
-<p class="caption"><img src="https://www.dropbox.com/s/xm58idnqu2o6de1/IMG_0915.JPG?raw=1" alt="" class="center-image" />
+<p class="caption"><img loading="lazy" src="/public/img/shenzhen/img_0915.jpg" alt="" class="center-image" />
 A bicycle built from toothpaste.</p>
 
 I didn't find any nice bottles, so I ended up using some ugly ones.
@@ -42,10 +42,10 @@ I didn't find any nice bottles, so I ended up using some ugly ones.
 
 The design uses 4x4 grid of individually controllable humidifiers connected to an arduino mega. Each of the bottle is filled with different fragrances.
 
-<p><img src="https://www.dropbox.com/s/dbhpdkn5x00uyrc/IMG_0916.JPG?raw=1" alt="" class="center-image" /></p>
+<p><img loading="lazy" src="/public/img/shenzhen/img_0916.jpg" alt="" class="center-image" /></p>
 
 I ended up running into trouble with the plastic case, so I cut a new one from wood.
 
 And the finished product:
 
-<p><img src="https://www.dropbox.com/s/x2p6e8yox5xcmzm/smell-demo-large2.gif?raw=1" alt="" class="center-image" /></p>
+<p><video class="center-image" style="max-width:100%" src="/public/img/shenzhen/smell-demo-large2.mp4" muted autoplay loop playsinline controls></video></p>
