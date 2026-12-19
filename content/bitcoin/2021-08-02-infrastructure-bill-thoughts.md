@@ -47,7 +47,7 @@ deploy a solution. This merits proactivity in solving a problem before it
 comes. Today, the need to improve self-custody looms urgently on the horizon.
 
 CTV is not a panacea solution. It doesn't magically fix all custodial issues.
-But, along with [Sapio](https://learn.sapio-lang.org), it does offer a pathway
+But, along with [Sapio](https://github.com/sapio-lang/sapio/blob/master/docs/learn-sapio/src/SUMMARY.md), it does offer a pathway
 to dramatically improving self custody options, letting users customize vault
 smart contracts which do not depend on any third parties. Deploying CTV now is
 an opportunity to put in motion the wheels for broad ecosystem support for

@@ -42,14 +42,13 @@ minrelaytxfee=0
 ```
 
 1. <p>Get coins to your address https://faucet.ctvsignet.com/ / DM me for more</p>
-2. Follow the install instructions on
-   https://learn.sapio-lang.org/ch01-01-installation.html You can skip the the
+2. Follow the <a href="https://github.com/sapio-lang/sapio/blob/master/docs/learn-sapio/src/ch01-01-installation.md">Sapio install instructions</a>. You can skip the
    sapio-studio part / pod part and just do the Local Quickstart up until
    "Instantiate a contract from the plugin".
 2. run cargo build --release from the root directory to build the sapio-cli.
 
 ## Start Up Sapio Studio
-1. Get [Yarn](https://yarnpkg.com/getting-started/install)
+1. Get [Yarn](https://classic.yarnpkg.com/en/docs/install/)
 2. Install Sapio Studio
    ```bash
    git clone --depth 1 git@github.com:sapio-lang/sapio-studio.git && cd sapio-studio

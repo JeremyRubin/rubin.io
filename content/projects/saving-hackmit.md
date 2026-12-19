@@ -16,4 +16,4 @@ so much so that they did a nice write up.
 >the entire hackathon- during the hackathon. 
 
 
-[read more...](//www.twilio.com/blog/2013/11/hackmit-building-a-twilio-powered-voting-system.html)
+[read more...](https://www.twilio.com/en-us/blog/hackmit-building-a-twilio-powered-voting-system-html)

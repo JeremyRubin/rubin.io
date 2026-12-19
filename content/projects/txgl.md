@@ -28,7 +28,7 @@ the transaction level.
 
 TXGL is an attempt to create a visual diagram language for sketching out
 transactions pictorially. I originally began working on TXGL as I prepared my
-talk for [BPASE 2017](https://cyber.stanford.edu/blockchainconf) as I struggled
+talk for [BPASE 2017](/talks/2017/01/26/multi-txn-contracts/) as I struggled
 to clearly communicate the ideas I was presenting. The diagrams went a long way
 for my talk, and afterwards there was significant interest in TXGL as a
 stand-alone work, so I decided to try to better document how to read and

@@ -47,4 +47,4 @@ de-duplicative properties of std::set.
 We can also improve many of the related algorithms to no longer make heavy use
 of heapstack based processing.
 
-[Keep up on the Epoch Mempool progress.](https://github.com/bitcoin/bitcoin/projects/14#card-31846646)
+[Keep up on the Epoch Mempool progress.](https://github.com/bitcoin/bitcoin/pull/17925)

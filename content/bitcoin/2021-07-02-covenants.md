@@ -74,7 +74,7 @@ in later I’ll trust that one instead.”).
 
 
 APO’s primary purpose is to enable off chain protocols like
-[Eltoo](https://blockstream.com/2018/04/30/en-eltoo-next-lightning/), an
+[Eltoo](https://blog.blockstream.com/en-eltoo-next-lightning), an
 improved non-punitive payment channel protocol.
 
 
@@ -152,7 +152,7 @@ the script length limits in regular script.
 
 CTV can be used for vaults, channels, and [many other
 uses](https://utxos.org/uses/). There’s also
-[Sapio](https://learn.sapio-lang.org) which is a language and toolkit for
+[Sapio](https://github.com/sapio-lang/sapio/blob/master/docs/learn-sapio/src/SUMMARY.md) which is a language and toolkit for
 creating many kinds of programs with CTV.
 
 

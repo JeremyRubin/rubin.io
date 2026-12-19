@@ -40,8 +40,7 @@ fallbackfee=0.0002
 
 Get coins https://faucet.ctvsignet.com/ / DM me
 
-1. <p>Follow the install instructions on
-   https://learn.sapio-lang.org/ch01-01-installation.html You can skip the the
+1. <p>Follow the <a href="https://github.com/sapio-lang/sapio/blob/master/docs/learn-sapio/src/ch01-01-installation.md">Sapio install instructions</a>. You can skip the
    sapio-studio part / pod part and just do the Local Quickstart up until
    “Instantiate a contract from the plugin”. You’ll also want to run cargo
    build –release from the root directory to build the sapio-cli.</p>
