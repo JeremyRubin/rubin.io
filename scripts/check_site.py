@@ -1,6 +1,7 @@
 """Check the publication directory and optionally compare a prior sitemap."""
 
 from pathlib import Path
+import json
 import sys
 from xml.etree import ElementTree
 
@@ -44,7 +45,12 @@ def check(root, previous=None):
     posts = ids("atom.xml")
     if not posts or ids("feed.xml") != [base.rstrip("/") + post for post in posts[:10]]:
         sys.exit("Atom feeds disagree on the latest posts")
-    print(f"Checked {len(urls)} sitemap URLs and {len(posts)} Atom entries")
+    index = json.loads((root / "index.json").read_text())
+    indexed = {entry["url"].rstrip("/") for entry in index}
+    if len(indexed) != len(index) or not set(posts) <= indexed:
+        sys.exit("Search index has duplicate URLs or missing posts")
+
+    print(f"Checked {len(urls)} sitemap URLs, {len(posts)} Atom entries and {len(index)} search entries")
 
 
 if __name__ == "__main__":

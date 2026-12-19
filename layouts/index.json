@@ -1,0 +1,8 @@
+{{- $pages := slice -}}
+{{- range (union site.RegularPages site.Sections).ByDate.Reverse -}}
+  {{- $body := delimit (slice .Params.subtitle (delimit (.Params.hashtags | default slice) " ") .Params.abstract (delimit (.Params.tags | default slice) " ") .Plain) " " -}}
+  {{- $pages = $pages | append (dict
+    "title" .Title "url" .RelPermalink "section" .Section
+    "year" (cond .IsSection "" (.Date.Format "2006")) "body" (replaceRE "\\s+" " " $body | strings.TrimSpace)) -}}
+{{- end -}}
+{{- $pages | jsonify -}}

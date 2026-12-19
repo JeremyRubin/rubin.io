@@ -31,7 +31,7 @@ shenzhen = "/:section/:year/:month/:day/:slugorcontentbasename/"
 talks = "/:section/:year/:month/:day/:slugorcontentbasename/"
 
 [outputs]
-home = ["HTML", "Atom", "Feed"]
+home = ["HTML", "Atom", "Feed", "JSON"]
 section = ["HTML"]
 
 [outputFormats.Atom]
