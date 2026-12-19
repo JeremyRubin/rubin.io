@@ -397,3 +397,74 @@ pre code { background: transparent; padding: 0; font: inherit; }
 .highlight .ow {
   color: #f3e7d6;
 }
+
+.search-open, #search button {
+  background: transparent;
+  border: 0;
+  color: var(--heading);
+  cursor: pointer;
+  padding: 0;
+}
+.search-open:not([hidden]) {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  font: 500 .9rem "Helvetica Neue", Arial, sans-serif;
+}
+.search-open:hover, #search button:hover { color: var(--accent); }
+#search {
+  margin: 10vh auto auto;
+  width: min(40rem, 94vw);
+  max-height: 75dvh;
+  padding: 0 1.25rem;
+  border: 1px solid var(--heading);
+  border-top: 4px solid var(--accent);
+  background: var(--bg);
+  color: var(--text);
+}
+#search::backdrop { background: rgb(25 27 22 / 55%); }
+.search-bar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  gap: .6rem;
+  background: var(--bg);
+  border-bottom: 3px double var(--heading);
+}
+.search-bar input {
+  flex: 1;
+  min-width: 0;
+  padding: .85rem 0;
+  font: clamp(1.1rem, 4vw, 1.65rem) var(--serif);
+  color: var(--heading);
+  background: transparent;
+  border: none;
+}
+.search-bar input:focus { outline: none; box-shadow: inset 0 -2px var(--accent); }
+#search button { font-size: 1.75rem; width: 2rem; }
+#search p { margin: .8rem 0; color: var(--accent); font: .8rem var(--mono); }
+.search-results a {
+  display: block;
+  border-top: 1px solid var(--line);
+  padding: .85rem 0;
+  text-decoration: none;
+  color: var(--muted);
+  font-size: .9rem;
+  scroll-margin-top: 5rem;
+}
+.search-results strong { display: block; font: 1.45rem/1.2 var(--serif); color: var(--heading); margin: .2rem 0; }
+.search-results a:is(:hover, :focus) strong { color: var(--accent); }
+@media (max-width: 38rem) {
+  .search-open span { display: none; }
+  .search-open { min-width: 1.5rem; justify-content: center; }
+}
+.search-open kbd {
+  padding: .15rem .3rem;
+  font: .7rem var(--mono);
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: .2rem;
+}
+@media (max-width: 52rem), (pointer: coarse) {
+  .search-open kbd { display: none; }
+}

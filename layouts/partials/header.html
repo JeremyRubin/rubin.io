@@ -25,6 +25,19 @@
                     {{- if eq . "/archive/" }}Site Index{{ else }}{{ $page.Title }}{{ end -}}
                 </a>
             {{ end }}
+            <button hidden class="search-open" aria-label="Search site" aria-haspopup="dialog">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+                <span>Search</span><kbd>⌘ K</kbd>
+            </button>
         </nav>
     </div>
 </header>
+<dialog id="search" aria-label="Site search">
+    <div class="search-bar">
+        <input type="search" aria-label="Search the site" placeholder="Search articles, talks, projects…" autofocus>
+        <button type="button" aria-label="Close search">×</button>
+    </div>
+    <p role="status"></p>
+    <div class="search-results"></div>
+</dialog>
+<script defer src="/public/search.js"></script>
