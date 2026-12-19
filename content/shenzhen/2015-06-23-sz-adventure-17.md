@@ -98,7 +98,6 @@ Water starts out a bit frothy (I believe it’s a bacterial processing phase)</p
 <p class="caption"><img loading="lazy" src="/public/img/shenzhen/img_0387.jpg" alt="" class="center-image" />
 Water is cleaner!</p>
 
-<p class="caption"><img src="" alt="" class="center-image" /></p>
 
 <p class="caption"><img loading="lazy" src="/public/img/shenzhen/img_0389.jpg" alt="" class="center-image" />
 Clean water comes out here.</p>

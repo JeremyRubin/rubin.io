@@ -51,14 +51,5 @@ These big rotary machines are used to bind pages
 
 Printing presses -- or at least this very awesome one -- can accommodate a lot of special requests.
 
-
-Here are a few examples of special processes 
-
-
-<p class="caption"><img src="" alt="" class="center-image" />
-Adding a bookmark</p>
-
-<p class="caption"><img src="" alt="" class="center-image" />
-Plastic window</p>
-
-<p class="caption"><img src="" alt="" class="center-image" /></p>
+- Adding a bookmark
+- Plastic window
