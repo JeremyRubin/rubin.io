@@ -15,9 +15,9 @@
   {{ if not $project }}
     {{ if and (not .Params.publication) (or .Params.external_url .Params.pdf_url) }}{{ partial "reference.html" . }}{{ end }}
   {{ end }}
-  {{ if or .Params.cited_by .Params.forward_links .Params.implementations }}
+  {{ if or .Params.presentations .Params.cited_by .Params.forward_links .Params.implementations }}
     <div id="as-seen-in">
-      {{ range slice (slice "Cited by" .Params.cited_by) (slice "Discussion" .Params.forward_links) (slice "Implementations" .Params.implementations) }}
+      {{ range slice (slice "Talks" .Params.presentations) (slice "Cited by" .Params.cited_by) (slice "Discussion" .Params.forward_links) (slice "Implementations" .Params.implementations) }}
         {{ $heading := index . 0 }}
         {{ with index . 1 }}
           <section class="forward-links" id="{{ $heading | anchorize }}">

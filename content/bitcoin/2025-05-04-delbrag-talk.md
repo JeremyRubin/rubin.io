@@ -14,6 +14,6 @@ My talk at Bitcoin++ on how DelBrag protocols work, including detailed schematic
 
 Also introduces new concepts of optimistic circuit consistency checks.
 
-[Get the Slides Here](/public/pdfs/delbrag-talk-btcpp-austin-2025.pdf)
+[Slides](/public/pdfs/delbrag-talk-btcpp-austin-2025.pdf) · [Conference program](https://btcpp.dev/atx25/agenda)
 
 [Original paper](/bitcoin/2025/04/04/delbrag/) · [Citations and discussion](/bitcoin/2025/04/04/delbrag/#cited-by)
