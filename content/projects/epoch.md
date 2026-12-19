@@ -1,4 +1,5 @@
 ---
+keywords: [Bitcoin Core]
 title: Epoch Mempool
 subtitle: Hansel and Gretel, left bread crumb trails as they went, but birds ate them all.
 pic: /public/img/epoch.png

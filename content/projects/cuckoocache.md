@@ -1,4 +1,5 @@
 ---
+keywords: [Bitcoin Core]
 title: CuckooCache
 subtitle: Memory Efficient Lock Free Data Structure for Bitcoin
 pic: /public/img/cuckoo.png

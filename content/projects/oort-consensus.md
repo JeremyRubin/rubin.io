@@ -1,4 +1,5 @@
 ---
+keywords: [Stellar]
 publication:
   issued: "2015-05-08"
   kind: "Project report"

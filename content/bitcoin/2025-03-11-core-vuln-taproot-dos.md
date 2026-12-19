@@ -1,4 +1,5 @@
 ---
+keywords: [Bitcoin Core]
 title: "Taproot Denial of Service Bug"
 ---
 
