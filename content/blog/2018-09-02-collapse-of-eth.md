@@ -37,3 +37,5 @@ What I find interesting in [Su Zhu’s account](#as-seen-in) is what convinced s
 [Vitalik’s reply](https://www.reddit.com/r/ethtrader/comments/9ch5ls/comment/e5av470/) gives a concrete example. You could pay a third party in any token you liked, but somebody would still have to pay the protocol in ETH. He linked to an [August 2018 proposal](https://ethresear.ch/t/draft-position-paper-on-resource-pricing/2838) that predated the essay. [EIP-1559](https://eips.ethereum.org/EIPS/eip-1559) later made that base fee payable in ETH and burned it.
 
 Since then, the Ethereum ecosystem has fragmented. Take Uniswap. The smart contract for trading tokens got [its own token, UNI](https://blog.uniswap.org/uni). Then it got [its own chain, Unichain](https://blog.uniswap.org/unichain-mainnet-is-here).
+
+Had we gone down the economic abstraction and heterogeneous deposit route, what would the ecosystem look like today?
